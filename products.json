@@ -9147,7 +9147,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:41:39.064575",
+    "last_updated": "2026-12-01T06:53:22.802519",
     "source_category_ids": [
       1983
     ],
@@ -22885,7 +22885,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%97%D7%95%D7%9E%D7%A9-%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%D7%9D-%D7%94%D7%9E%D7%91%D7%95%D7%90%D7%A8-%D7%93%D7%91%D7%A8%D7%99%D7%9D-%D7%91-%D7%9B%D7%99-%D7%AA%D7%A6%D7%90-%D7%94%D7%91/",
-    "product_id": "",
+    "product_id": "42121",
     "sku": "331110",
     "name": "חומש אור החיים המבואר דברים ב (כי תצא-הברכה) / עוז והדר",
     "original_price": 66.0,
@@ -22911,7 +22911,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T01:02:33.219387",
+    "last_updated": "2026-12-01T06:53:27.350264",
     "source_category_ids": [
       1909
     ],
@@ -30188,7 +30188,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:07:11.404150",
+    "last_updated": "2026-12-01T06:53:20.310694",
     "source_category_ids": [
       1983
     ],
@@ -126069,12 +126069,12 @@
     "source_catalog_missing": true
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%97%d7%95%d7%9e%d7%a9-%d7%90%d7%95%d7%a8-%d7%94%d7%97%d7%99%d7%99%d7%9d-%d7%94%d7%9e%d7%91%d7%95%d7%90%d7%a8-%d7%93%d7%91%d7%a8%d7%99%d7%9d-%d7%90-%d7%93%d7%91%d7%a8%d7%99%d7%9d-%d7%a9%d7%95%d7%a4/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%97%D7%95%D7%9E%D7%A9-%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%D7%9D-%D7%94%D7%9E%D7%91%D7%95%D7%90%D7%A8-%D7%93%D7%91%D7%A8%D7%99%D7%9D-%D7%90-%D7%93%D7%91%D7%A8%D7%99%D7%9D-%D7%A9%D7%95%D7%A4/",
     "product_id": "42137",
     "sku": "331109",
     "name": "חומש אור החיים המבואר דברים א (דברים-שופטים) / עוז והדר",
-    "original_price": 66,
-    "regular_price": 66,
+    "original_price": 66.0,
+    "regular_price": 66.0,
     "price": 76,
     "regular_our_price": 76,
     "description": "חומש דברים (פרשיות דברים-שופטים) עם פירוש \"אור החיים\" הקדוש . כולל ביאור מקיף, הארות והוספות מבית \"עוז והדר\".",
@@ -126092,13 +126092,11 @@
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-20T09:35:17.596644",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:19:25.772926+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-01T06:53:25.040067",
     "source_category_ids": [
       1909
     ],
