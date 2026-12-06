@@ -3355,7 +3355,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:59:44.179151",
+    "last_updated": "2026-12-06T17:15:11.622939",
     "source_category_ids": [
       1909
     ],
@@ -15598,12 +15598,12 @@
       "חומשים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:49:32.701836",
+    "last_updated": "2026-12-06T17:15:25.489954",
     "source_category_ids": [
       1909
     ],
@@ -15637,7 +15637,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:49:35.092658",
+    "last_updated": "2026-12-06T17:15:02.213607",
     "source_category_ids": [
       1909
     ],
@@ -17011,12 +17011,12 @@
       "חומשים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:51:13.696824",
+    "last_updated": "2026-12-06T17:15:23.174445",
     "source_category_ids": [
       1909
     ],
@@ -19543,7 +19543,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:54:43.391902",
+    "last_updated": "2026-12-06T17:14:59.846273",
     "source_category_ids": [
       1909
     ],
@@ -21590,7 +21590,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:57:07.140663",
+    "last_updated": "2026-12-06T17:14:01.125657",
     "source_category_ids": [
       1907
     ],
@@ -21727,7 +21727,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:57:16.574502",
+    "last_updated": "2026-12-06T17:14:39.030050",
     "source_category_ids": [
       2229
     ],
@@ -24209,7 +24209,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:00:05.850348",
+    "last_updated": "2026-12-06T17:14:24.826716",
     "source_category_ids": [
       1907
     ],
@@ -29559,7 +29559,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:06:25.120001",
+    "last_updated": "2026-12-06T17:14:36.703314",
     "source_category_ids": [
       1907
     ],
@@ -39158,7 +39158,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:18:34.261557",
+    "last_updated": "2026-12-06T17:15:09.313698",
     "source_category_ids": [
       1909
     ],
@@ -40298,7 +40298,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:19:58.830417",
+    "last_updated": "2026-12-06T17:14:22.576191",
     "source_category_ids": [
       1907
     ],
@@ -41757,7 +41757,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:21:42.647719",
+    "last_updated": "2026-12-06T17:13:49.223496",
     "source_category_ids": [
       1940
     ],
@@ -48378,7 +48378,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:29:55.914574",
+    "last_updated": "2026-12-06T17:13:54.073146",
     "source_category_ids": [
       1998
     ],
@@ -49829,7 +49829,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:31:49.742403",
+    "last_updated": "2026-12-06T17:14:52.773712",
     "source_category_ids": [
       1934
     ],
@@ -65982,7 +65982,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:52:08.168040",
+    "last_updated": "2026-12-06T17:14:41.297224",
     "source_category_ids": [
       1991
     ],
@@ -91291,7 +91291,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:25:24.847770",
+    "last_updated": "2026-12-06T17:14:10.503637",
     "source_category_ids": [
       1907
     ],
@@ -91711,7 +91711,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:25:57.661765",
+    "last_updated": "2026-12-06T17:15:04.647063",
     "source_category_ids": [
       1909
     ],
@@ -102536,7 +102536,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:40:37.911422",
+    "last_updated": "2026-12-06T17:14:17.875589",
     "source_category_ids": [
       1907
     ],
@@ -107830,7 +107830,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:47:18.627401",
+    "last_updated": "2026-12-06T17:15:13.893309",
     "source_category_ids": [
       1909
     ],
@@ -110072,7 +110072,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:50:25.595493",
+    "last_updated": "2026-12-06T17:14:34.395966",
     "source_category_ids": [
       1907
     ],
@@ -113255,7 +113255,7 @@
     "price": 44,
     "regular_our_price": 44,
     "description": "",
-    "full_description": "תיאור חמשה חומשי תורה'  סדורים לתפארה בכרך אחד, עם ההפטרות והמגילות, ועם תמונות להמחשת הפסוקים ולהבנתם הראויה. החומש נערך יחד עם סידור תפילה – נוסח ספרד, והוגה בדקדוק רב ע\"י צוות מורחב, והובא לדפוס במהדורה מפוארת ובעימוד מושלם כמיטב המסורת של ספרי' ממלכת התורה – עוז והדר', באופן שמענג את לימוד המקרא, בכל הגילאים ובכל המגזרים.",
+    "full_description": "תיאור חמשה חומשי תורה' סדורים לתפארה בכרך אחד, עם ההפטרות והמגילות, ועם תמונות להמחשת הפסוקים ולהבנתם הראויה. החומש נערך יחד עם סידור תפילה – נוסח ספרד, והוגה בדקדוק רב ע\"י צוות מורחב, והובא לדפוס במהדורה מפוארת ובעימוד מושלם כמיטב המסורת של ספרי' ממלכת התורה – עוז והדר', באופן שמענג את לימוד המקרא, בכל הגילאים ובכל המגזרים.",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_ffab2f0334b84c7b83549da74e810b8cmv2-600x600.png",
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_ffab2f0334b84c7b83549da74e810b8cmv2.png"
@@ -113272,7 +113272,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:54:36.439693",
+    "last_updated": "2026-12-06T17:15:16.176423",
     "source_category_ids": [
       1909
     ],
@@ -127184,7 +127184,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%97%D7%9E%D7%99%D7%A9%D7%94-%D7%97%D7%95%D7%9E%D7%A9%D7%99-%D7%AA%D7%95%D7%A8%D7%94-%D7%90%D7%91%D7%99%D7%A8-%D7%99%D7%A2%D7%A7%D7%91-5-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%A2%D7%95%D7%96-%D7%95/",
-    "product_id": "",
+    "product_id": "40864",
     "sku": "531400",
     "name": "חמישה חומשי תורה אביר יעקב (5 כרכים) / עוז והדר",
     "original_price": 116.0,
@@ -127210,7 +127210,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:13:21.746142",
+    "last_updated": "2026-12-06T17:14:57.415795",
     "source_category_ids": [
       1909
     ],
@@ -143599,7 +143599,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%9E%D7%97%D7%96%D7%95%D7%A8%D7%99%D7%9D-%D7%90%D7%91%D7%95%D7%AA%D7%99%D7%A0%D7%95-%D7%91%D7%A0%D7%95%D7%A1%D7%97-%D7%99%D7%94%D7%95%D7%93%D7%99-%D7%9E%D7%A8%D7%95%D7%A7%D7%95-%D7%92/",
-    "product_id": "",
+    "product_id": "44052",
     "sku": "N2053",
     "name": "סט מחזורים אבותינו בנוסח יהודי מרוקו – גדול – 5 כרכים",
     "original_price": 284.0,
@@ -143624,7 +143624,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:35:38.831756",
+    "last_updated": "2026-12-06T17:13:58.876759",
     "source_category_ids": [
       1907
     ],
@@ -146339,7 +146339,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:39:03.956146",
+    "last_updated": "2026-12-06T17:14:15.603823",
     "source_category_ids": [
       1907
     ],
@@ -150107,7 +150107,7 @@
         "צבעוני"
       ]
     },
-    "last_updated": "2026-11-17T23:43:41.630086",
+    "last_updated": "2026-12-06T17:14:08.275062",
     "source_category_ids": [
       1907,
       2277
@@ -154097,7 +154097,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%9E%D7%97%D7%96%D7%95%D7%A8%D7%99%D7%9D-%D7%90%D7%99%D7%A9-%D7%9E%D7%A6%D7%9C%D7%99%D7%97-%D7%90%D7%95%D7%AA%D7%99%D7%95%D7%AA-%D7%92%D7%93%D7%95%D7%9C%D7%95%D7%AA-%D7%A4%D7%95/",
-    "product_id": "",
+    "product_id": "45183",
     "sku": "30060",
     "name": "סט מחזורים איש מצליח – פורמט גדול – כריכה קשה",
     "original_price": 170.0,
@@ -154122,7 +154122,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:48:48.196955",
+    "last_updated": "2026-12-06T17:14:03.402663",
     "source_category_ids": [
       1907
     ],
@@ -156655,7 +156655,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:52:14.410579",
+    "last_updated": "2026-12-06T17:14:20.346784",
     "source_category_ids": [
       1907
     ],
@@ -160126,7 +160126,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:56:34.358881",
+    "last_updated": "2026-12-06T17:14:43.553501",
     "source_category_ids": [
       2189
     ],
@@ -167245,8 +167245,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/8282728-scaled-1.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/871355d1-1e5d-4153-9daf-a776ee6a87e2.jpg"
     ],
-    "category": "ספרי מחשבה",
-    "parent_category": "ספרי מחשבה",
+    "category": "ספרי מוסר",
+    "parent_category": "ספרי מוסר",
     "child_category": "",
     "categories": [
       "ספרי מוסר",
@@ -167258,7 +167258,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:05:16.746568",
+    "last_updated": "2026-12-06T17:13:51.824675",
     "source_category_ids": [
       1940,
       1987
@@ -168622,7 +168622,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:07:16.534561",
+    "last_updated": "2026-12-06T17:14:46.129605",
     "source_category_ids": [],
     "source_product_id": 43612,
     "source_catalog_missing": false
@@ -173306,7 +173306,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:12:54.134621",
+    "last_updated": "2026-12-06T17:14:29.404370",
     "source_category_ids": [
       1907
     ],
@@ -173376,7 +173376,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:12:58.947358",
+    "last_updated": "2026-12-06T17:14:31.911010",
     "source_category_ids": [
       1907
     ],
@@ -178039,7 +178039,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:18:56.946567",
+    "last_updated": "2026-12-06T17:14:27.132531",
     "source_category_ids": [
       1907
     ],
@@ -178073,7 +178073,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:18:59.650169",
+    "last_updated": "2026-12-06T17:14:13.362778",
     "source_category_ids": [
       1907
     ],
@@ -181894,7 +181894,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:24:04.922135",
+    "last_updated": "2026-12-06T17:14:55.100755",
     "source_category_ids": [
       1919
     ],
@@ -182347,13 +182347,13 @@
     "source_catalog_missing": true
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%97%d7%9e%d7%99%d7%a9%d7%94-%d7%97%d7%95%d7%9e%d7%a9%d7%99-%d7%aa%d7%95%d7%a8%d7%94-%d7%91%d7%99%d7%aa-%d7%9b%d7%a0%d7%a1%d7%aa-%d7%91%d7%99%d7%a0%d7%95%d7%a0%d7%99-%d7%a2%d7%95%d7%96-%d7%95/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%97%D7%9E%D7%99%D7%A9%D7%94-%D7%97%D7%95%D7%9E%D7%A9%D7%99-%D7%AA%D7%95%D7%A8%D7%94-%D7%91%D7%99%D7%AA-%D7%9B%D7%A0%D7%A1%D7%AA-%D7%91%D7%99%D7%A0%D7%95%D7%A0%D7%99-%D7%A2%D7%95%D7%96-%D7%95/",
     "product_id": "41883",
     "sku": "341101",
     "name": "חמישה חומשי תורה בית כנסת בינוני / עוז והדר",
-    "original_price": 56,
-    "regular_price": 60,
-    "price": 64,
+    "original_price": 56.0,
+    "regular_price": 60.0,
+    "price": 65,
     "regular_our_price": 69,
     "description": "חמישה חומשי תורה בכרך אחד (פורמט בינוני לבית כנסת) מבית \"עוז והדר\". כולל הפטרות, מגילות ותמונות המחשה. ערוך ומוגה בדקדוק רב, בעימוד מושלם ומאיר עיניים המענג את הקריאה לכל גיל.",
     "full_description": "תיאור פאר הקריאה בתורה – חומש בית כנסת בינוני (עוז והדר) העניקו לבית הכנסת שלכם או לספרייתכם האישית את חמישה חומשי תורה בכרך אחד (בפורמט בינוני ונוח), מבית ממלכת התורה \"עוז והדר\" . חומש זה סדור לתפארה ומשלב בתוכו את כל הנדרש לקריאה נוחה ומהודרת. מה כולל החומש? תוכן מלא: כולל את חמשת החומשים, ההפטרות לכל השנה, וחמש המגילות. תמונות המחשה: משולב בתמונות ואיורים להמחשת הפסוקים (כגון כלי המשכן) ולהבנתם הראויה. איכות עוז והדר: הכל נערך והוגה בדקדוק רב על ידי צוות מורחב, והובא לדפוס במהדורה מפוארת ובעימוד מושלם ומאיר עיניים. חומש שמענג את לימוד המקרא בכל הגילאים. הזמינו עכשיו!",
@@ -182370,13 +182370,11 @@
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-23T09:28:13.481531",
-    "needs_revalidation": true,
-    "revalidation_attempts": 1,
-    "revalidation_checked_at": "2026-11-18T00:25:00.052473+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-06T17:15:06.998006",
     "source_category_ids": [
       1909
     ],
@@ -188052,7 +188050,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:32:09.421796",
+    "last_updated": "2026-12-06T17:13:56.609598",
     "source_category_ids": [
       1907
     ],
@@ -194437,7 +194435,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:41:04.902263",
+    "last_updated": "2026-12-06T17:14:05.664195",
     "source_category_ids": [
       1907
     ],
@@ -218290,7 +218288,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%97%D7%9E%D7%99%D7%A9%D7%94-%D7%97%D7%95%D7%9E%D7%A9%D7%99-%D7%AA%D7%95%D7%A8%D7%94-%D7%91%D7%99%D7%AA-%D7%9B%D7%A0%D7%A1%D7%AA-%D7%A7%D7%98%D7%9F-%D7%A1-%D7%A2%D7%9D-%D7%A1%D7%99%D7%93%D7%95-2/",
-    "product_id": "",
+    "product_id": "114644",
     "sku": "341109",
     "name": "חמישה חומשי תורה בית כנסת קטן (ס) עם סידור דמוי עור – מוקה / עוז והדר",
     "original_price": 41.0,
@@ -218315,7 +218313,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:44:03.403608",
+    "last_updated": "2026-12-06T17:15:18.720013",
     "source_category_ids": [
       1909
     ],
@@ -218324,7 +218322,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%97%D7%9E%D7%99%D7%A9%D7%94-%D7%97%D7%95%D7%9E%D7%A9%D7%99-%D7%AA%D7%95%D7%A8%D7%94-%D7%91%D7%99%D7%AA-%D7%9B%D7%A0%D7%A1%D7%AA-%D7%A7%D7%98%D7%9F-%D7%A1-%D7%A2%D7%9D-%D7%A1%D7%99%D7%93%D7%95/",
-    "product_id": "",
+    "product_id": "114572",
     "sku": "341110",
     "name": "חמישה חומשי תורה בית כנסת קטן (ס) עם סידור דמוי עור – חום בהיר / עוז והדר",
     "original_price": 41.0,
@@ -218349,7 +218347,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:44:05.534226",
+    "last_updated": "2026-12-06T17:15:21.009877",
     "source_category_ids": [
       1909
     ],

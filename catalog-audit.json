@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T06:29:02.294846+00:00",
+  "checked_at": "2026-12-06T17:19:14.131586+00:00",
   "source_products": 10362,
   "local_products": 6496,
   "source_categories": 182,
@@ -8,7 +8,7 @@
   "matched_products": 6162,
   "local_not_in_source": 334,
   "missing_products": 4229,
-  "pending_revalidation": 247,
+  "pending_revalidation": 246,
   "local_not_in_source_indexes": [
     81,
     127,
