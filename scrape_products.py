@@ -58,9 +58,9 @@ MAX_MINUTES = env_int("SCRAPE_MAX_MINUTES", DEFAULT_MAX_MINUTES)
 SITE_WORKERS = max(1, env_int("SCRAPE_WORKERS", 8))
 NEW_WAVE_SIZE = SITE_WORKERS * 4
 try:
-    REQUEST_INTERVAL = float(os.environ.get("SCRAPE_REQUEST_INTERVAL", "0.12"))
+    REQUEST_INTERVAL = float(os.environ.get("SCRAPE_REQUEST_INTERVAL", "0.1"))
 except (TypeError, ValueError):
-    REQUEST_INTERVAL = 0.12
+    REQUEST_INTERVAL = 0.1
 
 _rate_lock = threading.Lock()
 _last_request_at = [0.0]
