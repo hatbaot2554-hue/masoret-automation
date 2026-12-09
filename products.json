@@ -18,7 +18,8 @@
     "parent_category": "ש\"ס תלמוד בבלי",
     "child_category": "",
     "categories": [
-      "ש\"ס תלמוד בבלי"
+      "ש\"ס תלמוד בבלי",
+      "וילנא"
     ],
     "tags": [],
     "in_stock": true,
@@ -26,7 +27,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T12:24:31.976077",
+    "last_updated": "2026-12-09T13:15:24.933995",
     "source_category_ids": [
       1913
     ],
@@ -55,7 +56,8 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "ש\"ס משניות"
+      "ש\"ס משניות",
+      "וגשל"
     ],
     "tags": [],
     "in_stock": true,
@@ -63,7 +65,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T12:24:34.023143",
+    "last_updated": "2026-12-09T13:15:26.904535",
     "source_category_ids": [
       1947,
       1954
@@ -17117,12 +17119,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%9c%d7%9c%d7%9e%d7%93%d7%9a-%d7%a2%d7%9c-%d7%94%d7%aa%d7%95%d7%a8%d7%94-5-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d-%d7%94%d7%a8%d7%91-%d7%9e%d7%a8%d7%93%d7%9b%d7%99-%d7%a4%d7%a8%d7%95%d7%99/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%9C%D7%9C%D7%9E%D7%93%D7%9A-%D7%A2%D7%9C-%D7%94%D7%AA%D7%95%D7%A8%D7%94-5-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%94%D7%A8%D7%91-%D7%9E%D7%A8%D7%93%D7%9B%D7%99-%D7%A4%D7%A8%D7%95%D7%99/",
     "product_id": "44109",
     "sku": "N1023",
     "name": "סט \"ללמדך\" על התורה 5 כרכים / הרב מרדכי פרוינדליך",
-    "original_price": 260,
-    "regular_price": 289,
+    "original_price": 260.0,
+    "regular_price": 289.0,
     "price": 299,
     "regular_our_price": 333,
     "description": "סט 5 כרכים על התורה מאת הרב מרדכי פרוינדליך. אוצר של פנינים, רעיונות וסיפורי צדיקים על פרשת השבוע. כתוב בשפה ברורה ומתאים לכל המשפחה.",
@@ -17135,17 +17137,16 @@
     "parent_category": "פרשת השבוע",
     "child_category": "",
     "categories": [
-      "פרשת השבוע"
+      "פרשת השבוע",
+      "נידם שיווק ספרי קודש"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T10:48:10.630106",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:01:31.871853+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-09T13:15:29.253127",
     "source_category_ids": [
       1960
     ],
@@ -18890,12 +18891,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%9e%d7%a9%d7%a0%d7%99%d7%95%d7%aa-%d7%9c%d7%aa%d7%9c%d7%9e%d7%99%d7%93%d7%99%d7%9d-%d7%9e%d7%a1%d7%9b%d7%aa-%d7%99%d7%95%d7%9e%d7%90-%d7%a2%d7%95%d7%96-%d7%95%d7%94%d7%93%d7%a8/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%A9%D7%A0%D7%99%D7%95%D7%AA-%D7%9C%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D-%D7%9E%D7%A1%D7%9B%D7%AA-%D7%99%D7%95%D7%9E%D7%90-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
     "product_id": "41017",
     "sku": "136107",
     "name": "משניות לתלמידים מסכת יומא / עוז והדר",
-    "original_price": 15,
-    "regular_price": 15,
+    "original_price": 15.0,
+    "regular_price": 15.0,
     "price": 17.5,
     "regular_our_price": 17.5,
     "description": "משניות לתלמידים מסכת יומא מבית \"עוז והדר\". מהדורה מיוחדת ומנוקדת המותאמת לתלמידים, עם פירוש הרע\"ב ועיקר תוי\"ט, מוגהת בקפידה וכוללת איורים נצרכים להמחשה.",
@@ -18911,17 +18912,16 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "משניות לתלמידים"
+      "משניות לתלמידים",
+      "עוז והדר"
     ],
     "tags": [],
-    "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "in_stock": true,
+    "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T10:51:18.843032",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:01:52.818190+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-09T13:15:31.701217",
     "source_category_ids": [
       1947,
       1948
@@ -19303,7 +19303,7 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%99%d7%a0%d7%95%d7%9f-%d7%94%d7%aa%d7%9c%d7%9e%d7%95%d7%93-%d7%9b%d7%99%d7%a1-%d7%96%d7%91%d7%97%d7%99%d7%9d-%d7%a2%d7%95%d7%96-%d7%95%d7%94%d7%93%d7%a8/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%99%D7%A0%D7%95%D7%9F-%D7%94%D7%AA%D7%9C%D7%9E%D7%95%D7%93-%D7%9B%D7%99%D7%A1-%D7%96%D7%91%D7%97%D7%99%D7%9D-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
     "product_id": "41141",
     "sku": "542116",
     "name": "שינון התלמוד כיס זבחים / עוז והדר",
@@ -19321,17 +19321,16 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים"
+      "גמרא כרכים בודדים",
+      "עוז והדר"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-26T08:33:56.964506",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:01:58.593163+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-09T13:15:34.076114",
     "source_category_ids": [
       1955
     ],
