@@ -13,7 +13,9 @@ import json
 import math
 import os
 import re
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from urllib.parse import unquote, urljoin, urlparse
 
@@ -53,6 +55,24 @@ def env_int(name, default):
 BATCH_SIZE = env_int("SCRAPE_BATCH_SIZE", DEFAULT_BATCH_SIZE)
 UPDATE_BATCH_SIZE = env_int("SCRAPE_UPDATE_BATCH_SIZE", DEFAULT_UPDATE_BATCH_SIZE)
 MAX_MINUTES = env_int("SCRAPE_MAX_MINUTES", DEFAULT_MAX_MINUTES)
+SITE_WORKERS = max(1, env_int("SCRAPE_WORKERS", 8))
+NEW_WAVE_SIZE = SITE_WORKERS * 4
+try:
+    REQUEST_INTERVAL = float(os.environ.get("SCRAPE_REQUEST_INTERVAL", "0.12"))
+except (TypeError, ValueError):
+    REQUEST_INTERVAL = 0.12
+
+_rate_lock = threading.Lock()
+_last_request_at = [0.0]
+
+
+def rate_limit():
+    """Keep requests to the source site spaced evenly across worker threads."""
+    with _rate_lock:
+        wait = _last_request_at[0] + REQUEST_INTERVAL - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        _last_request_at[0] = time.monotonic()
 
 
 def load_json(filename, default):
@@ -227,28 +247,43 @@ def get_all_product_urls(force_refresh=False):
 
     page = 1
 
-    while True:
+    def fetch_shop_page(page_number):
+        url = f"{BASE_URL}/shop/page/{page_number}/" if page_number > 1 else f"{BASE_URL}/shop/"
+        rate_limit()
         try:
-            url = f"{BASE_URL}/shop/page/{page}/" if page > 1 else f"{BASE_URL}/shop/"
-            res = requests.get(url, headers=HEADERS, timeout=15)
-            if res.status_code == 404:
-                break
-            soup = BeautifulSoup(res.text, "html.parser")
-            product_links = soup.select("a.woocommerce-LoopProduct-link, ul.products li a")
-            found = set()
-            for a in product_links:
-                href = a.get("href", "")
-                if "/product-page/" in href or "/product/" in href:
-                    found.add(normalize_url(href))
-            if not found:
-                break
-            urls.update(found)
-            print(f"  עמוד {page}: {len(found)} מוצרים (סה\"כ: {len(urls)})")
-            page += 1
-            time.sleep(1)
+            res = requests.get(url, headers=HEADERS, timeout=20)
         except Exception as e:
-            print(f"  שגיאה בעמוד {page}: {e}")
-            break
+            print(f"  שגיאה בעמוד {page_number}: {e}")
+            return page_number, None
+        if res.status_code == 404:
+            return page_number, []
+        soup = BeautifulSoup(res.text, "html.parser")
+        product_links = soup.select("a.woocommerce-LoopProduct-link, ul.products li a")
+        found = set()
+        for a in product_links:
+            href = a.get("href", "")
+            if "/product-page/" in href or "/product/" in href:
+                found.add(normalize_url(href))
+        return page_number, sorted(found)
+
+    with ThreadPoolExecutor(max_workers=SITE_WORKERS) as pool:
+        while True:
+            pages = list(range(page, page + SITE_WORKERS))
+            results = dict(pool.map(fetch_shop_page, pages))
+            stop = False
+            for page_number in pages:
+                found = results.get(page_number)
+                if not found:
+                    # A single empty page is often transient; retry once before stopping.
+                    found = fetch_shop_page(page_number)[1]
+                if not found:
+                    stop = True
+                    break
+                urls.update(found)
+                print(f"  עמוד {page_number}: {len(found)} מוצרים (סה\"כ: {len(urls)})")
+            if stop:
+                break
+            page += SITE_WORKERS
 
     existing_urls = load_json(URLS_FILE, []) if os.path.exists(URLS_FILE) else []
     current_urls = sorted(urls)
@@ -273,6 +308,7 @@ def parse_price(el):
 
 def scrape_product(url):
     try:
+        rate_limit()
         res = requests.get(url, headers=HEADERS, timeout=15)
         soup = BeautifulSoup(res.text, "html.parser")
         url = normalize_url(res.url)
@@ -600,27 +636,33 @@ def main():
             new_urls = new_urls[cursor:] + new_urls[:cursor]
         work_started = time.monotonic()
         remaining_seconds = max(0, MAX_MINUTES * 60 - (datetime.now() - start_time).total_seconds())
-        new_deadline = work_started + remaining_seconds * 0.7
+        new_deadline = work_started + remaining_seconds * 0.85
         if new_urls:
             print(f"🆕 נמצאו {len(new_urls)} מוצרים חדשים — סורק אותם לפני עדכון שוטף")
+
+        def fetch_for_sync(target_url):
+            return scrape_product(target_url)
 
         added = 0
         updated = 0
 
-        for new_url in new_urls:
-            elapsed = (datetime.now() - start_time).seconds / 60
-            if elapsed > MAX_MINUTES or time.monotonic() >= new_deadline:
-                print(f"\nReached {MAX_MINUTES} minutes while adding new products, saving progress")
-                break
-            url = normalize_url(new_url)
-            product = scrape_product(url)
-            progress['last_new_url'] = new_url
-            if product:
-                product_url = normalize_url(product.get("url") or url)
-                products_dict[product_url] = product
-                added += 1
-                print(f"  🆕 נוסף: {product['name']}")
-            time.sleep(0.5)
+        with ThreadPoolExecutor(max_workers=SITE_WORKERS) as pool:
+            cursor = 0
+            while cursor < len(new_urls):
+                elapsed = (datetime.now() - start_time).seconds / 60
+                if elapsed > MAX_MINUTES or time.monotonic() >= new_deadline:
+                    print(f"\nReached {MAX_MINUTES} minutes while adding new products, saving progress")
+                    break
+                wave = new_urls[cursor:cursor + NEW_WAVE_SIZE]
+                for new_url, product in zip(wave, pool.map(fetch_for_sync, wave)):
+                    progress['last_new_url'] = new_url
+                    url = normalize_url(new_url)
+                    if product:
+                        product_url = normalize_url(product.get("url") or url)
+                        products_dict[product_url] = product
+                        added += 1
+                        print(f"  🆕 נוסף: {product['name']}")
+                cursor += len(wave)
 
         total = len(urls)
         start_idx = int(progress.get("update_index", 0)) % total
@@ -629,25 +671,29 @@ def main():
         print(f"Updating {batch_size} of {total} products from index {start_idx + 1}")
 
         last_index = (start_idx - 1) % total
-        for idx in batch_indexes:
-            elapsed = (datetime.now() - start_time).seconds / 60
-            if elapsed > MAX_MINUTES:
-                print(f"\nReached {MAX_MINUTES} minutes, saving progress")
-                break
-            url = normalize_url(urls[idx])
-            last_index = idx
-            product = scrape_product(url)
-            if product:
-                product_url = normalize_url(product.get("url") or url)
-                if product_url != url:
-                    products_dict.pop(url, None)
-                old = products_dict.get(product_url, {})
-                changed, field = products_are_different(old, product)
-                if changed or old.get('needs_revalidation'):
-                    products_dict[product_url] = product
-                    updated += 1
-                    print(f"  🔄 עודכן [{field}]: {product['name']}")
-            time.sleep(0.5)
+        with ThreadPoolExecutor(max_workers=SITE_WORKERS) as pool:
+            cursor = 0
+            while cursor < len(batch_indexes):
+                elapsed = (datetime.now() - start_time).seconds / 60
+                if elapsed > MAX_MINUTES:
+                    print(f"\nReached {MAX_MINUTES} minutes, saving progress")
+                    break
+                wave_indexes = batch_indexes[cursor:cursor + NEW_WAVE_SIZE]
+                wave_urls = [urls[idx] for idx in wave_indexes]
+                for idx, product in zip(wave_indexes, pool.map(fetch_for_sync, wave_urls)):
+                    url = normalize_url(urls[idx])
+                    last_index = idx
+                    if product:
+                        product_url = normalize_url(product.get("url") or url)
+                        if product_url != url:
+                            products_dict.pop(url, None)
+                        old = products_dict.get(product_url, {})
+                        changed, field = products_are_different(old, product)
+                        if changed or old.get('needs_revalidation'):
+                            products_dict[product_url] = product
+                            updated += 1
+                            print(f"  🔄 עודכן [{field}]: {product['name']}")
+                cursor += len(wave_indexes)
 
         progress["update_index"] = (last_index + 1) % total
         save_json(PROGRESS_FILE, progress)
