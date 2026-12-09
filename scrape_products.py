@@ -12,6 +12,7 @@ from bs4 import BeautifulSoup
 import json
 import math
 import os
+import re
 import time
 from datetime import datetime
 from urllib.parse import unquote, urljoin, urlparse
@@ -73,10 +74,16 @@ def calc_our_price(base):
     return math.ceil(with_markup)
 
 
+PERCENT_ESCAPE = re.compile(r"%[0-9a-fA-F]{2}")
+
+
 def normalize_url(url):
     if not url:
         return ""
     absolute = urljoin(BASE_URL, url).split("#")[0].split("?")[0]
+    # Sitemaps and product pages encode the same slug with different hex case
+    # (%d7%90 vs %D7%90). Normalize it so one product has one key.
+    absolute = PERCENT_ESCAPE.sub(lambda match: match.group(0).upper(), absolute)
     return absolute.rstrip("/") + "/"
 
 
@@ -279,15 +286,27 @@ def scrape_product(url):
         # מחיר
         sale_price = 0.0
         regular_price = 0.0
-        sale_el = soup.select_one("p.price ins .woocommerce-Price-amount bdi")
-        regular_el = soup.select_one("p.price del .woocommerce-Price-amount bdi")
+        # Price markup differs between themes/pages: some use <p class="price">,
+        # some use a <div class="price"> inside an Elementor price widget.
+        price_block = (
+            soup.select_one(".elementor-widget-woocommerce-product-price .price")
+            or soup.select_one("p.price")
+            or soup.select_one(".price")
+        )
+        scope = price_block or soup
+        sale_el = (
+            scope.select_one("ins .woocommerce-Price-amount")
+            or scope.select_one("ins")
+        )
+        regular_el = (
+            scope.select_one("del .woocommerce-Price-amount")
+            or scope.select_one("del")
+        )
         if sale_el:
             sale_price = parse_price(sale_el)
             regular_price = parse_price(regular_el) if regular_el else sale_price
         else:
-            price_el = soup.select_one("p.price .woocommerce-Price-amount bdi")
-            if not price_el:
-                price_el = soup.select_one(".woocommerce-Price-amount bdi")
+            price_el = scope.select_one(".woocommerce-Price-amount")
             regular_price = parse_price(price_el)
             sale_price = regular_price
 
@@ -581,7 +600,7 @@ def main():
             new_urls = new_urls[cursor:] + new_urls[:cursor]
         work_started = time.monotonic()
         remaining_seconds = max(0, MAX_MINUTES * 60 - (datetime.now() - start_time).total_seconds())
-        new_deadline = work_started + remaining_seconds * 0.5
+        new_deadline = work_started + remaining_seconds * 0.7
         if new_urls:
             print(f"🆕 נמצאו {len(new_urls)} מוצרים חדשים — סורק אותם לפני עדכון שוטף")
 
