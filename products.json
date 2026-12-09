@@ -18,8 +18,7 @@
     "parent_category": "ש\"ס תלמוד בבלי",
     "child_category": "",
     "categories": [
-      "ש\"ס תלמוד בבלי",
-      "וילנא"
+      "ש\"ס תלמוד בבלי"
     ],
     "tags": [],
     "in_stock": true,
@@ -56,8 +55,7 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "ש\"ס משניות",
-      "וגשל"
+      "ש\"ס משניות"
     ],
     "tags": [],
     "in_stock": true,
@@ -216,7 +214,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:21:43.530813",
+    "last_updated": "2026-12-09T12:49:03.681228",
     "source_category_ids": [
       2023
     ],
@@ -9791,8 +9789,7 @@
     "parent_category": "פרקי גמרא לתלמידים",
     "child_category": "",
     "categories": [
-      "פרקי גמרא לתלמידים",
-      "עוז והדר"
+      "פרקי גמרא לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -10487,7 +10484,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:43:29.068653",
+    "last_updated": "2026-12-09T12:50:01.371306",
     "source_category_ids": [
       1919
     ],
@@ -11833,8 +11830,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -16254,8 +16250,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -45468,7 +45463,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:21:46.639534",
+    "last_updated": "2026-12-09T12:49:06.639130",
     "source_category_ids": [
       2060
     ],
@@ -45614,7 +45609,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:21:31.821507",
+    "last_updated": "2026-12-09T12:48:51.858292",
     "source_category_ids": [
       2053
     ],
@@ -89850,7 +89845,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:21:43.530813",
+    "last_updated": "2026-12-09T12:49:03.681228",
     "source_category_ids": [
       2023
     ],
@@ -90800,7 +90795,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:24:48.853226",
+    "last_updated": "2026-12-09T12:49:56.857198",
     "source_category_ids": [
       1919
     ],
@@ -101597,12 +101592,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%9e%d7%99-%d7%9e%d7%95%d7%a8%d7%97%d7%91-%d7%97%d7%9c%d7%94-%d7%a2%d7%95%d7%96-%d7%95%d7%94%d7%93%d7%a8/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99-%D7%9E%D7%95%D7%A8%D7%97%D7%91-%D7%97%D7%9C%D7%94-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
     "product_id": "41215",
     "sku": "611108",
     "name": "ירושלמי מורחב חלה / עוז והדר",
-    "original_price": 114,
-    "regular_price": 126,
+    "original_price": 114.0,
+    "regular_price": 126.0,
     "price": 132,
     "regular_our_price": 145,
     "description": "תלמוד ירושלמי מסכת חלה (סדר זרעים) במהדורה המורחבת של \"עוז והדר\". מוגה ומזוקק, עם פירוש הגר\"ח קנייבסקי על הדף ומפרשים רבים.",
@@ -101619,13 +101614,11 @@
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T13:26:37.097865",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:15:32.493627+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:50:03.609299",
     "source_category_ids": [
       1919
     ],
@@ -129912,7 +129905,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:21:36.505041",
+    "last_updated": "2026-12-09T12:48:56.474069",
     "source_category_ids": [
       2053
     ],
@@ -133166,7 +133159,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:21:25.859628",
+    "last_updated": "2026-12-09T12:49:59.127681",
     "source_category_ids": [
       1919
     ],
@@ -139599,7 +139592,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:29:51.104635",
+    "last_updated": "2026-12-09T12:49:54.575829",
     "source_category_ids": [
       1919
     ],
@@ -219432,7 +219425,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:45:14.824247",
+    "last_updated": "2026-12-09T12:49:43.043781",
     "source_category_ids": [
       2265
     ],
@@ -219466,7 +219459,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:45:16.919912",
+    "last_updated": "2026-12-09T12:49:45.305713",
     "source_category_ids": [
       2265
     ],
@@ -219503,7 +219496,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:45:19.005183",
+    "last_updated": "2026-12-09T12:49:47.479991",
     "source_category_ids": [
       2265
     ],
@@ -219540,7 +219533,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:45:21.088089",
+    "last_updated": "2026-12-09T12:49:49.695445",
     "source_category_ids": [
       2265
     ],
@@ -219577,7 +219570,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:45:23.277461",
+    "last_updated": "2026-12-09T12:49:52.306234",
     "source_category_ids": [
       2265
     ],
@@ -227363,6 +227356,537 @@
       1960
     ],
     "source_product_id": 101185,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%94-%D7%91%D7%A4%D7%A8%D7%A9%D7%94-%D7%A1%D7%A4%D7%A8-%D7%A9%D7%9E%D7%95%D7%AA-%D7%A2%D7%91%D7%A8%D7%99%D7%AA/",
+    "product_id": "101173",
+    "sku": "AR-HWP2H",
+    "name": "מה בפרשה – ספר שמות – עברית",
+    "original_price": 75.0,
+    "regular_price": 75.0,
+    "price": 87,
+    "regular_our_price": 87,
+    "description": "",
+    "full_description": "תיאור חדש מבית היוצר ‘ארטסקרול מסורה’ לאור ההצלחה המסחררת של סדרת הספרים באנגלית The Weekly Parashah ולאור הביקוש הרב, כעת ניתן להנות מפרשת השבוע בדרך אחרת וכעת גם בעברית! ‘מה בפרשה’ – דרך ייחודית להחדיר אהבת תורה לילדנו! פורמט ייחודי זה של החומש נועד למשוך את הקוראים מגיל 8 ומעלה, ולחבר אותם בצורה עמוקה ומשמעותית לתורה. הסדרה נכתבה על ידי איש חינוך עם ניסיון של עשרות שנים, היא תחדיר בלב הצעירים אהבה לתורה מתוך הנאה מרובה. הסדרה מבוססת על טקסט החומש, מפרשי התורה והמדרש. הפרשה השבועית כוללת טקסט וגרפיקה המתאימים לכל גיל, איורים מרהיבים ועשרות סרגלי צד קצרים המשפרים את חווית הקריאה. חלק מיוחד מאחור מפרט את מאות המקורות, מה שהופך אותו למשאב פנטסטי עבור הורים ומחנכים. בנוסף לסיפור הפרשה, הפרשה השבועית כוללת גם את המדורים הבאים: מעשה אבות: מה שקרה לאבות זה סימן למה שיקרה לנו! מעניין לדעת: מידע מעניין הקשור לפרשה. התורה בחיינו: התורה מראה לנו כיצד לחיות. מה השאלה?: לכולנו יש שאלות. הנה כמה מהתשובות. מי ומי בתורה: מבט מרתק על דמויות מהפרשה",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5439.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5439.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/p8jsgK.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/y0OvXQ.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/038kCy.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/1PXuVU.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/9QtfPY.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/WIm52S.jpg"
+    ],
+    "category": "פרשת השבוע",
+    "parent_category": "פרשת השבוע",
+    "child_category": "",
+    "categories": [
+      "פרשת השבוע"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:08.839058",
+    "source_category_ids": [
+      1960
+    ],
+    "source_product_id": 101173,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%99%D7%95%D7%9D-%D7%9B%D7%99%D7%A4%D7%95%D7%A8-%D7%90%D7%A9%D7%9B%D7%A0%D7%96-%D7%A2%D7%91%D7%A8%D7%99%D7%AA-%D7%A9%D7%9C%D7%99%D7%97-%D7%A6%D7%99%D7%91%D7%95%D7%A8/",
+    "product_id": "101579",
+    "sku": "AR-MHAYLE",
+    "name": "מחזור יום כיפור אשכנז עברית שליח ציבור עם הוראות באנגלית",
+    "original_price": 109.0,
+    "regular_price": 109.0,
+    "price": 126,
+    "regular_our_price": 126,
+    "description": "",
+    "full_description": "תיאור IN RESPONSE TO POPULAR DEMAND: A Chazzan all-Hebrew Yom Kippur Machzor with halachos and instructions In English.MACHZOR ZICHRON OZERThe all-Hebrew ArtScroll Siddur has impressed many a person and whet many an appetite. Requests flooded in for the same kind of Yom Kippur Machzor. Here it is in Nusach Ashkenaz!It has all the features of the very popular all-Hebrew Siddur, and more!: The full Hebrew text completely reset in crisp, modern typeSriptural sourcesClear, concise Hebrew instructionsOverviewsSelect commentariesAttractive, clear page layoutsHigh-quality opaque paperLong-lasting binding",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6083.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6083.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:11.011055",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 101579,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%99%D7%95%D7%9D-%D7%9B%D7%99%D7%A4%D7%95%D7%A8-%D7%A1%D7%A4%D7%A8%D7%93-%D7%A2%D7%91%D7%A8%D7%99%D7%AA-%D7%A9%D7%9C%D7%99%D7%97-%D7%A6%D7%99%D7%91%D7%95%D7%A8-%D7%A2/",
+    "product_id": "101581",
+    "sku": "AR-MHSYLE",
+    "name": "מחזור יום כיפור ספרד עברית שליח ציבור עם הוראות באנגלית",
+    "original_price": 109.0,
+    "regular_price": 109.0,
+    "price": 126,
+    "regular_our_price": 126,
+    "description": "",
+    "full_description": "תיאור IN RESPONSE TO POPULAR DEMAND: A Chazzan all-Hebrew Yom Kippur Machzor with halachos and instructionsMachzor Nachman Dovid The all-Hebrew ArtScroll Siddur has impressed many a person and whet many an appetite. Requests flooded in for the same kind of Yom Kippur Machzor. Here it is in Nusach Ashkenaz!It has all the features of the very popular all-Hebrew Siddur, and more!: The full Hebrew text completely reset in crisp, modern typeSriptural sourcesClear, concise Hebrew instructionsOverviewsSelect commentariesAttractive, clear page layoutsHigh-quality opaque paperLong-lasting binding",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6153.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6153.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Vefb2J.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/uXFYHG.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/kToQWv.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/oADLbA.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/q1ZJeh.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:13.533860",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 101581,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%9B%D7%95%D7%95%D7%A0%D7%AA-%D7%94%D7%9C%D7%91-%D7%94%D7%95%D7%A9%D7%A2%D7%A0%D7%90-%D7%A8%D7%91%D7%94-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A7%D7%A9%D7%94-12x17/",
+    "product_id": "74074",
+    "sku": "1550",
+    "name": "מחזור כוונת הלב הושענא רבה כריכה קשה (12×17 ס\"מ)",
+    "original_price": 28.0,
+    "regular_price": 30.0,
+    "price": 33,
+    "regular_our_price": 35,
+    "description": "",
+    "full_description": "מידע נוסף סוג כריכה כריכה קשה צבע כחול",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1550.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1550.jpg"
+    ],
+    "category": "קריאי מועד",
+    "parent_category": "קריאי מועד",
+    "child_category": "",
+    "categories": [
+      "קריאי מועד"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:15.772856",
+    "source_category_ids": [
+      2204
+    ],
+    "source_product_id": 74074,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%9Bb1b95%D7%95%D7%95%D7%A0%D7%AA-%D7%94%D7%9C%D7%91-%D7%A9%D7%9C%D7%A9-%D7%A8%D7%92%D7%9C%D7%99%D7%9D-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A7%D7%A9%D7%94-12x17/",
+    "product_id": "74076",
+    "sku": "1565",
+    "name": "מחזור כוונת הלב שלש רגלים כריכה קשה (12×17 ס\"מ)",
+    "original_price": 36.0,
+    "regular_price": 38.0,
+    "price": 42,
+    "regular_our_price": 44,
+    "description": "",
+    "full_description": "מידע נוסף סוג כריכה כריכה קשה צבע כחול",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1565.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1565.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:18.007364",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 74076,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%9E%D7%AA%D7%99%D7%91%D7%AA%D7%90-%D7%9E%D7%97%D7%95%D7%9C%D7%A7-%D7%A8%D7%94-%D7%A4%D7%99%D7%95-3-%D7%9B%D7%A8-%D7%A1%D7%A4%D7%A8%D7%93-%D7%97%D7%95%D7%9D/",
+    "product_id": "114477",
+    "sku": "712613",
+    "name": "מחזור מתיבתא מחולק ר\"ה פיו (3 כר') ספרד חום / עוז והדר",
+    "original_price": 114.0,
+    "regular_price": 126.0,
+    "price": 132,
+    "regular_our_price": 145,
+    "description": "מחזור מתיבתא מחולק לראש השנה בנוסח ספרד, בכריכת PU חומה ובגודל 15×10 ס\"מ.",
+    "full_description": "תיאור מחזור מתיבתא לראש השנה בנוסח ספרד, במהדורה מחולקת ובכריכת PU חומה. החלוקה מאפשרת להשתמש בחלק המתאים של המחזור בזמן התפילה, בפורמט קטן בגודל 15×10 ס\"מ. זוהי מהדורת ראש השנה מסדרת מחזורי מתיבתא של עוז והדר. היא מתאימה למי שמבקש מחזור מחולק בנוסח ספרד ומעדיף כריכה בגוון חום ופורמט קומפקטי לבית הכנסת.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/05/AWP_8795-1-600x600.png",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2025/05/AWP_8795-1.png"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:20.233113",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 114477,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%A1%D7%95%D7%9B%D7%95%D7%AA-%D7%90%D7%A9%D7%9B%D7%A0%D7%96-%D7%A2%D7%91%D7%A8%D7%99%D7%AA-%D7%9C%D7%91%D7%A0%D7%99-%D7%90%D7%A8%D7%A5-%D7%99%D7%A9%D7%A8%D7%90%D7%9C/",
+    "product_id": "101588",
+    "sku": "AR-EY-MHASH",
+    "name": "מחזור סוכות אשכנז עברית לבני ארץ ישראל",
+    "original_price": 57.0,
+    "regular_price": 57.0,
+    "price": 66,
+    "regular_our_price": 66,
+    "description": "",
+    "full_description": "תיאור מחזור לחגי סוכות ושמחת תורה בעברית מלאה עם הלכות והנחיות לפי מנהגי ארץ ישראל בהמשך לסידורי ArtScroll בעברית ולאור הביקוש הרב, כעת ניתן להתפלל גם בחגים במחזורי ארטסקרול בעברית. למחזור זה יש את כל התכונות של הסידור הפופולרי ‘נר נפתלי’ ועוד!: הטקסט מוגה מחדש בכתב חד ומודרני מקורות מקראיים הוראות ברורות ותמציתיות בעברית סקירות כלליות עימוד דפים אטרקטיבי וברור נייר אטום ואיכותי וכריכה מהודרת עמידה לאורך זמן",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4776.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4776.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Pnel8J.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Jg2jUK.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/DruJZH.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/NAHamV.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/EaH1QW.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:22.320498",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 101588,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%A1%D7%95%D7%9B%D7%95%D7%AA-%D7%92%D7%95%D7%93%D7%9C-%D7%A9%D7%9C%D7%9D-%D7%91%D7%A0%D7%95%D7%A1%D7%97-%D7%A1%D7%A4%D7%A8%D7%93-%D7%9E%D7%94%D7%95%D7%93%D7%A8/",
+    "product_id": "101595",
+    "sku": "AR-MSSH",
+    "name": "מחזור סוכות גודל שלם בנוסח ספרד מהודר",
+    "original_price": 126.0,
+    "regular_price": 126.0,
+    "price": 145,
+    "regular_our_price": 145,
+    "description": "",
+    "full_description": "תיאור A Prayer book for our times, it speaks to today’s Jew, relating the thoughts and words of our heritage to the mind and heart of modern, sophisticated Jews. The complete Hebrew text completely reset in crisp, modern type Scriptural sources Clear, concis",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6290.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6290.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/kI9fzd.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/8usTzp.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/318Hir.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/yIOG1L.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/DFGjuR.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:24.634281",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 101595,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%A1%D7%A7%D7%90%D7%99-%D7%9B%D7%95%D7%95%D7%A0%D7%AA-%D7%94%D7%9C%D7%91-%D7%9B%D7%99%D7%A4%D7%95%D7%A8-12x17-%D7%A1%D7%9E-2/",
+    "product_id": "74080",
+    "sku": "1555",
+    "name": "מחזור סקאי כוונת הלב כיפור (12×17 ס\"מ)",
+    "original_price": 36.0,
+    "regular_price": 38.0,
+    "price": 42,
+    "regular_our_price": 44,
+    "description": "",
+    "full_description": "מידע נוסף סוג כריכה סקאי צבע חום",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1555.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1555.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:27.126695",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 74080,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%A1%D7%A7%D7%90%D7%99-%D7%9B%D7%95%D7%95%D7%A0%D7%AA-%D7%94%D7%9C%D7%91-%D7%9B%D7%99%D7%A4%D7%95%D7%A8-12x17-%D7%A1%D7%9E/",
+    "product_id": "74078",
+    "sku": "1557",
+    "name": "מחזור סקאי כוונת הלב כיפור (12×17 ס\"מ)",
+    "original_price": 36.0,
+    "regular_price": 38.0,
+    "price": 42,
+    "regular_our_price": 44,
+    "description": "",
+    "full_description": "מידע נוסף סוג כריכה סקאי צבע לבן",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1557.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1557.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:29.383648",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 74078,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%A1%D7%A7%D7%90%D7%99-%D7%9B%D7%95%D7%95%D7%A0%D7%AA-%D7%94%D7%9C%D7%91-%D7%A1%D7%95%D7%9B%D7%95%D7%AA-12x17-%D7%A1%D7%9E/",
+    "product_id": "74082",
+    "sku": "1554",
+    "name": "מחזור סקאי כוונת הלב סוכות (12×17 ס\"מ)",
+    "original_price": 36.0,
+    "regular_price": 38.0,
+    "price": 42,
+    "regular_our_price": 44,
+    "description": "",
+    "full_description": "מידע נוסף סוג כריכה סקאי צבע חום",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1554.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1554.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:31.635496",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 74082,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%A1%D7%A7%D7%90%D7%99-%D7%9B%D7%95%D7%95%D7%A0%D7%AA-%D7%94%D7%9C%D7%91-%D7%A4%D7%A1%D7%97-12x17-%D7%A1%D7%9E-2/",
+    "product_id": "74086",
+    "sku": "1430",
+    "name": "מחזור סקאי כוונת הלב פסח (12×17 ס\"מ)",
+    "original_price": 36.0,
+    "regular_price": 38.0,
+    "price": 42,
+    "regular_our_price": 44,
+    "description": "",
+    "full_description": "מידע נוסף סוג כריכה סקאי צבע לבן",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1430.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1430.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:33.935493",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 74086,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%A1%D7%A7%D7%90%D7%99-%D7%9B%D7%95%D7%95%D7%A0%D7%AA-%D7%94%D7%9C%D7%91-%D7%A4%D7%A1%D7%97-12x17-%D7%A1%D7%9E/",
+    "product_id": "74084",
+    "sku": "1425",
+    "name": "מחזור סקאי כוונת הלב פסח (12×17 ס\"מ)",
+    "original_price": 36.0,
+    "regular_price": 38.0,
+    "price": 42,
+    "regular_our_price": 44,
+    "description": "",
+    "full_description": "מידע נוסף סוג כריכה סקאי צבע חום",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1425.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1425.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:36.243482",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 74084,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%A1%D7%A7%D7%90%D7%99-%D7%9B%D7%95%D7%95%D7%A0%D7%AA-%D7%94%D7%9C%D7%91-%D7%A8%D7%90%D7%A9-%D7%94%D7%A9%D7%A0%D7%94-12x17-%D7%A1%D7%9E-2/",
+    "product_id": "74090",
+    "sku": "1556",
+    "name": "מחזור סקאי כוונת הלב ראש השנה (12×17 ס\"מ)",
+    "original_price": 36.0,
+    "regular_price": 38.0,
+    "price": 42,
+    "regular_our_price": 44,
+    "description": "",
+    "full_description": "מידע נוסף סוג כריכה סקאי צבע חום",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1556.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1556.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:38.518323",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 74090,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%A1%D7%A7%D7%90%D7%99-%D7%9B%D7%95%D7%95%D7%A0%D7%AA-%D7%94%D7%9C%D7%91-%D7%A8%D7%90%D7%A9-%D7%94%D7%A9%D7%A0%D7%94-12x17-%D7%A1%D7%9E/",
+    "product_id": "74088",
+    "sku": "1558",
+    "name": "מחזור סקאי כוונת הלב ראש השנה (12×17 ס\"מ)",
+    "original_price": 36.0,
+    "regular_price": 38.0,
+    "price": 42,
+    "regular_our_price": 44,
+    "description": "",
+    "full_description": "מידע נוסף סוג כריכה סקאי צבע לבן",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1558.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1558.jpg"
+    ],
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
+    "child_category": "",
+    "categories": [
+      "מחזורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-09T12:49:40.811735",
+    "source_category_ids": [
+      1907
+    ],
+    "source_product_id": 74088,
     "source_catalog_missing": false
   }
 ]
