@@ -18,7 +18,8 @@
     "parent_category": "ש\"ס תלמוד בבלי",
     "child_category": "",
     "categories": [
-      "ש\"ס תלמוד בבלי"
+      "ש\"ס תלמוד בבלי",
+      "וילנא"
     ],
     "tags": [],
     "in_stock": true,
@@ -26,7 +27,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:15:24.933995",
+    "last_updated": "2026-12-09T13:41:27.576307",
     "source_category_ids": [
       1913
     ],
@@ -55,7 +56,8 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "ש\"ס משניות"
+      "ש\"ס משניות",
+      "וגשל"
     ],
     "tags": [],
     "in_stock": true,
@@ -63,7 +65,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:15:26.904535",
+    "last_updated": "2026-12-09T13:41:29.772915",
     "source_category_ids": [
       1947,
       1954
@@ -20762,12 +20764,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a4%d7%9e%d7%95%d7%98%d7%99%d7%9d-%d7%a7%d7%98%d7%a0%d7%99%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A4%D7%9E%D7%95%D7%98%D7%99%D7%9D-%D7%A7%D7%98%D7%A0%D7%99%D7%9D/",
     "product_id": "53057",
     "sku": "7902225",
     "name": "פמוטים קטנים",
-    "original_price": 14,
-    "regular_price": 18,
+    "original_price": 14.0,
+    "regular_price": 18.0,
     "price": 16.5,
     "regular_our_price": 21,
     "description": "",
@@ -20780,17 +20782,16 @@
     "parent_category": "פמוטים לשבת",
     "child_category": "",
     "categories": [
-      "פמוטים לשבת"
+      "פמוטים לשבת",
+      "חושן"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T10:55:04.548034",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:02:07.611664+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-09T13:41:31.481209",
     "source_category_ids": [
       2071
     ],
@@ -21142,12 +21143,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a0%d7%95%d7%a7%d7%91-%d7%9e%d7%a8%d7%92%d7%9c%d7%99%d7%95%d7%aa-%d7%9c%d7%a9%d7%95%d7%9f-%d7%94%d7%a7%d7%95%d7%93%d7%a9-%d7%94%d7%9e%d7%a4%d7%aa%d7%97-%d7%9c%d7%90%d7%9e%d7%aa-%d7%94%d7%a8/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A0%D7%95%D7%A7%D7%91-%D7%9E%D7%A8%D7%92%D7%9C%D7%99%D7%95%D7%AA-%D7%9C%D7%A9%D7%95%D7%9F-%D7%94%D7%A7%D7%95%D7%93%D7%A9-%D7%94%D7%9E%D7%A4%D7%AA%D7%97-%D7%9C%D7%90%D7%9E%D7%AA-%D7%94%D7%A8/",
     "product_id": "52490",
     "sku": "N639030",
     "name": "נוקב מרגליות – לשון הקודש המפתח לאמת / הרב אלדד נקר",
-    "original_price": 82,
-    "regular_price": 95,
+    "original_price": 82.0,
+    "regular_price": 95.0,
     "price": 95,
     "regular_our_price": 110,
     "description": "",
@@ -21164,13 +21165,11 @@
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T10:55:52.539011",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:02:09.685169+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-09T13:41:33.223735",
     "source_category_ids": [
       2089
     ],
@@ -21178,12 +21177,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%90%d7%95%d7%a6%d7%a8-%d7%a8%d7%90%d7%a9%d7%99-%d7%aa%d7%99%d7%91%d7%95%d7%aa/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%90%D7%95%D7%A6%D7%A8-%D7%A8%D7%90%D7%A9%D7%99-%D7%AA%D7%99%D7%91%D7%95%D7%AA/",
     "product_id": "43654",
     "sku": "B1606",
     "name": "אוצר ראשי תיבות",
-    "original_price": 58,
-    "regular_price": 65,
+    "original_price": 58.0,
+    "regular_price": 65.0,
     "price": 67,
     "regular_our_price": 75,
     "description": "",
@@ -21195,16 +21194,17 @@
     "category": "כללי",
     "parent_category": "כללי",
     "child_category": "",
-    "categories": [],
+    "categories": [
+      "כללי",
+      "ברזני"
+    ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-15T08:20:22.214581",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:02:15.810580+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-09T13:41:35.094276",
     "source_category_ids": [],
     "source_product_id": 43654,
     "source_catalog_missing": false
