@@ -90,11 +90,6 @@
     "url": "https://www.seferkodesh.co.il/product-page/ascending-jacobs-ladder/"
   },
   {
-    "id": 77914,
-    "name": "Baal Haturim Chumash – Devarim",
-    "url": "https://www.seferkodesh.co.il/product-page/baal-haturim-chumash-devarim/"
-  },
-  {
     "id": 78830,
     "name": "Cracks in the Wall",
     "url": "https://www.seferkodesh.co.il/product-page/cracks-in-the-wall/"
@@ -113,11 +108,6 @@
     "id": 79842,
     "name": "Embrace Shabbos",
     "url": "https://www.seferkodesh.co.il/product-page/embrace-shabbos/"
-  },
-  {
-    "id": 80865,
-    "name": "Haggadah Anthology – Gift Edition",
-    "url": "https://www.seferkodesh.co.il/product-page/haggadah-anthology-gift-edition/"
   },
   {
     "id": 81088,
@@ -140,11 +130,6 @@
     "url": "https://www.seferkodesh.co.il/product-page/let-there-be-rain/"
   },
   {
-    "id": 84565,
-    "name": "Machzor Yom Kippur Large Type Ashkenaz",
-    "url": "https://www.seferkodesh.co.il/product-page/machzor-yom-kippur-large-type-ashkenaz/"
-  },
-  {
     "id": 84930,
     "name": "Mid Size Czuker Edition Hebrew Mikra’os Gedolos – Megillas Koheles",
     "url": "https://www.seferkodesh.co.il/product-page/mid-size-czuker-edition-hebrew-mikraos-gedolos-megillas-koheles/"
@@ -160,26 +145,6 @@
     "url": "https://www.seferkodesh.co.il/product-page/new-expanded-artscroll-siddur-wasserman-ed-ashkenaz-pocket-size-signature-leather-white/"
   },
   {
-    "id": 87553,
-    "name": "Ramban – Complete 7 Volume Set – Full Size",
-    "url": "https://www.seferkodesh.co.il/product-page/ramban-complete-7-volume-set-full-size/"
-  },
-  {
-    "id": 87759,
-    "name": "Rav Chaim Kanievsky on Megillas Esther and Purim",
-    "url": "https://www.seferkodesh.co.il/product-page/rav-chaim-kanievsky-on-megillas-esther-and-purim/"
-  },
-  {
-    "id": 88407,
-    "name": "Reb Chaim Of Volozhin",
-    "url": "https://www.seferkodesh.co.il/product-page/reb-chaim-of-volozhin/"
-  },
-  {
-    "id": 88513,
-    "name": "Reb Yitzchak’s Jewel",
-    "url": "https://www.seferkodesh.co.il/product-page/reb-yitzchaks-jewel/"
-  },
-  {
     "id": 88939,
     "name": "Schottenstein Daf Yomi Ed Talmud English [#16] – Succah Vol 2 (29b-56b)",
     "url": "https://www.seferkodesh.co.il/product-page/schottenstein-daf-yomi-ed-talmud-english-16-succah-vol-2-29b-56b/"
@@ -193,11 +158,6 @@
     "id": 89211,
     "name": "Schottenstein Daf Yomi Ed Talmud English [#59] – Menachos Vol 2 (38a-72b)) with Menukad Tzuras HaDaf",
     "url": "https://www.seferkodesh.co.il/product-page/schottenstein-daf-yomi-ed-talmud-english-59-menachos-vol-2-38a-72b-with-menukad-tzuras-hadaf/"
-  },
-  {
-    "id": 89577,
-    "name": "Schottenstein Ed Talmud – English Full Size [#13] – Yoma Vol 1 (2a-46b)",
-    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-ed-talmud-english-full-size-13-yoma-vol-1-2a-46b/"
   },
   {
     "id": 90385,
@@ -230,16 +190,6 @@
     "url": "https://www.seferkodesh.co.il/product-page/schottenstein-travel-ed-yerushalmi-talmud-english-terumos-1b-folios-25b-55a/"
   },
   {
-    "id": 92207,
-    "name": "Sfas Emes 3 – Volume Slipcased Set",
-    "url": "https://www.seferkodesh.co.il/product-page/sfas-emes-3-volume-slipcased-set/"
-  },
-  {
-    "id": 92541,
-    "name": "Siddur Hebrew/English: Complete Full Size – Sefard – Maroon Leather",
-    "url": "https://www.seferkodesh.co.il/product-page/siddur-hebrew-english-complete-full-size-sefard-maroon-leather/"
-  },
-  {
     "id": 93694,
     "name": "Siddur Tefillah LeDavid: Hebrew-Only: Pocket Size – Sephardic/Edot HaMizrach – with English Instructions",
     "url": "https://www.seferkodesh.co.il/product-page/siddur-tefillah-ledavid-hebrew-only-pocket-size-sephardic-edot-hamizrach-with-english-instructions/"
@@ -260,11 +210,6 @@
     "url": "https://www.seferkodesh.co.il/product-page/tehillim-psalms-1-vol-pocket-size-signature-leather-royal-brown/"
   },
   {
-    "id": 95593,
-    "name": "Tehillim: Transliterated Linear – Seif Edition, Pocket Size P/B",
-    "url": "https://www.seferkodesh.co.il/product-page/tehillim-transliterated-linear-seif-edition-pocket-size-p-b/"
-  },
-  {
     "id": 96407,
     "name": "THE FIFTH COMMANDMENT",
     "url": "https://www.seferkodesh.co.il/product-page/the-fifth-commandment/"
@@ -283,11 +228,6 @@
     "id": 99850,
     "name": "Yad Avraham Mishnah Series Complete Full Size Set",
     "url": "https://www.seferkodesh.co.il/product-page/yad-avraham-mishnah-series-complete-full-size-set/"
-  },
-  {
-    "id": 99877,
-    "name": "Yad Avraham Mishnah Series:03 Tractate DEMAI (Seder Zeraim 2b)",
-    "url": "https://www.seferkodesh.co.il/product-page/yad-avraham-mishnah-series03-tractate-demai-seder-zeraim-2b/"
   },
   {
     "id": 100336,
