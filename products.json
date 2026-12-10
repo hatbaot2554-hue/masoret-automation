@@ -18,8 +18,7 @@
     "parent_category": "ש\"ס תלמוד בבלי",
     "child_category": "",
     "categories": [
-      "ש\"ס תלמוד בבלי",
-      "וילנא"
+      "ש\"ס תלמוד בבלי"
     ],
     "tags": [],
     "in_stock": true,
@@ -56,8 +55,7 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "ש\"ס משניות",
-      "וגשל"
+      "ש\"ס משניות"
     ],
     "tags": [],
     "in_stock": true,
@@ -216,7 +214,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:13:44.904009",
+    "last_updated": "2026-12-10T22:28:56.011265",
     "source_category_ids": [
       2023
     ],
@@ -2889,7 +2887,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:41:05.042833",
+    "last_updated": "2026-12-10T22:30:17.086306",
     "source_category_ids": [
       1945
     ],
@@ -3058,7 +3056,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:33:10.611776",
+    "last_updated": "2026-12-10T22:33:30.249612",
     "source_category_ids": [
       1924
     ],
@@ -3744,7 +3742,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:34:07.708843",
+    "last_updated": "2026-12-10T22:31:16.889907",
     "source_category_ids": [
       1924
     ],
@@ -4056,7 +4054,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:13:15.645232",
+    "last_updated": "2026-12-10T22:29:12.882923",
     "source_category_ids": [
       1945
     ],
@@ -4120,7 +4118,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:34:43.424509",
+    "last_updated": "2026-12-10T22:33:30.922615",
     "source_category_ids": [
       1924
     ],
@@ -4328,7 +4326,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:02:10.213652",
+    "last_updated": "2026-12-10T22:29:13.569703",
     "source_category_ids": [
       1923
     ],
@@ -4508,7 +4506,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%A2%D7%95%D7%A8-17-%D7%A1%D7%9E-%D7%9C%D7%91%D7%9F-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "45356",
     "sku": "711465",
     "name": "תהילים עור (17 ס\"מ) לבן / עוז והדר",
     "original_price": 171.0,
@@ -4533,7 +4531,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:35:22.728046",
+    "last_updated": "2026-12-10T22:33:59.170404",
     "source_category_ids": [
       1924
     ],
@@ -5392,7 +5390,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:05:46.965678",
+    "last_updated": "2026-12-10T22:30:37.920139",
     "source_category_ids": [],
     "source_product_id": 42487,
     "source_catalog_missing": false
@@ -5458,7 +5456,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:41:44.495086",
+    "last_updated": "2026-12-10T22:30:11.813427",
     "source_category_ids": [
       2053
     ],
@@ -5710,7 +5708,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%97%D7%9C%D7%95%D7%A0%D7%95-%D7%A9%D7%9C-%D7%93%D7%95%D7%93/",
-    "product_id": "",
+    "product_id": "43873",
     "sku": "H2167",
     "name": "תהילים חלונו של דוד",
     "original_price": 99.0,
@@ -5735,7 +5733,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:37:02.099627",
+    "last_updated": "2026-12-10T22:32:37.150918",
     "source_category_ids": [
       1924
     ],
@@ -6762,7 +6760,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:38:21.358760",
+    "last_updated": "2026-12-10T22:33:27.823675",
     "source_category_ids": [
       2260
     ],
@@ -7203,7 +7201,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:38:56.532162",
+    "last_updated": "2026-12-10T22:31:35.728231",
     "source_category_ids": [
       1924
     ],
@@ -7271,7 +7269,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:41:02.264767",
+    "last_updated": "2026-12-10T22:30:49.539390",
     "source_category_ids": [
       2208
     ],
@@ -9537,7 +9535,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:02:22.132805",
+    "last_updated": "2026-12-10T22:30:42.946731",
     "source_category_ids": [
       1907
     ],
@@ -9987,7 +9985,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:42:44.997632",
+    "last_updated": "2026-12-10T22:33:04.085349",
     "source_category_ids": [
       1924
     ],
@@ -11302,7 +11300,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:44:30.272653",
+    "last_updated": "2026-12-10T22:32:38.432910",
     "source_category_ids": [
       1924
     ],
@@ -11786,7 +11784,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:45:09.830948",
+    "last_updated": "2026-12-10T22:31:47.243332",
     "source_category_ids": [
       2260
     ],
@@ -13862,7 +13860,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:47:52.308598",
+    "last_updated": "2026-12-10T22:32:27.468544",
     "source_category_ids": [
       2260
     ],
@@ -15272,7 +15270,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:40:56.783428",
+    "last_updated": "2026-12-10T22:29:17.446459",
     "source_category_ids": [
       2060
     ],
@@ -15963,7 +15961,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:49:55.945756",
+    "last_updated": "2026-12-10T22:33:04.481267",
     "source_category_ids": [
       2260
     ],
@@ -16100,7 +16098,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:37:28.064276",
+    "last_updated": "2026-12-10T22:29:58.019634",
     "source_category_ids": [
       2051
     ],
@@ -16792,7 +16790,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:50:54.862093",
+    "last_updated": "2026-12-10T22:31:06.955060",
     "source_category_ids": [
       1934
     ],
@@ -17366,7 +17364,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:51:55.920480",
+    "last_updated": "2026-12-10T22:32:14.941038",
     "source_category_ids": [
       2260
     ],
@@ -18379,7 +18377,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:53:07.489158",
+    "last_updated": "2026-12-10T22:31:18.901498",
     "source_category_ids": [
       1924
     ],
@@ -19514,7 +19512,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:27.518170",
+    "last_updated": "2026-12-10T22:30:52.526364",
     "source_category_ids": [
       1907
     ],
@@ -19625,7 +19623,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%9E%D7%90%D7%99%D7%A8%D7%99%D7%9D-%D7%9E%D7%97%D7%95%D7%9C%D7%A7/",
-    "product_id": "",
+    "product_id": "43701",
     "sku": "7900149",
     "name": "תהילים מאירים מחולק",
     "original_price": 33.0,
@@ -19650,7 +19648,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:54:50.859514",
+    "last_updated": "2026-12-10T22:32:59.502402",
     "source_category_ids": [
       1924
     ],
@@ -20021,7 +20019,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:55:12.086751",
+    "last_updated": "2026-12-10T22:31:40.179251",
     "source_category_ids": [
       1916
     ],
@@ -20053,7 +20051,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:05:46.965678",
+    "last_updated": "2026-12-10T22:30:37.920139",
     "source_category_ids": [],
     "source_product_id": 42487,
     "source_catalog_missing": false
@@ -20166,7 +20164,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%A4%D7%A8%D7%95%D7%9F-%D7%96%D7%9E%D7%99%D7%A8%D7%95%D7%AA-%D7%A9%D7%91%D7%AA/",
-    "product_id": "",
+    "product_id": "44176",
     "sku": "7098",
     "name": "ספרון זמירות שבת",
     "original_price": 7.0,
@@ -20195,7 +20193,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:01:30.500891",
+    "last_updated": "2026-12-10T22:29:03.431952",
     "source_category_ids": [
       1943
     ],
@@ -21658,7 +21656,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:57:11.942466",
+    "last_updated": "2026-12-10T22:32:36.510988",
     "source_category_ids": [
       2260
     ],
@@ -22356,7 +22354,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:58:00.202876",
+    "last_updated": "2026-12-10T22:31:48.689830",
     "source_category_ids": [
       2260
     ],
@@ -24619,7 +24617,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:00:36.849890",
+    "last_updated": "2026-12-10T22:31:29.982509",
     "source_category_ids": [
       1924
     ],
@@ -25348,7 +25346,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:01:28.288556",
+    "last_updated": "2026-12-10T22:31:01.823324",
     "source_category_ids": [
       1957,
       1934
@@ -26240,7 +26238,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:02:31.679356",
+    "last_updated": "2026-12-10T22:33:25.834884",
     "source_category_ids": [
       1924
     ],
@@ -26275,7 +26273,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:34:58.557968",
+    "last_updated": "2026-12-10T22:29:59.897683",
     "source_category_ids": [
       1992
     ],
@@ -26403,8 +26401,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "עוז והדר"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -27305,7 +27302,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:03:45.289016",
+    "last_updated": "2026-12-10T22:31:12.699468",
     "source_category_ids": [
       2161
     ],
@@ -27647,7 +27644,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:04:09.705015",
+    "last_updated": "2026-12-10T22:32:12.970395",
     "source_category_ids": [
       2260
     ],
@@ -28269,7 +28266,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:04:53.277928",
+    "last_updated": "2026-12-10T22:32:00.938085",
     "source_category_ids": [
       2260
     ],
@@ -29061,7 +29058,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:05:50.693775",
+    "last_updated": "2026-12-10T22:33:32.314710",
     "source_category_ids": [
       1924
     ],
@@ -29431,8 +29428,7 @@
     "parent_category": "סידורים",
     "child_category": "",
     "categories": [
-      "סידורים",
-      "מכון הרב מצליח"
+      "סידורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -29645,7 +29641,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:41:10.571409",
+    "last_updated": "2026-12-10T22:30:47.672742",
     "source_category_ids": [
       2260
     ],
@@ -31504,7 +31500,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:17:26.279289",
+    "last_updated": "2026-12-10T22:30:26.108673",
     "source_category_ids": [
       1907
     ],
@@ -31882,7 +31878,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:30.742096",
+    "last_updated": "2026-12-10T22:29:39.287314",
     "source_category_ids": [
       2021
     ],
@@ -34329,7 +34325,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:12:41.209333",
+    "last_updated": "2026-12-10T22:31:17.102169",
     "source_category_ids": [
       2197
     ],
@@ -34426,12 +34422,12 @@
       "תהילים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:12:48.777538",
+    "last_updated": "2026-12-10T22:34:03.636037",
     "source_category_ids": [
       1924
     ],
@@ -34494,12 +34490,12 @@
       "תהילים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:12:53.794460",
+    "last_updated": "2026-12-10T22:34:01.330203",
     "source_category_ids": [
       1924
     ],
@@ -36352,7 +36348,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:15:05.651407",
+    "last_updated": "2026-12-10T22:31:10.988246",
     "source_category_ids": [],
     "source_product_id": 45769,
     "source_catalog_missing": false
@@ -37521,7 +37517,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:34.444412",
+    "last_updated": "2026-12-10T22:30:41.606710",
     "source_category_ids": [
       1924
     ],
@@ -38684,7 +38680,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:18:01.907161",
+    "last_updated": "2026-12-10T22:31:21.836853",
     "source_category_ids": [
       1924
     ],
@@ -38752,7 +38748,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:37:22.559871",
+    "last_updated": "2026-12-10T22:30:11.045856",
     "source_category_ids": [
       1907
     ],
@@ -38856,7 +38852,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:18:14.728305",
+    "last_updated": "2026-12-10T22:32:25.401048",
     "source_category_ids": [
       2260
     ],
@@ -39267,12 +39263,12 @@
       "תהילים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:18:46.081927",
+    "last_updated": "2026-12-10T22:32:49.465121",
     "source_category_ids": [
       1924
     ],
@@ -39750,7 +39746,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:13:47.767665",
+    "last_updated": "2026-12-10T22:30:16.976174",
     "source_category_ids": [
       2023
     ],
@@ -39784,7 +39780,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:06.261958",
+    "last_updated": "2026-12-10T22:29:29.669710",
     "source_category_ids": [
       2079
     ],
@@ -41072,7 +41068,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:20:54.467305",
+    "last_updated": "2026-12-10T22:32:08.199092",
     "source_category_ids": [
       2260
     ],
@@ -41455,7 +41451,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:21:21.998135",
+    "last_updated": "2026-12-10T22:33:30.616839",
     "source_category_ids": [
       1924
     ],
@@ -42657,7 +42653,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:22:49.889332",
+    "last_updated": "2026-12-10T22:31:30.324476",
     "source_category_ids": [
       1924
     ],
@@ -43081,7 +43077,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:23:16.956519",
+    "last_updated": "2026-12-10T22:30:28.050144",
     "source_category_ids": [
       2023
     ],
@@ -44829,7 +44825,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%A2%D7%9D-%D7%91%D7%99%D7%90%D7%95%D7%A8-%D7%9E%D7%A9%D7%95%D7%9C%D7%91-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "43362",
     "sku": "711117",
     "name": "תהילים עם ביאור משולב / עוז והדר",
     "original_price": 36.0,
@@ -44856,7 +44852,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:25:45.212161",
+    "last_updated": "2026-12-10T22:34:05.942916",
     "source_category_ids": [
       1924
     ],
@@ -45171,7 +45167,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:26:06.994664",
+    "last_updated": "2026-12-10T22:32:17.343570",
     "source_category_ids": [
       2260
     ],
@@ -45448,7 +45444,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:18.456882",
+    "last_updated": "2026-12-10T22:28:57.591329",
     "source_category_ids": [
       2060
     ],
@@ -45594,7 +45590,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:13:36.590211",
+    "last_updated": "2026-12-10T22:28:53.176111",
     "source_category_ids": [
       2053
     ],
@@ -46086,7 +46082,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:23:28.084256",
+    "last_updated": "2026-12-10T22:30:59.479842",
     "source_category_ids": [
       1995
     ],
@@ -48593,7 +48589,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:30:14.949825",
+    "last_updated": "2026-12-10T22:33:05.718998",
     "source_category_ids": [
       2260
     ],
@@ -48978,7 +48974,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A8-%D7%94%D7%94%D7%AA%D7%9E%D7%93%D7%94-%D7%A8%D7%91%D7%99-%D7%A2%D7%9E%D7%A8%D7%9D-%D7%90%D7%96%D7%95%D7%9C%D7%90%D7%99/",
-    "product_id": "",
+    "product_id": "44108",
     "sku": "N6822",
     "name": "שר ההתמדה / רבי עמרם אזולאי",
     "original_price": 59.0,
@@ -49003,7 +48999,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:30:48.792488",
+    "last_updated": "2026-12-10T22:31:08.436254",
     "source_category_ids": [
       1991
     ],
@@ -51401,7 +51397,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:12:55.532953",
+    "last_updated": "2026-12-10T22:30:47.095156",
     "source_category_ids": [
       1995
     ],
@@ -52542,7 +52538,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:35:13.647161",
+    "last_updated": "2026-12-10T22:32:23.791512",
     "source_category_ids": [
       2260
     ],
@@ -53169,7 +53165,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:36:02.177929",
+    "last_updated": "2026-12-10T22:33:23.885278",
     "source_category_ids": [
       2260
     ],
@@ -54771,7 +54767,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:13:01.046339",
+    "last_updated": "2026-12-10T22:30:53.384474",
     "source_category_ids": [
       2177
     ],
@@ -54986,7 +54982,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:38:05.191908",
+    "last_updated": "2026-12-10T22:33:48.346687",
     "source_category_ids": [
       1924
     ],
@@ -55055,7 +55051,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:41:10.571409",
+    "last_updated": "2026-12-10T22:30:47.672742",
     "source_category_ids": [
       2260
     ],
@@ -55125,7 +55121,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:51:47.884727",
+    "last_updated": "2026-12-10T22:30:04.152843",
     "source_category_ids": [
       1944
     ],
@@ -55816,7 +55812,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:13:59.161515",
+    "last_updated": "2026-12-10T22:30:56.322566",
     "source_category_ids": [],
     "source_product_id": 44494,
     "source_catalog_missing": false
@@ -55986,7 +55982,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:39:16.587390",
+    "last_updated": "2026-12-10T22:33:12.451050",
     "source_category_ids": [
       1924
     ],
@@ -57744,7 +57740,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:41:26.169560",
+    "last_updated": "2026-12-10T22:32:06.185654",
     "source_category_ids": [
       2260
     ],
@@ -58131,7 +58127,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:41:52.607577",
+    "last_updated": "2026-12-10T22:31:43.775967",
     "source_category_ids": [
       1924
     ],
@@ -59349,7 +59345,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%9E%D7%90%D7%99%D7%A8%D7%99%D7%9D-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A8%D7%9B%D7%94/",
-    "product_id": "",
+    "product_id": "43700",
     "sku": "7900145",
     "name": "תהילים מאירים כריכה רכה",
     "original_price": 14.0,
@@ -59374,7 +59370,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:43:41.700239",
+    "last_updated": "2026-12-10T22:32:58.669882",
     "source_category_ids": [
       1924
     ],
@@ -60238,7 +60234,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:02:22.132805",
+    "last_updated": "2026-12-10T22:30:42.946731",
     "source_category_ids": [
       1907
     ],
@@ -60337,7 +60333,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:44:50.628755",
+    "last_updated": "2026-12-10T22:31:49.060605",
     "source_category_ids": [
       2260
     ],
@@ -61861,7 +61857,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:46:42.633545",
+    "last_updated": "2026-12-10T22:33:18.744512",
     "source_category_ids": [
       2260
     ],
@@ -62319,7 +62315,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:47:14.544498",
+    "last_updated": "2026-12-10T22:31:07.630557",
     "source_category_ids": [
       2260
     ],
@@ -62834,7 +62830,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:23:03.235164",
+    "last_updated": "2026-12-10T22:29:01.950312",
     "source_category_ids": [
       2023
     ],
@@ -62941,7 +62937,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A2%D7%A8-%D7%94%D7%9B%D7%95%D7%A0%D7%95%D7%AA-%D7%94%D7%9E%D7%A4%D7%95%D7%90%D7%A8-%D7%9E%D7%90%D7%99%D7%A8%D7%AA-%D7%A2%D7%99%D7%A0%D7%99%D7%9D/",
-    "product_id": "",
+    "product_id": "43816",
     "sku": "B1529",
     "name": "שער הכונות – המפואר – מאירת עינים",
     "original_price": 135.0,
@@ -62966,7 +62962,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:48:16.371432",
+    "last_updated": "2026-12-10T22:31:01.191566",
     "source_category_ids": [
       1934
     ],
@@ -63789,7 +63785,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:49:17.214271",
+    "last_updated": "2026-12-10T22:32:19.678311",
     "source_category_ids": [
       2260
     ],
@@ -63857,7 +63853,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:49:21.746153",
+    "last_updated": "2026-12-10T22:31:25.379154",
     "source_category_ids": [
       1924
     ],
@@ -64275,7 +64271,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:49:52.801566",
+    "last_updated": "2026-12-10T22:31:24.476657",
     "source_category_ids": [
       1924
     ],
@@ -64418,12 +64414,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%93%d7%92%d7%9d-%d7%9e%d7%a1%d7%92%d7%a8%d7%aa-%d7%a9%d7%9e%d7%a0%d7%aa/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%93%D7%92%D7%9D-%D7%9E%D7%A1%D7%92%D7%A8%D7%AA-%D7%A9%D7%9E%D7%A0%D7%AA/",
     "product_id": "44454",
     "sku": "7900745",
     "name": "תהילים דגם מסגרת שמנת",
     "original_price": 18.5,
-    "regular_price": 20,
+    "regular_price": 20.0,
     "price": 22,
     "regular_our_price": 23,
     "description": "",
@@ -64433,21 +64429,19 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_8bd4c785b9d9484eb43b5f1e97da1df6mv2.jpeg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_dd7f8a731b3941f890e1aea5bac468bamv2.jpeg"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "תהילים מעוצבים",
+    "parent_category": "תהילים מעוצבים",
     "child_category": "",
     "categories": [
       "תהילים מעוצבים"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T12:17:28.511814",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:08:27.374605+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:32:11.092909",
     "source_category_ids": [
       2260
     ],
@@ -65707,7 +65701,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:51:36.771916",
+    "last_updated": "2026-12-10T22:31:16.972188",
     "source_category_ids": [
       1924
     ],
@@ -66455,7 +66449,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:23:16.956519",
+    "last_updated": "2026-12-10T22:30:28.050144",
     "source_category_ids": [
       2023
     ],
@@ -67291,7 +67285,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:54:13.917533",
+    "last_updated": "2026-12-10T22:33:06.045591",
     "source_category_ids": [
       1924
     ],
@@ -69621,7 +69615,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:57:13.973817",
+    "last_updated": "2026-12-10T22:31:28.264657",
     "source_category_ids": [
       1924
     ],
@@ -70042,7 +70036,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:57:45.625787",
+    "last_updated": "2026-12-10T22:32:10.361479",
     "source_category_ids": [
       2260
     ],
@@ -70387,7 +70381,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:09.494568",
+    "last_updated": "2026-12-10T22:30:22.753742",
     "source_category_ids": [
       1924
     ],
@@ -73066,7 +73060,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:01:47.870576",
+    "last_updated": "2026-12-10T22:32:02.912599",
     "source_category_ids": [
       2260
     ],
@@ -73239,7 +73233,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:41:02.264767",
+    "last_updated": "2026-12-10T22:30:49.539390",
     "source_category_ids": [
       2208
     ],
@@ -73308,7 +73302,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:13:01.046339",
+    "last_updated": "2026-12-10T22:30:53.384474",
     "source_category_ids": [
       2177
     ],
@@ -73684,12 +73678,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%93%d7%92%d7%9d-%d7%94%d7%99%d7%9b%d7%9c-%d7%a9%d7%9e%d7%a0%d7%aa/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%93%D7%92%D7%9D-%D7%94%D7%99%D7%9B%D7%9C-%D7%A9%D7%9E%D7%A0%D7%AA/",
     "product_id": "44453",
     "sku": "7900741",
     "name": "תהילים דגם היכל שמנת",
     "original_price": 18.5,
-    "regular_price": 20,
+    "regular_price": 20.0,
     "price": 22,
     "regular_our_price": 23,
     "description": "",
@@ -73699,21 +73693,19 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a42bef886e934151be48c6801734d3d8mv2.jpeg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_d6c6ba14f6d34de888a2482de7e98366mv2.jpeg"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "תהילים מעוצבים",
+    "parent_category": "תהילים מעוצבים",
     "child_category": "",
     "categories": [
       "תהילים מעוצבים"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T12:33:58.909231",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:10:15.781944+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:32:02.201653",
     "source_category_ids": [
       2260
     ],
@@ -74929,7 +74921,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:59:31.360924",
+    "last_updated": "2026-12-10T22:29:41.668671",
     "source_category_ids": [
       1945
     ],
@@ -75168,7 +75160,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:04:23.202781",
+    "last_updated": "2026-12-10T22:31:03.529018",
     "source_category_ids": [
       1934
     ],
@@ -75683,7 +75675,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:05:01.614090",
+    "last_updated": "2026-12-10T22:31:51.508433",
     "source_category_ids": [
       2260
     ],
@@ -76107,7 +76099,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:43.499893",
+    "last_updated": "2026-12-10T22:30:31.663797",
     "source_category_ids": [
       2023
     ],
@@ -78387,7 +78379,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%A2%D7%98%D7%A8%D7%AA-%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%D7%9D/",
-    "product_id": "",
+    "product_id": "50183",
     "sku": "N842333",
     "name": "תהילים עטרת אור החיים",
     "original_price": 49.0,
@@ -78412,7 +78404,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:08:24.238056",
+    "last_updated": "2026-12-10T22:34:05.677246",
     "source_category_ids": [
       1924
     ],
@@ -78548,12 +78540,12 @@
       "תהילים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:08:37.801463",
+    "last_updated": "2026-12-10T22:33:57.249590",
     "source_category_ids": [
       1924
     ],
@@ -78693,7 +78685,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:08:49.403077",
+    "last_updated": "2026-12-10T22:31:10.626839",
     "source_category_ids": [
       2161
     ],
@@ -80224,7 +80216,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%A4%D7%A8-%D7%A7%D7%99%D7%93%D7%95%D7%A9-%D7%9C%D7%A9%D7%91%D7%AA/",
-    "product_id": "",
+    "product_id": "44251",
     "sku": "2327",
     "name": "ספר קידוש לשבת",
     "original_price": 7.0,
@@ -80251,7 +80243,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:19:48.547035",
+    "last_updated": "2026-12-10T22:29:10.178076",
     "source_category_ids": [
       2018
     ],
@@ -80999,12 +80991,12 @@
       "תהילים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:12:14.800429",
+    "last_updated": "2026-12-10T22:33:59.333593",
     "source_category_ids": [
       1924
     ],
@@ -81351,7 +81343,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:12:39.325427",
+    "last_updated": "2026-12-10T22:33:33.049154",
     "source_category_ids": [
       1924
     ],
@@ -81453,7 +81445,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:12:46.247726",
+    "last_updated": "2026-12-10T22:31:35.489156",
     "source_category_ids": [
       1924
     ],
@@ -82355,7 +82347,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:13:49.086642",
+    "last_updated": "2026-12-10T22:32:15.306985",
     "source_category_ids": [
       2260
     ],
@@ -83178,7 +83170,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:13:03.698452",
+    "last_updated": "2026-12-10T22:30:58.949272",
     "source_category_ids": [
       1907
     ],
@@ -83563,7 +83555,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:15:06.534120",
+    "last_updated": "2026-12-10T22:32:24.386459",
     "source_category_ids": [
       2260
     ],
@@ -87550,7 +87542,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:02.717648",
+    "last_updated": "2026-12-10T22:29:02.130951",
     "source_category_ids": [
       2068
     ],
@@ -87868,7 +87860,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:20:55.744044",
+    "last_updated": "2026-12-10T22:33:23.366165",
     "source_category_ids": [
       2260
     ],
@@ -88726,7 +88718,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A8-%D7%94%D7%AA%D7%95%D7%A8%D7%94-%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%97%D7%99%D7%99%D7%95-%D7%95%D7%9E%D7%A9%D7%A0%D7%AA%D7%95-%D7%A9%D7%9C-%D7%94%D7%92%D7%A8%D7%97-%D7%A7%D7%A0/",
-    "product_id": "",
+    "product_id": "44114",
     "sku": "N1018",
     "name": "שר התורה – תולדות חייו ומשנתו של הגר\"ח קנייבסקי",
     "original_price": 80.0,
@@ -88751,7 +88743,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:22:11.180228",
+    "last_updated": "2026-12-10T22:31:10.412033",
     "source_category_ids": [
       1991
     ],
@@ -89185,12 +89177,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%90%d7%a6%d7%95%d7%9c%d7%94-17-%d7%a1%d7%9e-%d7%a1%d7%92%d7%9c%d7%92%d7%9c/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%90%D7%A6%D7%95%D7%9C%D7%94-17-%D7%A1%D7%9E-%D7%A1%D7%92%D7%9C%D7%92%D7%9C/",
     "product_id": "45617",
     "sku": "716165",
     "name": "תהילים אצולה (17 ס\"מ) סגלגל",
-    "original_price": 57,
-    "regular_price": 63,
+    "original_price": 57.0,
+    "regular_price": 63.0,
     "price": 66,
     "regular_our_price": 73,
     "description": "",
@@ -89207,13 +89199,11 @@
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T13:02:42.007948",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:13:38.701349+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:31:38.107161",
     "source_category_ids": [
       1924
     ],
@@ -89247,7 +89237,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:05:50.009719",
+    "last_updated": "2026-12-10T22:29:50.596965",
     "source_category_ids": [
       2277
     ],
@@ -89806,7 +89796,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:13:44.904009",
+    "last_updated": "2026-12-10T22:28:56.011265",
     "source_category_ids": [
       2023
     ],
@@ -90093,7 +90083,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:24:00.188720",
+    "last_updated": "2026-12-10T22:31:49.401481",
     "source_category_ids": [
       2260
     ],
@@ -90339,7 +90329,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:24:18.002752",
+    "last_updated": "2026-12-10T22:31:42.610697",
     "source_category_ids": [
       1924
     ],
@@ -91029,7 +91019,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:25:09.800583",
+    "last_updated": "2026-12-10T22:32:04.972684",
     "source_category_ids": [
       2260
     ],
@@ -91063,7 +91053,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:25:12.229262",
+    "last_updated": "2026-12-10T22:33:21.953520",
     "source_category_ids": [
       2260
     ],
@@ -91306,7 +91296,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:35.021965",
+    "last_updated": "2026-12-10T22:29:08.173964",
     "source_category_ids": [
       2260
     ],
@@ -92662,7 +92652,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:09.516018",
+    "last_updated": "2026-12-10T22:30:44.175273",
     "source_category_ids": [
       2052
     ],
@@ -93143,7 +93133,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:28:08.004795",
+    "last_updated": "2026-12-10T22:31:53.791602",
     "source_category_ids": [
       2260
     ],
@@ -95003,7 +94993,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:13:36.903183",
+    "last_updated": "2026-12-10T22:28:57.855439",
     "source_category_ids": [
       2076
     ],
@@ -95133,12 +95123,12 @@
       "תהילים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:30:38.863061",
+    "last_updated": "2026-12-10T22:32:50.353462",
     "source_category_ids": [
       1924
     ],
@@ -95484,7 +95474,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:03.774724",
+    "last_updated": "2026-12-10T22:30:56.091702",
     "source_category_ids": [
       1945
     ],
@@ -96684,7 +96674,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%A2%D7%9D-%D7%9E%D7%A0%D7%97%D7%94-%D7%9E%D7%A2%D7%A8%D7%99%D7%91-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A8%D7%9B%D7%94-14-%D7%A1%D7%9E-%D7%A1%D7%A4%D7%A8%D7%93/",
-    "product_id": "",
+    "product_id": "41150",
     "sku": "711125",
     "name": "תהילים עם מנחה מעריב כריכה רכה (14 ס\"מ) ספרד / עוז והדר",
     "original_price": 17.0,
@@ -96709,7 +96699,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:32:50.278605",
+    "last_updated": "2026-12-10T22:34:07.797800",
     "source_category_ids": [
       1924
     ],
@@ -96814,7 +96804,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:32:58.265218",
+    "last_updated": "2026-12-10T22:34:06.329145",
     "source_category_ids": [
       2260
     ],
@@ -97362,7 +97352,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:33:47.723278",
+    "last_updated": "2026-12-10T22:31:56.230633",
     "source_category_ids": [
       2260
     ],
@@ -98667,7 +98657,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:35:38.331739",
+    "last_updated": "2026-12-10T22:33:50.521080",
     "source_category_ids": [
       1924
     ],
@@ -99473,7 +99463,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:36:39.343855",
+    "last_updated": "2026-12-10T22:33:28.181176",
     "source_category_ids": [
       1924
     ],
@@ -99632,12 +99622,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%90%d7%9c%d7%91%d7%95%d7%9e%d7%99-%d7%a4%d7%99%d7%95-%d7%a9%d7%97%d7%95%d7%a8-%d7%a2%d7%95%d7%96-%d7%95%d7%94%d7%93%d7%a8/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%90%D7%9C%D7%91%D7%95%D7%9E%D7%99-%D7%A4%D7%99%D7%95-%D7%A9%D7%97%D7%95%D7%A8-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
     "product_id": "45366",
     "sku": "711703",
     "name": "תהילים אלבומי פיו שחור / עוז והדר",
-    "original_price": 41,
-    "regular_price": 41,
+    "original_price": 41.0,
+    "regular_price": 41.0,
     "price": 48,
     "regular_our_price": 48,
     "description": "",
@@ -99654,13 +99644,11 @@
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T13:22:55.503645",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:15:14.481256+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:31:33.369599",
     "source_category_ids": [
       1924
     ],
@@ -100041,7 +100029,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:37:39.743165",
+    "last_updated": "2026-12-10T22:32:13.327463",
     "source_category_ids": [
       2260
     ],
@@ -100144,7 +100132,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:13:47.767665",
+    "last_updated": "2026-12-10T22:30:16.976174",
     "source_category_ids": [
       2023
     ],
@@ -100247,7 +100235,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:37:53.803427",
+    "last_updated": "2026-12-10T22:33:19.616582",
     "source_category_ids": [
       2260
     ],
@@ -100818,7 +100806,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:05.039439",
+    "last_updated": "2026-12-10T22:29:07.014296",
     "source_category_ids": [
       2058
     ],
@@ -101952,7 +101940,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:40:03.584288",
+    "last_updated": "2026-12-10T22:31:52.314045",
     "source_category_ids": [
       2260
     ],
@@ -102194,7 +102182,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:40:19.619757",
+    "last_updated": "2026-12-10T22:33:46.129021",
     "source_category_ids": [
       1924
     ],
@@ -103531,7 +103519,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:41:55.813056",
+    "last_updated": "2026-12-10T22:33:01.725978",
     "source_category_ids": [
       1924
     ],
@@ -103912,7 +103900,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:42:22.082130",
+    "last_updated": "2026-12-10T22:31:14.779642",
     "source_category_ids": [
       1924
     ],
@@ -104166,12 +104154,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%90%d7%a6%d7%95%d7%9c%d7%94-17-%d7%a1%d7%9e-%d7%9c%d7%91%d7%9f-%d7%a4%d7%a0%d7%99%d7%a0%d7%94/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%90%D7%A6%D7%95%D7%9C%D7%94-17-%D7%A1%D7%9E-%D7%9C%D7%91%D7%9F-%D7%A4%D7%A0%D7%99%D7%A0%D7%94/",
     "product_id": "45615",
     "sku": "716163",
     "name": "תהילים אצולה (17 ס\"מ) לבן פנינה",
-    "original_price": 57,
-    "regular_price": 63,
+    "original_price": 57.0,
+    "regular_price": 63.0,
     "price": 66,
     "regular_our_price": 73,
     "description": "",
@@ -104188,13 +104176,11 @@
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T13:31:34.325894",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:16:00.466399+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:31:37.681446",
     "source_category_ids": [
       1924
     ],
@@ -105867,7 +105853,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:45:01.556115",
+    "last_updated": "2026-12-10T22:33:56.809242",
     "source_category_ids": [
       1924
     ],
@@ -108711,12 +108697,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%90%d7%a6%d7%95%d7%9c%d7%94-17-%d7%a1%d7%9e-%d7%92%d7%95%d7%95%d7%9f-%d7%a2%d7%95%d7%a8-%d7%97%d7%95%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%90%D7%A6%D7%95%D7%9C%D7%94-17-%D7%A1%D7%9E-%D7%92%D7%95%D7%95%D7%9F-%D7%A2%D7%95%D7%A8-%D7%97%D7%95%D7%9D/",
     "product_id": "45614",
     "sku": "716162",
     "name": "תהילים אצולה (17 ס\"מ) גוון עור חום",
-    "original_price": 57,
-    "regular_price": 63,
+    "original_price": 57.0,
+    "regular_price": 63.0,
     "price": 66,
     "regular_our_price": 73,
     "description": "",
@@ -108733,13 +108719,11 @@
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T13:40:28.269829",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:17:03.768612+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:31:35.044088",
     "source_category_ids": [
       1924
     ],
@@ -108849,12 +108833,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%9e%d7%9c%d7%95%d7%9b%d7%94-17-%d7%a1%d7%9e-%d7%92%d7%95%d7%95%d7%9f-%d7%a2%d7%95%d7%a8-%d7%97%d7%95%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%9E%D7%9C%D7%95%D7%9B%D7%94-17-%D7%A1%D7%9E-%D7%92%D7%95%D7%95%D7%9F-%D7%A2%D7%95%D7%A8-%D7%97%D7%95%D7%9D/",
     "product_id": "45633",
     "sku": "716191",
     "name": "תהילים מלוכה (17 ס\"מ) גוון עור חום",
-    "original_price": 76,
-    "regular_price": 84,
+    "original_price": 76.0,
+    "regular_price": 84.0,
     "price": 88,
     "regular_our_price": 97,
     "description": "",
@@ -108871,13 +108855,11 @@
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T13:41:05.604134",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:17:06.556784+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:33:25.146742",
     "source_category_ids": [
       1924
     ],
@@ -109455,7 +109437,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:49:42.801203",
+    "last_updated": "2026-12-10T22:32:50.689612",
     "source_category_ids": [
       1924
     ],
@@ -110972,7 +110954,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:51:43.610358",
+    "last_updated": "2026-12-10T22:31:12.457050",
     "source_category_ids": [
       2161
     ],
@@ -111346,7 +111328,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:13:53.583953",
+    "last_updated": "2026-12-10T22:30:03.073892",
     "source_category_ids": [
       1995
     ],
@@ -112530,12 +112512,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%93%d7%92%d7%9d-%d7%9e%d7%a1%d7%92%d7%a8%d7%aa-%d7%9c%d7%91%d7%9f/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%93%D7%92%D7%9D-%D7%9E%D7%A1%D7%92%D7%A8%D7%AA-%D7%9C%D7%91%D7%9F/",
     "product_id": "44278",
     "sku": "7900505",
     "name": "תהילים דגם מסגרת לבן",
     "original_price": 18.5,
-    "regular_price": 20,
+    "regular_price": 20.0,
     "price": 22,
     "regular_our_price": 23,
     "description": "",
@@ -112546,21 +112528,19 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_4d5df2feffc64a5abcdadc755226645dmv2.jpeg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_bdf68256bc0c41ff87cec73a1d2fb692mv2.jpeg"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "תהילים מעוצבים",
+    "parent_category": "תהילים מעוצבים",
     "child_category": "",
     "categories": [
       "תהילים מעוצבים"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T13:47:44.720784",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:17:38.933022+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:32:10.974176",
     "source_category_ids": [
       2260
     ],
@@ -112632,7 +112612,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:53:49.609992",
+    "last_updated": "2026-12-10T22:32:12.535267",
     "source_category_ids": [
       2260
     ],
@@ -112806,7 +112786,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:51:47.884727",
+    "last_updated": "2026-12-10T22:30:04.152843",
     "source_category_ids": [
       1944
     ],
@@ -114231,7 +114211,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:56:10.105322",
+    "last_updated": "2026-12-10T22:33:48.907514",
     "source_category_ids": [
       1924
     ],
@@ -117005,7 +116985,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:59:40.974393",
+    "last_updated": "2026-12-10T22:31:46.731172",
     "source_category_ids": [
       2260
     ],
@@ -117352,7 +117332,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:00:05.333198",
+    "last_updated": "2026-12-10T22:33:32.589266",
     "source_category_ids": [
       1924
     ],
@@ -117674,7 +117654,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%90%D7%95%D7%AA%D7%99%D7%95%D7%AA-%D7%92%D7%93%D7%95%D7%9C%D7%95%D7%AA-%D7%A4%D7%99%D7%95-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A7%D7%A9%D7%94-20-%D7%A1%D7%9E/",
-    "product_id": "",
+    "product_id": "41177",
     "sku": "715104",
     "name": "תהילים אותיות גדולות פיו כריכה קשה (20 ס\"מ) חום ב. / עוז והדר",
     "original_price": 51.0,
@@ -117701,7 +117681,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:00:30.296762",
+    "last_updated": "2026-12-10T22:31:23.774768",
     "source_category_ids": [
       1924
     ],
@@ -117799,7 +117779,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:00:37.786763",
+    "last_updated": "2026-12-10T22:33:50.841545",
     "source_category_ids": [
       1924
     ],
@@ -119194,7 +119174,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:02:36.797435",
+    "last_updated": "2026-12-10T22:32:04.218006",
     "source_category_ids": [
       2260
     ],
@@ -119262,7 +119242,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:02:41.911572",
+    "last_updated": "2026-12-10T22:31:20.859623",
     "source_category_ids": [
       1924
     ],
@@ -119464,7 +119444,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:02:56.886473",
+    "last_updated": "2026-12-10T22:32:00.215048",
     "source_category_ids": [
       2260
     ],
@@ -120300,7 +120280,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:13:15.645232",
+    "last_updated": "2026-12-10T22:29:12.882923",
     "source_category_ids": [
       1945
     ],
@@ -121798,7 +121778,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:05:52.244382",
+    "last_updated": "2026-12-10T22:33:09.953542",
     "source_category_ids": [
       1924
     ],
@@ -123765,7 +123745,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:08:22.871603",
+    "last_updated": "2026-12-10T22:32:51.367604",
     "source_category_ids": [
       1924
     ],
@@ -123938,7 +123918,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:08:35.340930",
+    "last_updated": "2026-12-10T22:32:52.245537",
     "source_category_ids": [
       1924
     ],
@@ -124113,7 +124093,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:08:48.028835",
+    "last_updated": "2026-12-10T22:33:58.892305",
     "source_category_ids": [
       1924
     ],
@@ -124254,7 +124234,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:09:01.901573",
+    "last_updated": "2026-12-10T22:32:33.301055",
     "source_category_ids": [
       1924
     ],
@@ -124944,7 +124924,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:10:00.497304",
+    "last_updated": "2026-12-10T22:31:22.486850",
     "source_category_ids": [
       1924
     ],
@@ -125048,7 +125028,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:41:04.972152",
+    "last_updated": "2026-12-10T22:30:13.706923",
     "source_category_ids": [
       2260
     ],
@@ -125087,7 +125067,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:10:12.130578",
+    "last_updated": "2026-12-10T22:34:08.315679",
     "source_category_ids": [
       1924
     ],
@@ -125686,7 +125666,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:41:13.414805",
+    "last_updated": "2026-12-10T22:30:53.150570",
     "source_category_ids": [
       1949
     ],
@@ -125695,7 +125675,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%9E%D7%9C%D7%95%D7%9B%D7%94-17-%D7%A1%D7%9E-%D7%A2%D7%95%D7%A8-%D7%91%D7%95%D7%A8%D7%93%D7%95/",
-    "product_id": "",
+    "product_id": "45634",
     "sku": "716192",
     "name": "תהילים מלוכה (17 ס\"מ) עור בורדו",
     "original_price": 76.0,
@@ -125720,7 +125700,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:10:59.798776",
+    "last_updated": "2026-12-10T22:33:26.112676",
     "source_category_ids": [
       1924
     ],
@@ -126126,7 +126106,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:16.789000",
+    "last_updated": "2026-12-10T22:30:14.246367",
     "source_category_ids": [
       1995
     ],
@@ -128346,7 +128326,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:13:11.037727",
+    "last_updated": "2026-12-10T22:30:16.429162",
     "source_category_ids": [
       1995
     ],
@@ -129142,7 +129122,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:13:03.554188",
+    "last_updated": "2026-12-10T22:30:55.663639",
     "source_category_ids": [
       1923
     ],
@@ -129844,7 +129824,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:13:41.939557",
+    "last_updated": "2026-12-10T22:28:54.795067",
     "source_category_ids": [
       2053
     ],
@@ -130537,7 +130517,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%90%D7%95%D7%AA%D7%99%D7%95%D7%AA-%D7%92%D7%93%D7%95%D7%9C%D7%95%D7%AA-%D7%A4%D7%99%D7%95-14-%D7%A1%D7%9E-%D7%97%D7%95%D7%9D-%D7%91%D7%94%D7%99%D7%A8/",
-    "product_id": "",
+    "product_id": "43245",
     "sku": "715102",
     "name": "תהילים אותיות גדולות פיו (14 ס\"מ) חום בהיר / עוז והדר",
     "original_price": 28.0,
@@ -130562,7 +130542,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:17:56.336040",
+    "last_updated": "2026-12-10T22:31:25.784311",
     "source_category_ids": [
       1924
     ],
@@ -130731,7 +130711,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:18:14.316564",
+    "last_updated": "2026-12-10T22:31:44.544833",
     "source_category_ids": [
       2260
     ],
@@ -131550,7 +131530,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:19:26.257006",
+    "last_updated": "2026-12-10T22:32:33.764930",
     "source_category_ids": [
       1924
     ],
@@ -132330,7 +132310,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:20:27.401966",
+    "last_updated": "2026-12-10T22:33:41.175701",
     "source_category_ids": [
       1924
     ],
@@ -133172,14 +133152,14 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%9b%d7%a8%d7%99%d7%9b%d7%94-%d7%a8%d7%9b%d7%949/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A8%D7%9B%D7%949/",
     "product_id": "44192",
     "sku": "7900381",
     "name": "תהילים כריכה רכה",
-    "original_price": 6,
-    "regular_price": 7,
-    "price": 8,
-    "regular_our_price": 9,
+    "original_price": 6.0,
+    "regular_price": 7.0,
+    "price": 8.0,
+    "regular_our_price": 9.0,
     "description": "",
     "full_description": "תיאור תהילים כריכה רכה השבחות בזהב או כסף בכריכה תוכן: בקשה קודם אמירת תהילים. תהילים. בקשה אחר תהילים לחול, בקשה אחר תהילים לשבת. סדר הדלקת נרות שבת. נשמת כל חי ספרדי. נשמת כל חי אשכנזי. ברכת המזון ספרדי. ברכת המזון אשכנזי. מזמור לתודה. תפילת תודה. סדר הפרשת חלה. אגרת הרמב\"ן. תפילה על קברי צדיקים. תפלת הדרך. אשר יצר. גודל :8/12",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_000949909d33495ca8fbe3d268d535bamv2-600x622.jpg",
@@ -133189,21 +133169,19 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_22da3902e9be43839661e0c69baa3803mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_72f5bec152a648a1a167d953576aac88mv2.jpg"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "תהילים מעוצבים",
+    "parent_category": "תהילים מעוצבים",
     "child_category": "",
     "categories": [
       "תהילים מעוצבים"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-20T09:47:35.744439",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:20:20.322088+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:32:48.753489",
     "source_category_ids": [
       2260
     ],
@@ -133344,7 +133322,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:13:03.698452",
+    "last_updated": "2026-12-10T22:30:58.949272",
     "source_category_ids": [
       1907
     ],
@@ -134123,7 +134101,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:13:59.161515",
+    "last_updated": "2026-12-10T22:30:56.322566",
     "source_category_ids": [],
     "source_product_id": 44494,
     "source_catalog_missing": false
@@ -134296,7 +134274,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:12:44.573416",
+    "last_updated": "2026-12-10T22:29:10.697025",
     "source_category_ids": [
       2018
     ],
@@ -136824,7 +136802,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:26:07.519599",
+    "last_updated": "2026-12-10T22:31:21.422358",
     "source_category_ids": [
       1924
     ],
@@ -137413,7 +137391,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:26:52.396235",
+    "last_updated": "2026-12-10T22:31:54.268267",
     "source_category_ids": [
       2260
     ],
@@ -138132,7 +138110,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:27:56.204063",
+    "last_updated": "2026-12-10T22:33:16.428951",
     "source_category_ids": [
       1924
     ],
@@ -142210,7 +142188,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:34:02.966298",
+    "last_updated": "2026-12-10T22:33:09.768935",
     "source_category_ids": [
       1924
     ],
@@ -144735,7 +144713,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:37:12.135420",
+    "last_updated": "2026-12-10T22:33:24.292884",
     "source_category_ids": [
       1924
     ],
@@ -145832,7 +145810,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:38:34.599761",
+    "last_updated": "2026-12-10T22:32:08.838394",
     "source_category_ids": [
       2260
     ],
@@ -146039,7 +146017,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:38:49.389426",
+    "last_updated": "2026-12-10T22:33:22.298201",
     "source_category_ids": [
       2260
     ],
@@ -146210,7 +146188,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:39:01.370950",
+    "last_updated": "2026-12-10T22:32:17.714561",
     "source_category_ids": [
       2260
     ],
@@ -146653,7 +146631,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:40.379252",
+    "last_updated": "2026-12-10T22:30:25.946957",
     "source_category_ids": [
       2225
     ],
@@ -146966,7 +146944,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:39:58.505646",
+    "last_updated": "2026-12-10T22:32:23.410808",
     "source_category_ids": [
       2260
     ],
@@ -147379,7 +147357,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:40:29.758367",
+    "last_updated": "2026-12-10T22:32:32.233806",
     "source_category_ids": [
       2260
     ],
@@ -147485,7 +147463,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:40:37.376150",
+    "last_updated": "2026-12-10T22:31:58.875236",
     "source_category_ids": [
       2260
     ],
@@ -147596,7 +147574,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%93%D7%92%D7%9D-%D7%A9%D7%95%D7%A9%D7%A0%D7%949/",
-    "product_id": "",
+    "product_id": "44191",
     "sku": "7900377",
     "name": "תהילים דגם שושנה",
     "original_price": 6.0,
@@ -147624,7 +147602,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:40:47.394370",
+    "last_updated": "2026-12-10T22:32:29.919295",
     "source_category_ids": [
       2260
     ],
@@ -149850,7 +149828,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:41:44.495086",
+    "last_updated": "2026-12-10T22:30:11.813427",
     "source_category_ids": [
       2053
     ],
@@ -151389,7 +151367,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:41:05.042833",
+    "last_updated": "2026-12-10T22:30:17.086306",
     "source_category_ids": [
       1945
     ],
@@ -151561,7 +151539,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:45:38.846134",
+    "last_updated": "2026-12-10T22:33:43.211392",
     "source_category_ids": [
       1924
     ],
@@ -152007,7 +151985,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:40.379252",
+    "last_updated": "2026-12-10T22:30:25.946957",
     "source_category_ids": [
       2225
     ],
@@ -152773,7 +152751,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:47:10.277493",
+    "last_updated": "2026-12-10T22:32:34.513417",
     "source_category_ids": [
       1924
     ],
@@ -153401,7 +153379,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:47:56.839484",
+    "last_updated": "2026-12-10T22:32:27.873000",
     "source_category_ids": [
       2260
     ],
@@ -153574,7 +153552,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:48:13.250668",
+    "last_updated": "2026-12-10T22:33:50.177873",
     "source_category_ids": [
       1924
     ],
@@ -155382,7 +155360,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:19.597278",
+    "last_updated": "2026-12-10T22:30:28.614418",
     "source_category_ids": [
       1945
     ],
@@ -155555,7 +155533,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:50:59.573910",
+    "last_updated": "2026-12-10T22:33:39.758712",
     "source_category_ids": [
       1924
     ],
@@ -155589,7 +155567,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:37:22.559871",
+    "last_updated": "2026-12-10T22:30:11.045856",
     "source_category_ids": [
       1907
     ],
@@ -156070,7 +156048,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:51:36.064592",
+    "last_updated": "2026-12-10T22:31:30.616568",
     "source_category_ids": [
       1924
     ],
@@ -156900,7 +156878,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:37:28.064276",
+    "last_updated": "2026-12-10T22:29:58.019634",
     "source_category_ids": [
       2051
     ],
@@ -158420,7 +158398,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:19.503219",
+    "last_updated": "2026-12-10T22:30:31.468057",
     "source_category_ids": [
       1995
     ],
@@ -159370,7 +159348,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:55:43.629225",
+    "last_updated": "2026-12-10T22:31:05.196862",
     "source_category_ids": [
       1919
     ],
@@ -159439,7 +159417,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:55:48.299049",
+    "last_updated": "2026-12-10T22:32:01.725374",
     "source_category_ids": [
       2260
     ],
@@ -160379,7 +160357,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:56:58.763528",
+    "last_updated": "2026-12-10T22:31:04.153205",
     "source_category_ids": [
       1987
     ],
@@ -160413,7 +160391,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:19.597278",
+    "last_updated": "2026-12-10T22:30:28.614418",
     "source_category_ids": [
       1945
     ],
@@ -161165,7 +161143,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:57:58.546214",
+    "last_updated": "2026-12-10T22:32:21.690955",
     "source_category_ids": [
       2260
     ],
@@ -162238,7 +162216,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:43.499893",
+    "last_updated": "2026-12-10T22:30:31.663797",
     "source_category_ids": [
       2023
     ],
@@ -162580,7 +162558,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:59:42.115230",
+    "last_updated": "2026-12-10T22:32:52.687365",
     "source_category_ids": [
       1924
     ],
@@ -162682,7 +162660,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:45.450989",
+    "last_updated": "2026-12-10T22:30:50.250219",
     "source_category_ids": [
       1945
     ],
@@ -163998,7 +163976,7 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a7%d7%95%d7%91%d7%a5-%d7%aa%d7%a4%d7%99%d7%9c%d7%95%d7%aa-%d7%91%d7%aa-%d7%9e%d7%9c%d7%9a-%d7%92%d7%93%d7%95%d7%9c-1724/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A7%D7%95%D7%91%D7%A5-%D7%AA%D7%A4%D7%99%D7%9C%D7%95%D7%AA-%D7%91%D7%AA-%D7%9E%D7%9C%D7%9A-%D7%92%D7%93%D7%95%D7%9C-1724/",
     "product_id": "43014",
     "sku": "666",
     "name": "קובץ תפילות בת מלך גדול (17×24 ס\"מ)",
@@ -164024,7 +164002,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:19:56.469776",
+    "last_updated": "2026-12-10T22:30:40.960659",
     "source_category_ids": [
       2092
     ],
@@ -164438,7 +164416,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:01:58.336946",
+    "last_updated": "2026-12-10T22:32:37.279430",
     "source_category_ids": [
       2260
     ],
@@ -165654,7 +165632,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%9E%D7%90%D7%99%D7%A8%D7%99%D7%9D-%D7%9C%D7%91%D7%9F/",
-    "product_id": "",
+    "product_id": "43703",
     "sku": "7900157",
     "name": "תהילים מאירים – לבן",
     "original_price": 24.0,
@@ -165679,7 +165657,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:03:29.147474",
+    "last_updated": "2026-12-10T22:32:58.986961",
     "source_category_ids": [
       1924
     ],
@@ -167369,7 +167347,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%90%D7%91%D7%99%D7%A8-%D7%99%D7%A2%D7%A7%D7%91-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "42125",
     "sku": "531605",
     "name": "תהילים אביר יעקב / עוז והדר",
     "original_price": 48.0,
@@ -167394,7 +167372,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:05:34.635222",
+    "last_updated": "2026-12-10T22:31:19.466429",
     "source_category_ids": [
       1924
     ],
@@ -168100,7 +168078,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:06:25.568501",
+    "last_updated": "2026-12-10T22:33:48.195482",
     "source_category_ids": [
       1924
     ],
@@ -168889,7 +168867,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:07:45.075307",
+    "last_updated": "2026-12-10T22:32:14.605740",
     "source_category_ids": [
       2260
     ],
@@ -169873,7 +169851,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:08:51.987272",
+    "last_updated": "2026-12-10T22:31:44.142226",
     "source_category_ids": [
       2260
     ],
@@ -170565,7 +170543,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:27.518170",
+    "last_updated": "2026-12-10T22:30:52.526364",
     "source_category_ids": [
       1907
     ],
@@ -171568,7 +171546,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:10:53.245089",
+    "last_updated": "2026-12-10T22:31:02.024504",
     "source_category_ids": [
       1986,
       1934
@@ -171984,7 +171962,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%A2%D7%95%D7%A8-21-%D7%A1%D7%9E-%D7%91%D7%A8%D7%95%D7%A0%D7%96%D7%94-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "45346",
     "sku": "711451",
     "name": "תהילים עור (21 ס\"מ) ברונזה / עוז והדר",
     "original_price": 209.0,
@@ -172009,7 +171987,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:11:26.145233",
+    "last_updated": "2026-12-10T22:34:01.435452",
     "source_category_ids": [
       1924
     ],
@@ -172682,7 +172660,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%93%D7%92%D7%9D-%D7%A4%D7%A8%D7%97%D7%99%D7%9D/",
-    "product_id": "",
+    "product_id": "44183",
     "sku": "7900357",
     "name": "תהילים דגם פרחים",
     "original_price": 6.0,
@@ -172710,7 +172688,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:12:19.724360",
+    "last_updated": "2026-12-10T22:32:28.333395",
     "source_category_ids": [
       2260
     ],
@@ -174539,7 +174517,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%A2%D7%95%D7%A8-21-%D7%A1%D7%9E-%D7%97%D7%95%D7%9D-%D7%A2%D7%AA%D7%99%D7%A7-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "45349",
     "sku": "711454",
     "name": "תהילים עור (21 ס\"מ) חום עתיק / עוז והדר",
     "original_price": 209.0,
@@ -174564,7 +174542,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:14:31.600824",
+    "last_updated": "2026-12-10T22:34:03.013354",
     "source_category_ids": [
       1924
     ],
@@ -177194,7 +177172,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%9E%D7%90%D7%99%D7%A8%D7%99%D7%9D-%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99-%D7%A4%D7%95%D7%A8%D7%9E%D7%98-%D7%92%D7%93%D7%95%D7%9C/",
-    "product_id": "",
+    "product_id": "43702",
     "sku": "7900153",
     "name": "תהילים מאירים – צבעוני פורמט גדול",
     "original_price": 33.0,
@@ -177219,7 +177197,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:18:05.066608",
+    "last_updated": "2026-12-10T22:33:00.571933",
     "source_category_ids": [
       1924
     ],
@@ -177393,7 +177371,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:18:17.000694",
+    "last_updated": "2026-12-10T22:33:45.163701",
     "source_category_ids": [
       1924
     ],
@@ -178137,7 +178115,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:19:11.957921",
+    "last_updated": "2026-12-10T22:33:41.791434",
     "source_category_ids": [
       1924
     ],
@@ -178520,7 +178498,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:19:40.387827",
+    "last_updated": "2026-12-10T22:33:08.422843",
     "source_category_ids": [
       1924
     ],
@@ -178604,7 +178582,7 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a7%d7%95%d7%91%d7%a5-%d7%aa%d7%a4%d7%99%d7%9c%d7%95%d7%aa-%d7%91%d7%aa-%d7%9e%d7%9c%d7%9a-%d7%92%d7%93%d7%95%d7%9c-1724/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A7%D7%95%D7%91%D7%A5-%D7%AA%D7%A4%D7%99%D7%9C%D7%95%D7%AA-%D7%91%D7%AA-%D7%9E%D7%9C%D7%9A-%D7%92%D7%93%D7%95%D7%9C-1724/",
     "product_id": "43014",
     "sku": "666",
     "name": "קובץ תפילות בת מלך גדול (17×24 ס\"מ)",
@@ -178630,7 +178608,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:19:56.469776",
+    "last_updated": "2026-12-10T22:30:40.960659",
     "source_category_ids": [
       2092
     ],
@@ -179959,7 +179937,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:21:40.211983",
+    "last_updated": "2026-12-10T22:31:13.432696",
     "source_category_ids": [
       1924
     ],
@@ -180558,7 +180536,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:22:27.792174",
+    "last_updated": "2026-12-10T22:31:05.688442",
     "source_category_ids": [
       1955
     ],
@@ -182608,7 +182586,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:40:56.783428",
+    "last_updated": "2026-12-10T22:29:17.446459",
     "source_category_ids": [
       2060
     ],
@@ -182859,14 +182837,14 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%9b%d7%a8%d7%99%d7%9b%d7%94-%d7%a8%d7%9b%d7%94-%d7%93%d7%92%d7%9d-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d-%d7%95%d7%a8%d7%95%d7%939/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A8%D7%9B%D7%94-%D7%93%D7%92%D7%9D-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%95%D7%A8%D7%95%D7%939/",
     "product_id": "44188",
     "sku": "7900365",
     "name": "תהילים כריכה רכה דגם ירושלים ורוד",
-    "original_price": 6,
-    "regular_price": 7,
-    "price": 8,
-    "regular_our_price": 9,
+    "original_price": 6.0,
+    "regular_price": 7.0,
+    "price": 8.0,
+    "regular_our_price": 9.0,
     "description": "",
     "full_description": "תיאור תהילים כריכה רכה השבחות בזהב או כסף בכריכה תוכן: בקשה קודם אמירת תהילים. תהילים. בקשה אחר תהילים לחול, בקשה אחר תהילים לשבת. סדר הדלקת נרות שבת. נשמת כל חי ספרדי. נשמת כל חי אשכנזי. ברכת המזון ספרדי. ברכת המזון אשכנזי. מזמור לתודה. תפילת תודה. סדר הפרשת חלה. אגרת הרמב\"ן. תפילה על קברי צדיקים. תפלת הדרך. אשר יצר. גודל :8/12",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_ae041885e7cb43ba9f3e90fce6f52f71mv2-600x607.jpg",
@@ -182876,21 +182854,19 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_6a142a157e54430ba500b95ff6740b14mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_1d4ab4fee35d4c9c88f838578754a5d3mv2.jpg"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "תהילים מעוצבים",
+    "parent_category": "תהילים מעוצבים",
     "child_category": "",
     "categories": [
       "תהילים מעוצבים"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-23T09:29:11.285025",
-    "needs_revalidation": true,
-    "revalidation_attempts": 1,
-    "revalidation_checked_at": "2026-11-18T00:25:44.580351+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:32:46.612198",
     "source_category_ids": [
       2260
     ],
@@ -183486,7 +183462,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:26:27.585913",
+    "last_updated": "2026-12-10T22:31:33.546699",
     "source_category_ids": [
       1924
     ],
@@ -183941,7 +183917,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:27:00.474898",
+    "last_updated": "2026-12-10T22:32:48.402119",
     "source_category_ids": [
       2260
     ],
@@ -184148,7 +184124,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:27:15.258012",
+    "last_updated": "2026-12-10T22:31:23.397010",
     "source_category_ids": [
       1924
     ],
@@ -184301,7 +184277,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%93%D7%92%D7%9D-%D7%A6%D7%91%D7%A2%D7%99-%D7%A9%D7%9E%D7%9F9/",
-    "product_id": "",
+    "product_id": "40691",
     "sku": "7901686",
     "name": "תהילים דגם צבעי שמן",
     "original_price": 6.0,
@@ -184330,7 +184306,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:27:27.838463",
+    "last_updated": "2026-12-10T22:32:29.427655",
     "source_category_ids": [
       2260
     ],
@@ -184530,12 +184506,12 @@
       "תהילים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:27:42.724217",
+    "last_updated": "2026-12-10T22:34:03.710325",
     "source_category_ids": [
       1924
     ],
@@ -185598,7 +185574,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:09.516018",
+    "last_updated": "2026-12-10T22:30:44.175273",
     "source_category_ids": [
       2052
     ],
@@ -186624,7 +186600,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:30:24.620701",
+    "last_updated": "2026-12-10T22:34:07.950116",
     "source_category_ids": [
       2003,
       1924
@@ -186935,7 +186911,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:30:50.375948",
+    "last_updated": "2026-12-10T22:31:27.984335",
     "source_category_ids": [
       1924
     ],
@@ -187420,7 +187396,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:31:26.229861",
+    "last_updated": "2026-12-10T22:33:14.410497",
     "source_category_ids": [
       2013,
       1924
@@ -188423,7 +188399,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:32:46.746700",
+    "last_updated": "2026-12-10T22:33:07.865215",
     "source_category_ids": [
       1924
     ],
@@ -188690,7 +188666,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:33:09.215103",
+    "last_updated": "2026-12-10T22:33:06.391513",
     "source_category_ids": [
       1924
     ],
@@ -188899,7 +188875,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:33:26.479601",
+    "last_updated": "2026-12-10T22:32:19.315514",
     "source_category_ids": [
       2260
     ],
@@ -190965,8 +190941,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_3c61fa34b92243a0b27b32d4e8015cafmv2.jpg"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "ספרי הרב רונן חזיזה",
+    "parent_category": "ספרי הרב רונן חזיזה",
     "child_category": "",
     "categories": [
       "ספרי הרב רונן חזיזה",
@@ -190978,7 +190954,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:36:31.766984",
+    "last_updated": "2026-12-10T22:33:13.008429",
     "source_category_ids": [
       2013,
       1924
@@ -191217,7 +191193,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:36:49.282749",
+    "last_updated": "2026-12-10T22:33:44.015324",
     "source_category_ids": [
       1924
     ],
@@ -191730,7 +191706,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:37:44.032909",
+    "last_updated": "2026-12-10T22:32:04.328398",
     "source_category_ids": [
       2260
     ],
@@ -194284,7 +194260,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:16.789000",
+    "last_updated": "2026-12-10T22:30:14.246367",
     "source_category_ids": [
       1995
     ],
@@ -194489,7 +194465,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:41:23.184271",
+    "last_updated": "2026-12-10T22:31:33.152844",
     "source_category_ids": [
       1924
     ],
@@ -196362,7 +196338,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:44:07.713546",
+    "last_updated": "2026-12-10T22:31:19.854912",
     "source_category_ids": [
       1924
     ],
@@ -196605,7 +196581,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:41:13.414805",
+    "last_updated": "2026-12-10T22:30:53.150570",
     "source_category_ids": [
       1949
     ],
@@ -196711,7 +196687,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:44:33.681307",
+    "last_updated": "2026-12-10T22:32:18.166248",
     "source_category_ids": [
       2260
     ],
@@ -196946,7 +196922,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:02:10.213652",
+    "last_updated": "2026-12-10T22:29:13.569703",
     "source_category_ids": [
       1923
     ],
@@ -197122,7 +197098,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:45:08.694342",
+    "last_updated": "2026-12-10T22:31:28.571244",
     "source_category_ids": [
       1924
     ],
@@ -197299,7 +197275,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:45:21.409855",
+    "last_updated": "2026-12-10T22:32:22.431307",
     "source_category_ids": [
       2260
     ],
@@ -197642,7 +197618,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:45:46.635383",
+    "last_updated": "2026-12-10T22:31:14.953989",
     "source_category_ids": [
       1924
     ],
@@ -197676,7 +197652,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:45:48.930284",
+    "last_updated": "2026-12-10T22:31:46.919516",
     "source_category_ids": [
       2260
     ],
@@ -198614,7 +198590,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:13:03.554188",
+    "last_updated": "2026-12-10T22:30:55.663639",
     "source_category_ids": [
       1923
     ],
@@ -198934,7 +198910,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:47:18.449592",
+    "last_updated": "2026-12-10T22:31:58.546657",
     "source_category_ids": [
       2013,
       1924
@@ -199431,7 +199407,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:47:51.014008",
+    "last_updated": "2026-12-10T22:34:00.834266",
     "source_category_ids": [
       1924
     ],
@@ -200015,7 +199991,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:48:36.511016",
+    "last_updated": "2026-12-10T22:31:51.328194",
     "source_category_ids": [
       2260
     ],
@@ -200050,7 +200026,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:48:39.275505",
+    "last_updated": "2026-12-10T22:31:14.431784",
     "source_category_ids": [
       1924
     ],
@@ -201048,7 +201024,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:50:00.471375",
+    "last_updated": "2026-12-10T22:33:56.920885",
     "source_category_ids": [
       1924
     ],
@@ -202511,7 +202487,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:51:50.266519",
+    "last_updated": "2026-12-10T22:33:10.496635",
     "source_category_ids": [
       1924
     ],
@@ -203062,7 +203038,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:52:39.861126",
+    "last_updated": "2026-12-10T22:31:06.115292",
     "source_category_ids": [
       1934
     ],
@@ -203730,14 +203706,14 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%9e%d7%99%d7%a0%d7%99-%d7%93%d7%92%d7%9d-%d7%9e%d7%a1%d7%92%d7%a8%d7%aa-%d7%a2%d7%9c%d7%94-%d7%96%d7%94%d7%91/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%9E%D7%99%D7%A0%D7%99-%D7%93%D7%92%D7%9D-%D7%9E%D7%A1%D7%92%D7%A8%D7%AA-%D7%A2%D7%9C%D7%94-%D7%96%D7%94%D7%91/",
     "product_id": "44337",
     "sku": "7900577",
     "name": "תהילים מיני דגם מסגרת עלה זהב",
-    "original_price": 12,
-    "regular_price": 14,
-    "price": 14,
-    "regular_our_price": 16,
+    "original_price": 12.0,
+    "regular_price": 14.0,
+    "price": 14.0,
+    "regular_our_price": 16.5,
     "description": "",
     "full_description": "תיאור תהילים מיני עם כתב גדול ברור וקריא! מגיע עם נרתיק P.V.C הטבעה מזהב . אורך: 8 ס\"מ רוחב: 8 ס\"מ",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_4f01f605776045f2b59be2b453aad867mv2-600x600.jpg",
@@ -203746,21 +203722,19 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_89b9e4be0ec9499d82a21576eb03d3dbmv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a5c8e6e417fa423ea38a971caa2597cbmv2.jpg"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "תהילים מעוצבים",
+    "parent_category": "תהילים מעוצבים",
     "child_category": "",
     "categories": [
       "תהילים מעוצבים"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-24T09:41:15.183440",
-    "needs_revalidation": true,
-    "revalidation_attempts": 1,
-    "revalidation_checked_at": "2026-11-18T00:53:45.260124+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:33:21.539964",
     "source_category_ids": [
       2260
     ],
@@ -204200,7 +204174,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:54:20.622882",
+    "last_updated": "2026-12-10T22:32:21.372450",
     "source_category_ids": [
       2260
     ],
@@ -204303,7 +204277,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:54:28.702194",
+    "last_updated": "2026-12-10T22:33:43.752303",
     "source_category_ids": [
       1924
     ],
@@ -204542,7 +204516,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:54:46.034451",
+    "last_updated": "2026-12-10T22:33:00.913919",
     "source_category_ids": [
       1924
     ],
@@ -205475,7 +205449,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:55:52.073333",
+    "last_updated": "2026-12-10T22:33:03.753583",
     "source_category_ids": [
       1924
     ],
@@ -205856,13 +205830,13 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%93%d7%92%d7%9d-%d7%9e%d7%a1%d7%92%d7%a8%d7%aa-%d7%95%d7%a8%d7%95%d7%939/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%93%D7%92%D7%9D-%D7%9E%D7%A1%D7%92%D7%A8%D7%AA-%D7%95%D7%A8%D7%95%D7%939/",
     "product_id": "44450",
     "sku": "7900729",
     "name": "תהילים דגם מסגרת ורוד",
     "original_price": 18.5,
-    "regular_price": 20,
-    "price": 21,
+    "regular_price": 20.0,
+    "price": 22,
     "regular_our_price": 23,
     "description": "",
     "full_description": "תיאור תהילים דגם מסגרת ורוד כתב גדול אותיות מאירות עיניים. עם סימניה. כריכה קשה. הטבעות והשבחות בכריכה. צבע ורוד גודל: 13/18 תוכן: תהילים. תפלה לחולה. שינוי שם לחולה. תפלת מנחה. תפילת ערבית. ספירת העומר. ברכת המזון. שבע ברכות. מעין שלוש ותפילת הדרך.",
@@ -205871,21 +205845,19 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_cd0e7d1fc3824ee38f95e90db9159ec6mv2.jpeg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_3a6e5675c85947dd867a9a4921426dddmv2.jpeg"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "תהילים מעוצבים",
+    "parent_category": "תהילים מעוצבים",
     "child_category": "",
     "categories": [
       "תהילים מעוצבים"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-24T09:44:45.667599",
-    "needs_revalidation": true,
-    "revalidation_attempts": 1,
-    "revalidation_checked_at": "2026-11-18T00:56:25.508113+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:32:08.681296",
     "source_category_ids": [
       2260
     ],
@@ -206861,7 +206833,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:34.444412",
+    "last_updated": "2026-12-10T22:30:41.606710",
     "source_category_ids": [
       1924
     ],
@@ -206929,7 +206901,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:57:41.329644",
+    "last_updated": "2026-12-10T22:33:41.468416",
     "source_category_ids": [
       1924
     ],
@@ -207098,7 +207070,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:57:54.534359",
+    "last_updated": "2026-12-10T22:32:47.600759",
     "source_category_ids": [
       2260
     ],
@@ -207234,7 +207206,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:58:04.560517",
+    "last_updated": "2026-12-10T22:33:45.757533",
     "source_category_ids": [
       1924
     ],
@@ -208269,7 +208241,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:59:31.360924",
+    "last_updated": "2026-12-10T22:29:41.668671",
     "source_category_ids": [
       1945
     ],
@@ -234065,7 +234037,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:07.348878",
+    "last_updated": "2026-12-10T22:31:38.436871",
     "source_category_ids": [
       1924
     ],
@@ -234099,7 +234071,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:07.576375",
+    "last_updated": "2026-12-10T22:31:41.835864",
     "source_category_ids": [
       1924
     ],
@@ -234133,7 +234105,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:51.041310",
+    "last_updated": "2026-12-10T22:32:31.879038",
     "source_category_ids": [
       1924
     ],
@@ -234167,7 +234139,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:08.841682",
+    "last_updated": "2026-12-10T22:32:41.511673",
     "source_category_ids": [
       1924
     ],
@@ -234201,7 +234173,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:09.342387",
+    "last_updated": "2026-12-10T22:32:45.548758",
     "source_category_ids": [
       1924
     ],
@@ -234272,7 +234244,7 @@
         "כסף"
       ]
     },
-    "last_updated": "2026-12-09T13:22:10.839193",
+    "last_updated": "2026-12-10T22:32:54.659207",
     "source_category_ids": [
       2260
     ],
@@ -234343,7 +234315,7 @@
         "כסף"
       ]
     },
-    "last_updated": "2026-12-09T13:33:52.160371",
+    "last_updated": "2026-12-10T22:32:54.992979",
     "source_category_ids": [
       2260
     ],
@@ -234414,7 +234386,7 @@
         "כסף"
       ]
     },
-    "last_updated": "2026-12-09T13:22:11.400726",
+    "last_updated": "2026-12-10T22:32:55.311239",
     "source_category_ids": [
       2260
     ],
@@ -234448,7 +234420,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:11.550705",
+    "last_updated": "2026-12-10T22:32:56.960407",
     "source_category_ids": [
       1924
     ],
@@ -234483,7 +234455,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:11.617684",
+    "last_updated": "2026-12-10T22:33:16.654538",
     "source_category_ids": [
       2236
     ],
@@ -234517,7 +234489,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:12.180076",
+    "last_updated": "2026-12-10T22:33:34.655685",
     "source_category_ids": [
       2236
     ],
@@ -234551,7 +234523,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:13.712652",
+    "last_updated": "2026-12-10T22:33:39.086968",
     "source_category_ids": [
       1924
     ],
@@ -234585,7 +234557,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:56.284849",
+    "last_updated": "2026-12-10T22:33:52.645666",
     "source_category_ids": [
       2260
     ],
@@ -234619,7 +234591,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:13.768124",
+    "last_updated": "2026-12-10T22:34:09.755357",
     "source_category_ids": [
       1924
     ],
@@ -285305,7 +285277,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:48.302652",
+    "last_updated": "2026-12-10T22:31:03.420534",
     "source_category_ids": [
       1934
     ],
@@ -285339,7 +285311,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:49.053834",
+    "last_updated": "2026-12-10T22:31:40.549441",
     "source_category_ids": [
       1924
     ],
@@ -285373,7 +285345,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:50.727098",
+    "last_updated": "2026-12-10T22:32:30.294695",
     "source_category_ids": [
       1924
     ],
@@ -285407,7 +285379,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:50.930652",
+    "last_updated": "2026-12-10T22:32:31.395153",
     "source_category_ids": [
       1924
     ],
@@ -285441,7 +285413,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:50.873873",
+    "last_updated": "2026-12-10T22:32:39.144624",
     "source_category_ids": [
       1924
     ],
@@ -285475,7 +285447,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:51.135215",
+    "last_updated": "2026-12-10T22:32:41.083878",
     "source_category_ids": [
       1924
     ],
@@ -285509,7 +285481,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:51.602345",
+    "last_updated": "2026-12-10T22:32:43.596792",
     "source_category_ids": [
       1924
     ],
@@ -285543,7 +285515,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:52.694473",
+    "last_updated": "2026-12-10T22:32:57.295841",
     "source_category_ids": [
       1924
     ],
@@ -285611,7 +285583,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:53.686874",
+    "last_updated": "2026-12-10T22:33:34.981005",
     "source_category_ids": [
       2236
     ],
@@ -285645,7 +285617,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:54.249405",
+    "last_updated": "2026-12-10T22:33:39.509934",
     "source_category_ids": [
       1924
     ],
@@ -285679,7 +285651,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:56.179126",
+    "last_updated": "2026-12-10T22:33:52.488161",
     "source_category_ids": [
       2260
     ],
@@ -285713,7 +285685,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:56.230690",
+    "last_updated": "2026-12-10T22:33:54.116649",
     "source_category_ids": [
       2260
     ],
@@ -285747,7 +285719,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:56.395085",
+    "last_updated": "2026-12-10T22:33:54.705884",
     "source_category_ids": [
       2260
     ],
@@ -288844,7 +288816,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:46:52.479696",
+    "last_updated": "2026-12-10T22:32:39.462850",
     "source_category_ids": [
       1924
     ],
@@ -288878,7 +288850,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:44.276547",
+    "last_updated": "2026-12-10T22:32:56.648764",
     "source_category_ids": [
       1924
     ],
@@ -288912,7 +288884,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:46:53.272289",
+    "last_updated": "2026-12-10T22:33:18.377716",
     "source_category_ids": [
       1924
     ],
@@ -288946,7 +288918,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:46:53.855342",
+    "last_updated": "2026-12-10T22:34:10.130782",
     "source_category_ids": [
       1924
     ],
@@ -319229,7 +319201,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:43.154539",
+    "last_updated": "2026-12-10T22:31:42.236844",
     "source_category_ids": [
       1924
     ],
@@ -319263,7 +319235,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:44.145114",
+    "last_updated": "2026-12-10T22:32:46.428907",
     "source_category_ids": [
       1924
     ],
@@ -319297,7 +319269,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:44.484177",
+    "last_updated": "2026-12-10T22:33:36.316809",
     "source_category_ids": [
       1924
     ],
@@ -319331,7 +319303,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:44.741882",
+    "last_updated": "2026-12-10T22:34:10.277703",
     "source_category_ids": [
       1924
     ],
@@ -320673,8 +320645,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-05-at-13.53.44.jpeg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-05-at-13.53.44-1-1-rotated.jpeg"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "כללי",
+    "parent_category": "כללי",
     "child_category": "",
     "categories": [
       "תהילים"
@@ -320685,7 +320657,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:07:54.211081",
+    "last_updated": "2026-12-10T22:33:12.835117",
     "source_category_ids": [
       1924
     ],
@@ -320753,7 +320725,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:07:55.704201",
+    "last_updated": "2026-12-10T22:33:34.384533",
     "source_category_ids": [
       1924
     ],
@@ -320787,7 +320759,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:21.675573",
+    "last_updated": "2026-12-10T22:33:36.659432",
     "source_category_ids": [
       1924
     ],
@@ -340840,7 +340812,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:21.309529",
+    "last_updated": "2026-12-10T22:32:42.337983",
     "source_category_ids": [
       1924
     ],
@@ -341735,7 +341707,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:15.225600",
+    "last_updated": "2026-12-10T22:31:39.978116",
     "source_category_ids": [
       1924
     ],
@@ -341769,7 +341741,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:15.032308",
+    "last_updated": "2026-12-10T22:32:40.395872",
     "source_category_ids": [
       1924
     ],
@@ -341803,7 +341775,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:15.084243",
+    "last_updated": "2026-12-10T22:32:42.911463",
     "source_category_ids": [
       1924
     ],
@@ -341837,7 +341809,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:37:18.823999",
+    "last_updated": "2026-12-10T22:34:11.786905",
     "source_category_ids": [
       1924
     ],
@@ -355606,7 +355578,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:37:18.648483",
+    "last_updated": "2026-12-10T22:33:52.138816",
     "source_category_ids": [
       2260
     ],
@@ -355640,7 +355612,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:37:18.701005",
+    "last_updated": "2026-12-10T22:33:54.459201",
     "source_category_ids": [
       2260
     ],
@@ -389387,6 +389359,502 @@
       2263
     ],
     "source_product_id": 91691,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/a-daily-dose-of-bitachon-paperback/",
+    "product_id": "76698",
+    "sku": "AR-DDOBP",
+    "name": "A Daily Dose of Bitachon Paperback",
+    "original_price": 57.0,
+    "regular_price": 57.0,
+    "price": 66,
+    "regular_our_price": 66,
+    "description": "",
+    "full_description": "תיאור WATCH: Rabbi David Sutton on the Bitachon Book That Will Change Your Life! Bitachon. How to get it. How to strengthen it. How to learn to rely on Hashem. In every part of our lives. Bitachon – knowing that you can fully rely on Hashem, and only on Hashem — is an essential part of our Chovos HaLevavos, our “service of the heart.” It is the wondrous gift that enables us to enjoy the blessing of “menuchas hanefesh” – a hard-to-define concept that includes serenity, tranquility, and peace of mind. Rabbi David Sutton, author of many important works including Beis HaLevi on Bitachon and Embrace Shabbos, shares with us more than 130 readings, designed for the consistent daily use that enables truly effective change. Drawn from the classic wisdom of the Chovos HaLevavos Shaar HaBitachon, these insights into this “service of the heart” are remarkably contemporary, speaking to our own challenges. Each reading ends with a practical takeaway, ensuring that we incorporate bitachon into our everyday encounters. And of course, Rabbi Sutton shares stories that show us the amazing power of bitachon. In these readings we will learn how to reframe our thoughts. We will explore hashgachah pratis. We will see how to properly balance hishtadlus, human effort, with bitachon in Hashem, and how to strengthen our connection to Hashem both in good times and hard ones. Fitness experts say that to keep your heart strong and healthy, you need to do a cardio workout. And you need to do it regularly and consistently. It’s the same with bitachon: To keep your “service of the heart” strong and healthy – you need a daily workout. And that’s what this book gives you: A cardio workout of the spirit!",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4350.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4350.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/uB5mMX.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/5kfB2M.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/kkaseF.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/TaGbnu.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/MUyWVH.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/MJS7cI.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/52XVc5.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/a4P47F.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/lkMZO7.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:41.274387",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 76698,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/a-daily-dose-of-torah-series-1-vol-10-weeks-of-korach-through-pinchas/",
+    "product_id": "76859",
+    "sku": "AR-DD10H",
+    "name": "A DAILY DOSE OF TORAH SERIES 1 Vol 10: Weeks of Korach through Pinchas",
+    "original_price": 84.0,
+    "regular_price": 84.0,
+    "price": 97,
+    "regular_our_price": 97,
+    "description": "",
+    "full_description": "תיאור For people on the go. For people who make their minutes count. For people who want the stimulation of classic Torah sources every single day. Even if you have a regular learning program, A Daily Dose will add more learning and excitement to your day – every day! This volume provides 4 weeks – that’s 28 days – of provocative and enjoyable Daily Doses of Torah study, for the weeks of Korach through Pinchas Each day’s learning program includes: A Torah Thought for the Day Mishnah of the Day Gems from the Gemara A Mussar Thought for the Day Halachah of the Day A Closer Look at the Siddur Question for the Day Taste of Lomdus (once a week) All in 18 minutes a day! Receive every volume of the current Daily Dose of Torah series 2 weeks before the beginning of that volumes Torah study! Order now and never miss a volume. Click HERE for more information and to sign up.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4333.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4333.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:41.503185",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 76859,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/arise-and-sing/",
+    "product_id": "77645",
+    "sku": "AR-ARISH",
+    "name": "Arise and Sing",
+    "original_price": 91.0,
+    "regular_price": 91.0,
+    "price": 105,
+    "regular_our_price": 105,
+    "description": "",
+    "full_description": "תיאור Unlock the Blessing of Your Day! In those first moments of the day, we raise our eyes to Heaven in thanks. We begin with gratitude, connection and prayer — with Birchas HaShachar, the Morning Blessings — precious words for a precious time of day. Following the format of his bestselling work, Nishmas: Song of the Soul, Rabbi Yisroel Besser brings us a a riveting combination of insights based on the classic commentaries and true stories that inspire and enlighten us. Transform the first moments of your day by discovering the power and potency of its prayers, and you will realize that the morning tefillos are not just for morning, but for every moment of every day. Change Your Entire Day by Learning the Power of Birchas HaShachar r",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4084.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4084.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/YvSOck.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/x5v9q5.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ypomll.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/KCyEVj.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/H3TqTr.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/yRDpmu.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:43.749792",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 77645,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/edmond-j-safra-french-ed-talmud-08-eruvin-vol-2-52b-105a/",
+    "product_id": "79579",
+    "sku": "AR-FTER2",
+    "name": "Edmond J. Safra – French Ed Talmud [#08] – Eruvin Vol 2 (52b-105a)",
+    "original_price": 192.0,
+    "regular_price": 192.0,
+    "price": 221,
+    "regular_our_price": 221,
+    "description": "",
+    "full_description": "תיאור ArtScroll’s French Revolution continues! The Edmond J. Safra French Edition Talmud The Schottenstein Edition Talmud Bavli sparked an ongoing revolution in the Jewish world, opening the Talmud’s vast wisdom to hundreds of thousands. The Schottenstein Edition Hebrew Talmud continued bringing ArtScroll’s innovative features to tens of thousands more. And then it was the turn for French speakers to rejoice, with the publication of the  Edmond J. Safra French Edition Talmud.  In France, Switzerland, Belgium, Israel, and Canada, French speakers could now enjoy the many features of the Schottenstein Edition, beautifully adapted into French by a team of scholars, translators, and editors. Every volume includes the features that made the Schottenstein Edition Talmud a household word – and all in beautiful French! Every word of the text appears, vowelized and translated Each phrase is explained so that the reader understands the reasoning and flow Each question, answer, proof and rebuttal is introduced so that the reader will know where the Gemara is taking him Notes expand on the explanation of the Gemara’s points, and explain unfamiliar ideas without interrupting the flow of the text Detailed diagrams Introductions to the entire tractate and to each topic, wherever necessary Glossary explains key expressions in each tractate Rashi headings in bold type Each translation page faces Gemara page of the classic Vilna Shas 9 x 12 page size Acid-free paper Magnificent specially sculpted cover Reinforced deluxe library binding for long use Ribbon-marker",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4870.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4870.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/PWrF7Q.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/oTaJ4Z.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:43.688313",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 79579,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/embrace-shabbos/",
+    "product_id": "79842",
+    "sku": "AR-ESHH",
+    "name": "Embrace Shabbos",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור Something incredibly powerful and wonderful is waiting for you. Unlock the treasure chest…. Unwrap the gift…. Discover the password… Learn to Embrace Shabbos. Shabbos can be so meaningful, so beautiful. It can bring us limitless spiritual, emotional, and physical benefits. Indeed, as we see in this important and compelling work, it enables us to become partners with Hashem Himself. But we've got to know how. Embrace Shabbos gives us tools and techniques to unlock the enormous potential that lies in every single Shabbos, as well as dozens upon dozens of stories to inspire us to make Shabbos central in our lives. In these pages we will discover how to: Prepare for Shabbos all week long Go into Shabbos with calm serenity Avoid anger on Shabbos (and during the week!) Feel the day's holiness Use the power of prayer on Shabbos Really enjoy zemiros Enhance Shabbos family time Use Shabbos to strengthen our emunah We embrace someone we love. Someone we care for. Someone we've waited for and longed to see. Now, we will learn to embrace Shabbos. And our lives will never be the same. Watch our Inside Artscroll interview with the author, Rabbi David Sutton",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4726.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4726.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/UQwMZh.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ASx0LH.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/8hA9Oq.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/s5s69N.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ccsYu5.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/8LKzpo.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:44.100211",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 79842,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/heavens-tears/",
+    "product_id": "81088",
+    "sku": "AR-HTEH",
+    "name": "Heaven’s Tears",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור Her grandfather, youngest son of the revered Sanzer Rebbe, the Divrei Chaim, had promised her she would survive. Was it possible? Sima Halberstam Preiser grew up in a majestic chassidic household, related to many of the great Rebbes. Tell me a story of t",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5218.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5218.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Fm6O0Y.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/qzza9k.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/zhzVEU.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/m4BwHp.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Oa7gtB.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/2ETbl4.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/MWUv42.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/pyyMM0.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:45.541382",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 81088,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/kleinman-ed-midrash-rabbah-bereishis-vol-4-parshiyos-vayeishev-vayechi/",
+    "product_id": "82295",
+    "sku": "AR-MRBR4",
+    "name": "Kleinman Ed Midrash Rabbah: Bereishis Vol 4 Parshiyos Vayeishev – Vayechi",
+    "original_price": 173.0,
+    "regular_price": 173.0,
+    "price": 199,
+    "regular_our_price": 199,
+    "description": "",
+    "full_description": "תיאור If you want to unlock the spiritual and ethical treasures of Jewish thought… If you want to share the insights and brilliance of Midrashic commentators, both classic and contemporary… If you want to discover the depth and beauty of the Midrash… Now is the time to begin. A monumental and magnificent new Torah project: The Kleinman Edition Midrash Rabbah Like the Talmud, the Midrash is part of the Oral Law. The Midrash delves into the spiritual essence of the revealed Torah. It adds many missing details of the Torah’s narrative, and provides the ethical tradition that was passed down orally from generation to generation. Midrash Rabbah is the best known and most widely studied of all the Midrashic works. The Kleinman Edition Midrash Rabbah is a 16-volume project covering all of Midrash Rabbah, on the entire Chumash and the Five Megillahs. The inaugural volume (volume 2 of the entire series) covers Sefer Bereishis/Genesis, from Parashas Lech Lecha through Parashas Toldos. The Kleinman Edition Midrash Rabbah features: The Hebrew text, newly typeset, on pages facing the English translation and commentary Many classic Hebrew commentaries, including Rashi, Matnos Kehunah, Eitz Yosef, and Maharzu, plus the out-of-print classic Eshed HaNechalim — All newly typeset on the Hebrew page ArtScroll/Mesorah’s acclaimed phrase-by-phrase translation and elucidation of the Midrash text, created by an international team of Torah scholars for optimum understanding of the Midrash Explanatory footnotes to help clarify difficult passages and concepts A special Insights section that amplifies or complements our elucidated text and notes and at times brings a contemporary focus to the timeless words of the Midrash Insights: Midrashic teachings enriching our contemporary understanding The Midrash has been the source of Jewish ethical and spiritual teachings for millennia, and has been mined for its treasures particularly by the masters of Mussar and Chassidic thought. In the unique Insi",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6236.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6236.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cmZ3gN.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cUgTDg.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/tqjXS1.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/IikOzV.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/D4Kyhj.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:46.429079",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 82295,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/ncsy-bencher-pocket-size-pink-cover/",
+    "product_id": "85505",
+    "sku": "AR-U-PBEN",
+    "name": "NCSY Bencher Pocket Size / Pink Cover",
+    "original_price": 15.0,
+    "regular_price": 15.0,
+    "price": 17.5,
+    "regular_our_price": 17.5,
+    "description": "",
+    "full_description": "תיאור The NCSY Bencher is immensely popular for use in homes, synagogues, schools, youth groups and camps, as well as for weddings, bar and bas mitzvahs, and other simchos. With clear Hebrew and English type, a new translation, and complete, easy-to-read transliteration of the benching, kiddush, blessings, zemiros, and songs for all occasions, it is available with white, silver or full-color covers. May be imprinted. Newly revised with added zemiros and popular songs.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7711.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7711.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:46.317317",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 85505,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-daf-yomi-ed-talmud-english-16-succah-vol-2-29b-56b/",
+    "product_id": "88939",
+    "sku": "AR-DTSU2",
+    "name": "Schottenstein Daf Yomi Ed Talmud English [#16] – Succah Vol 2 (29b-56b)",
+    "original_price": 159.0,
+    "regular_price": 159.0,
+    "price": 183,
+    "regular_our_price": 183,
+    "description": "",
+    "full_description": "תיאור For many years, travelers have been asking for a smaller, lighter, edition of the Schottenstein Edition of the Talmud. Finally – it’s here! Every word of the full-size edition is here, but on a compact 7 x 10 page      size — lighter, with thinner paper.Learning is everywhere     — “when you are at home or on the road.” So now, in     addition to your full-size Gemara at home, you can now have a “travel    Gemara” for times when you need something more portable for the          road.As new volumes in the full-size Schottenstein Edition are         published in the series, we plan to publish this smaller, Daf Yomi size Edition, as well, so you can keep up with Daf Yomi or expand your sets on an ongoing basis. So — if you want the advantages of the full-size    edition, you’ll still have it. But if you’re a traveler who needs a smaller   size or your budget is tight, the “blatt Gemara” can still be yours, and you can take it with you.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4663.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4663.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/UyCiep.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/nGUU07.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/6LiHx3.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/RYnE30.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:47.330654",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 88939,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-daf-yomi-ed-talmud-english-59-menachos-vol-2-38a-72b-with-menukad-tzuras-hadaf/",
+    "product_id": "89211",
+    "sku": "AR-DTNME2",
+    "name": "Schottenstein Daf Yomi Ed Talmud English [#59] – Menachos Vol 2 (38a-72b)) with Menukad Tzuras HaDaf",
+    "original_price": 159.0,
+    "regular_price": 159.0,
+    "price": 183,
+    "regular_our_price": 183,
+    "description": "",
+    "full_description": "תיאור All the features of the classic ArtScroll Talmud, with the the Talmud text, Rashi and Tosafos of the Oz VeHadar tzuras hadaf fully vowelized. For many years, travelers have been asking for a smaller, lighter, edition of the Schottenstein Edition of the Talmud. Finally – it’s here! Every word of the full-size edition is here, but on a compact 7 x 10 page size lighter, with thinner paper. Learning is everywhere when you are at home or on the road So now, in addition to your full-size Gemara at home, you can now have a ôtravel Gemaraö for times when you need something more portable for the road. As new volumes in the full-size Schottenstein Edition are published in the series, we plan to publish this smaller, Daf Yomi size Edition, as well, so you can keep up with Daf Yomi or expand your sets on an ongoing basis. So if you want the advantages of the full-size edition, you’ll still have it. But if you’re a traveler who needs a smaller size or your budget is tight, the ôblatt Gemara can still be yours, and you can take it with you.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-8070.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-8070.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:48.382621",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 89211,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-travel-ed-yerushalmi-talmud-english-terumos-1b-folios-25b-55a/",
+    "product_id": "91759",
+    "sku": "AR-YTRTR1B",
+    "name": "Schottenstein Travel Ed Yerushalmi Talmud – English Terumos 1B (Folios 25b-55a)",
+    "original_price": 50.0,
+    "regular_price": 50.0,
+    "price": 58,
+    "regular_our_price": 58,
+    "description": "",
+    "full_description": "תיאור From early morning till late at night, people are using their Schottenstein Talmud volumes and enriching their lives with the word of Hashem. Now – thanks to this new ultra-lightweight, paperback TRAVEL EDITION – more people than ever will be able to take Torah with them, on land, and in the air. A durable paperback book that slips easily into a briefcase or carry-on bag Includes every word of the English elucidation and commentary found in the full-size edition Less than a third the weight of the regular hard-cover Daf Yomi Edition the same high quality paper and printing you expect from ArtScroll/Mesorah",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7973.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7973.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:48.320106",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 91759,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/the-wisdom-in-the-hebrew-months/",
+    "product_id": "98381",
+    "sku": "AR-WHMH",
+    "name": "The Wisdom In The Hebrew Months",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור This book is unique and its author is a marvel. First the book. Classic works of Jewish thought teach that each of the twelve lunar months corresponds to one of the twelve tribes. What do the months and the respective tribes have in common? The sacred works teach also that the four letters of Hashem’s sacred Name can be rearranged in twelve different ways, and each of these twelve Name Combinations corresponds to one of the twelve months. Another mystery: What is the significance of these twelve different spellings? What do they tell us about the Creator? And what is the relationship of the month to the spelling? And to the tribes? And to the Heavenly constellations? One mystery after another – and nowhere are they explained in English. Until now. The Wisdom in the Hebrew Months opens the door to a new dimension of understanding. Drawing upon the full breadth of Talmudic, Midrashic, and Rabbinic literature, this work sheds new light on the months of the year, the tribes of Israel, and the ways that Hashem relates to His people. It is engrossing, interesting, stimulating, and provocative. Zvi Ryzman of Los Angeles is a phenomenon. He is the embodiment of the Rabbinic teaching that one should combine Torah with commerce – yet give priority to the bais midrash over the office. He is a noted Torah scholar, lecturer, author and philanthropist, and the winner of the Jerusalem Prize for his many Hebrew volumes of Ratz K’zvi. His shiurim in Israel and America are attended by renowned rabbinic leaders. He possesses a fertile mind and a passion to share his brilliance with others, through the written and spoken word. In this book he explains how the Hebrew months are filled with fascination and meaning. The reader will marvel at the wisdom in the yearly cycle – and never look at a calendar the same way. To hear a fascinating interview  with the author, click  Here",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7777.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7777.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/B2bCZR.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/48wRP9.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/BvXQj2.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/NW7EIH.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/FexEIC.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/0YDOv0.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/nnABaF.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/zJNd2O.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ZUj7bB.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:50.368613",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 98381,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/zichron-meir-edition-of-targum-onkelos-slipcased-set/",
+    "product_id": "100336",
+    "sku": "AR-ONKHS",
+    "name": "Zichron Meir Edition of Targum Onkelos – Slipcased Set",
+    "original_price": 634.0,
+    "regular_price": 634.0,
+    "price": 730,
+    "regular_our_price": 730,
+    "description": "",
+    "full_description": "תיאור Set now Complete! Targum Onkelos – the translation of the Chumash into Aramaic by Onkelos – is so important that the Sages included it in the obligation to read the weekly Chumash portion shnayim mikra v’echad Targum” the Torah text twice andTargum Onkelos once. Now you will be able to gain a better understanding of the interpretation of Onkelos and enhance your understanding of Chumash. ArtScroll proudly presents the Zichron Meir Edition of Targum Onkelos: The definitive Aramaic interpretive translation of the Torah, elucidated and annotated. The Zichron Meir Edition of Targum Onkelos includes: Chumash, Rashi, and Targum Onkelos fully vowelized An elucidation of Targum Onkelos, following the style of the Sapirstein Edition of Rashi and other ArtScroll classics An interlinear design, with the words of Targum Onkelos placed directly under the Hebrew of the Chumash text A flowing translation of the Chumash, based on the Stone Chumash. This includes words marked in bold when the translation differs from that of Onkelos Text that is highlighted when Onkelos deviates from the literal translation into his own interpretation Notes that explain and clarify those places where Onkelos appears to add his own phrase or where he deviates from the simple meaning of the verse. Footnotes that include background information and insights of other commentators",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6373.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6373.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/eoM6UR.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/9YfAJ9.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/MR5BDy.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/AzWaAW.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/o5gtuo.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:28:50.675072",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 100336,
     "source_catalog_missing": false
   }
 ]
