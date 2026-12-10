@@ -5450,7 +5450,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:28:56.880865",
+    "last_updated": "2026-12-10T08:51:15.136713",
     "source_category_ids": [
       2053
     ],
@@ -7263,7 +7263,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:28:48.353146",
+    "last_updated": "2026-12-10T08:51:24.582147",
     "source_category_ids": [
       2208
     ],
@@ -7850,7 +7850,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:39:54.028967",
+    "last_updated": "2026-12-10T08:51:37.239199",
     "source_category_ids": [
       1923
     ],
@@ -8747,7 +8747,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:41:05.130629",
+    "last_updated": "2026-12-10T08:51:56.895936",
     "source_category_ids": [
       1945
     ],
@@ -8952,7 +8952,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:41:22.505661",
+    "last_updated": "2026-12-10T08:51:41.403874",
     "source_category_ids": [
       1923
     ],
@@ -13924,7 +13924,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:47:57.752052",
+    "last_updated": "2026-12-10T08:51:39.536477",
     "source_category_ids": [
       1923
     ],
@@ -25277,7 +25277,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:01:23.549311",
+    "last_updated": "2026-12-10T08:51:41.795026",
     "source_category_ids": [
       1923
     ],
@@ -28340,7 +28340,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:04:57.935077",
+    "last_updated": "2026-12-10T08:51:38.342274",
     "source_category_ids": [
       1923
     ],
@@ -37523,7 +37523,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:03.605562",
+    "last_updated": "2026-12-10T08:51:17.898589",
     "source_category_ids": [
       1924
     ],
@@ -41281,7 +41281,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:21:10.003474",
+    "last_updated": "2026-12-10T08:51:55.165531",
     "source_category_ids": [
       1923,
       1934,
@@ -44643,12 +44643,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:25:12.590494",
+    "last_updated": "2026-12-10T08:51:43.694978",
     "source_category_ids": [
       1923
     ],
@@ -46647,7 +46647,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:28:01.435883",
+    "last_updated": "2026-12-10T08:51:27.614468",
     "source_category_ids": [
       1923
     ],
@@ -46782,7 +46782,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:28:11.480835",
+    "last_updated": "2026-12-10T08:52:01.555186",
     "source_category_ids": [
       1995
     ],
@@ -49488,7 +49488,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:31:26.792073",
+    "last_updated": "2026-12-10T08:51:48.576094",
     "source_category_ids": [
       1923,
       1924
@@ -50294,7 +50294,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:32:24.200061",
+    "last_updated": "2026-12-10T08:51:32.442076",
     "source_category_ids": [
       1923
     ],
@@ -50717,7 +50717,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%97%D7%95%D7%9C-%D7%A2%D7%9D-%D7%A4%D7%A1%D7%A7%D7%99-%D7%94%D7%9C%D7%9B%D7%95%D7%AA-%D7%A2%D7%95%D7%A8-17-%D7%A1%D7%9E-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93/",
-    "product_id": "",
+    "product_id": "42584",
     "sku": "711101",
     "name": "סידור חול עם פסקי הלכות עור (17 ס\"מ) / עוז והדר",
     "original_price": 61.0,
@@ -50742,7 +50742,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:32:56.841128",
+    "last_updated": "2026-12-10T08:51:47.245457",
     "source_category_ids": [
       1923
     ],
@@ -51377,7 +51377,7 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%99%d7%93%d7%95%d7%a8-%d7%93%d7%9e%d7%95%d7%99-%d7%a2%d7%95%d7%a8-%d7%90%d7%a9%d7%aa-%d7%97%d7%99%d7%9c-%d7%9b%d7%95%d7%95%d7%a0%d7%aa-%d7%94%d7%9c%d7%91-%d7%9c%d7%91%d7%aa-%d7%99%d7%a9-3/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%93%D7%9E%D7%95%D7%99-%D7%A2%D7%95%D7%A8-%D7%90%D7%A9%D7%AA-%D7%97%D7%99%D7%9C-%D7%9B%D7%95%D7%95%D7%A0%D7%AA-%D7%94%D7%9C%D7%91-%D7%9C%D7%91%D7%AA-%D7%99%D7%A9-3/",
     "product_id": "74193",
     "sku": "8099",
     "name": "סידור דמוי עור אשת חיל כוונת הלב לבת ישראל (12×17 ס\"מ)",
@@ -51403,7 +51403,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:30:32.927019",
+    "last_updated": "2026-12-10T08:51:21.272420",
     "source_category_ids": [
       1995
     ],
@@ -57161,7 +57161,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:40:42.240648",
+    "last_updated": "2026-12-10T08:51:47.688487",
     "source_category_ids": [
       1923
     ],
@@ -64074,7 +64074,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:49:36.216876",
+    "last_updated": "2026-12-10T08:51:38.973913",
     "source_category_ids": [
       1923
     ],
@@ -70397,7 +70397,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:39:57.939724",
+    "last_updated": "2026-12-10T08:51:09.494568",
     "source_category_ids": [
       1924
     ],
@@ -72197,7 +72197,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:00:29.740696",
+    "last_updated": "2026-12-10T08:51:28.627374",
     "source_category_ids": [
       1923
     ],
@@ -73253,7 +73253,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:28:48.353146",
+    "last_updated": "2026-12-10T08:51:24.582147",
     "source_category_ids": [
       2208
     ],
@@ -74210,7 +74210,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:03:10.971893",
+    "last_updated": "2026-12-10T08:51:48.391893",
     "source_category_ids": [
       1945
     ],
@@ -80814,7 +80814,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:11:55.468618",
+    "last_updated": "2026-12-10T08:51:53.399486",
     "source_category_ids": [
       1969,
       1923,
@@ -82071,7 +82071,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%9B%D7%99%D7%A1-%D7%A2%D7%91%D7%95%D7%93%D7%AA-%D7%94%D7%A9%D7%9D-%D7%9C%D7%91%D7%AA9/",
-    "product_id": "",
+    "product_id": "44288",
     "sku": "2173",
     "name": "סידור כיס \"עבודת השם\" לבת",
     "original_price": 55.0,
@@ -82098,7 +82098,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:13:29.853328",
+    "last_updated": "2026-12-10T08:51:57.812159",
     "source_category_ids": [
       1995
     ],
@@ -83795,7 +83795,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%97%D7%95%D7%9C-%D7%91%D7%99%D7%90%D7%95%D7%A8%D7%99-%D7%9E%D7%99%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%95-14-%D7%A1%D7%9E-%D7%95%D7%A8%D7%95%D7%93-%D7%A2%D7%95/",
-    "product_id": "",
+    "product_id": "45299",
     "sku": "711194",
     "name": "סידור חול ביאורי מילים פיו (14 ס\"מ) ורוד / עוז והדר",
     "original_price": 36.0,
@@ -83821,7 +83821,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:15:23.350208",
+    "last_updated": "2026-12-10T08:51:45.799179",
     "source_category_ids": [
       1923,
       1945
@@ -85667,7 +85667,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:17:43.895479",
+    "last_updated": "2026-12-10T08:51:41.478047",
     "source_category_ids": [
       1923
     ],
@@ -87566,7 +87566,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:17:11.023388",
+    "last_updated": "2026-12-10T08:51:02.717648",
     "source_category_ids": [
       2068
     ],
@@ -93091,7 +93091,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:28:02.940119",
+    "last_updated": "2026-12-10T08:51:59.959056",
     "source_category_ids": [
       1923
     ],
@@ -100834,7 +100834,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:39:51.947688",
+    "last_updated": "2026-12-10T08:51:05.039439",
     "source_category_ids": [
       2058
     ],
@@ -108273,7 +108273,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:47:54.988051",
+    "last_updated": "2026-12-10T08:51:27.538542",
     "source_category_ids": [
       1923
     ],
@@ -114389,7 +114389,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:56:20.524889",
+    "last_updated": "2026-12-10T08:51:41.160536",
     "source_category_ids": [
       1923
     ],
@@ -122026,7 +122026,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:06:08.180895",
+    "last_updated": "2026-12-10T08:52:00.351598",
     "source_category_ids": [
       1923
     ],
@@ -123644,7 +123644,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:08:12.563480",
+    "last_updated": "2026-12-10T08:51:36.906762",
     "source_category_ids": [
       1923,
       1934
@@ -123873,8 +123873,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_462abb52c98840c49bf582aeb3f4cb06mv2.png"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "סידורים",
+    "parent_category": "סידורים",
     "child_category": "",
     "categories": [
       "סידורים",
@@ -123886,7 +123886,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:08:30.213385",
+    "last_updated": "2026-12-10T08:51:50.511904",
     "source_category_ids": [
       1923,
       1924
@@ -127051,7 +127051,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:13:13.836250",
+    "last_updated": "2026-12-10T08:51:29.154405",
     "source_category_ids": [
       1923
     ],
@@ -128988,7 +128988,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:15:44.607754",
+    "last_updated": "2026-12-10T08:51:55.238424",
     "source_category_ids": [
       1923
     ],
@@ -132909,7 +132909,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:21:10.167969",
+    "last_updated": "2026-12-10T08:51:45.727190",
     "source_category_ids": [
       1923
     ],
@@ -136641,7 +136641,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:25:51.753623",
+    "last_updated": "2026-12-10T08:51:27.541914",
     "source_category_ids": [
       1923
     ],
@@ -137371,12 +137371,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%99%d7%93%d7%95%d7%a8-%d7%90%d7%99%d7%a9-%d7%9e%d7%a6%d7%9c%d7%99%d7%97-%d7%92%d7%93%d7%95%d7%9c-%d7%9b%d7%a8%d7%99%d7%9b%d7%aa-%d7%9c%d7%9e%d7%99%d7%a0%d7%a6%d7%99%d7%94/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%90%D7%99%D7%A9-%D7%9E%D7%A6%D7%9C%D7%99%D7%97-%D7%92%D7%93%D7%95%D7%9C-%D7%9B%D7%A8%D7%99%D7%9B%D7%AA-%D7%9C%D7%9E%D7%99%D7%A0%D7%A6%D7%99%D7%94/",
     "product_id": "45090",
     "sku": "32016",
     "name": "סידור איש מצליח גדול כריכת למינציה",
-    "original_price": 28,
-    "regular_price": 32,
+    "original_price": 28.0,
+    "regular_price": 32.0,
     "price": 33,
     "regular_our_price": 37,
     "description": "סידור \"איש מצליח\" המפורסם בפורמט גדול ומאיר עיניים, עם כריכת למינציה קשה ועמידה במיוחד . אידיאלי לשימוש יומיומי ולבתי כנסת.",
@@ -137393,13 +137393,11 @@
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T14:35:25.425139",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:20:48.657940+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:51:29.410704",
     "source_category_ids": [
       1923
     ],
@@ -137568,7 +137566,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:27:03.008528",
+    "last_updated": "2026-12-10T08:51:41.707031",
     "source_category_ids": [
       1923
     ],
@@ -144692,7 +144690,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:37:06.982435",
+    "last_updated": "2026-12-10T08:51:27.244956",
     "source_category_ids": [
       1923
     ],
@@ -145104,7 +145102,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:37:39.060425",
+    "last_updated": "2026-12-10T08:51:36.357082",
     "source_category_ids": [
       1945
     ],
@@ -145585,7 +145583,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:38:14.283989",
+    "last_updated": "2026-12-10T08:51:32.912063",
     "source_category_ids": [
       1995
     ],
@@ -148389,7 +148387,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:41:39.188285",
+    "last_updated": "2026-12-10T08:51:57.598742",
     "source_category_ids": [
       1945
     ],
@@ -149878,7 +149876,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:28:56.880865",
+    "last_updated": "2026-12-10T08:51:15.136713",
     "source_category_ids": [
       2053
     ],
@@ -150724,7 +150722,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:44:34.203639",
+    "last_updated": "2026-12-10T08:52:00.853960",
     "source_category_ids": [
       1995
     ],
@@ -150929,7 +150927,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:44:49.471942",
+    "last_updated": "2026-12-10T08:51:38.020804",
     "source_category_ids": [
       1923
     ],
@@ -152547,7 +152545,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:46:52.471187",
+    "last_updated": "2026-12-10T08:51:28.855229",
     "source_category_ids": [
       1923
     ],
@@ -157688,12 +157686,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:53:39.390428",
+    "last_updated": "2026-12-10T08:51:43.231102",
     "source_category_ids": [
       1923
     ],
@@ -158308,7 +158306,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:54:25.025848",
+    "last_updated": "2026-12-10T08:52:01.976438",
     "source_category_ids": [
       1995
     ],
@@ -158448,7 +158446,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:37:33.603672",
+    "last_updated": "2026-12-10T08:51:19.503219",
     "source_category_ids": [
       1995
     ],
@@ -158945,7 +158943,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:55:08.983910",
+    "last_updated": "2026-12-10T08:51:33.383379",
     "source_category_ids": [
       1995
     ],
@@ -159362,7 +159360,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:55:37.870247",
+    "last_updated": "2026-12-10T08:51:32.157501",
     "source_category_ids": [
       1923,
       2013
@@ -161955,7 +161953,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:58:53.709335",
+    "last_updated": "2026-12-10T08:51:33.855423",
     "source_category_ids": [
       1995
     ],
@@ -166377,7 +166375,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:04:19.898753",
+    "last_updated": "2026-12-10T08:51:27.320002",
     "source_category_ids": [
       1923
     ],
@@ -168574,12 +168572,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:07:18.981441",
+    "last_updated": "2026-12-10T08:51:46.235072",
     "source_category_ids": [
       1923
     ],
@@ -173828,7 +173826,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:13:35.146217",
+    "last_updated": "2026-12-10T08:51:55.090084",
     "source_category_ids": [
       1968,
       1923,
@@ -174397,7 +174395,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%90%D7%91%D7%99%D7%A8-%D7%99%D7%A2%D7%A7%D7%91-%D7%A9%D7%97%D7%A8%D7%99%D7%AA-%D7%A2%D7%9E-%D7%A4%D7%99%D7%95-21-%D7%A1%D7%9E-%D7%9B%D7%97%D7%95%D7%9C-%D7%A2/",
-    "product_id": "",
+    "product_id": "40968",
     "sku": "531629",
     "name": "סידור אביר יעקב שחרית ע\"מ פיו (21 ס\"מ) כחול / עוז והדר",
     "original_price": 44.0,
@@ -174424,7 +174422,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:14:15.120961",
+    "last_updated": "2026-12-10T08:51:26.981063",
     "source_category_ids": [
       1923
     ],
@@ -177893,7 +177891,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:18:51.743190",
+    "last_updated": "2026-12-10T08:51:36.979405",
     "source_category_ids": [
       1923
     ],
@@ -179113,7 +179111,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%94%D7%A9%D7%9C%D7%9D-%D7%A1%D7%A7%D7%90%D7%99-17-%D7%A1%D7%9E-%D7%A1%D7%92%D7%95%D7%9C-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "45266",
     "sku": "711177",
     "name": "סידור השלם סקאי (17 ס\"מ) סגול / עוז והדר",
     "original_price": 52.0,
@@ -179138,7 +179136,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:20:34.507689",
+    "last_updated": "2026-12-10T08:51:42.317159",
     "source_category_ids": [
       1923
     ],
@@ -179884,7 +179882,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:21:31.859035",
+    "last_updated": "2026-12-10T08:51:27.512857",
     "source_category_ids": [
       1923
     ],
@@ -180441,12 +180439,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:22:14.964488",
+    "last_updated": "2026-12-10T08:51:42.809889",
     "source_category_ids": [
       1923
     ],
@@ -182227,7 +182225,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:24:54.398804",
+    "last_updated": "2026-12-10T08:51:29.841210",
     "source_category_ids": [
       1923
     ],
@@ -205408,7 +205406,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:55:44.926699",
+    "last_updated": "2026-12-10T08:51:34.374473",
     "source_category_ids": [
       2069
     ],
@@ -206897,7 +206895,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:03.605562",
+    "last_updated": "2026-12-10T08:51:17.898589",
     "source_category_ids": [
       1924
     ],
@@ -231484,7 +231482,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:31.024360",
+    "last_updated": "2026-12-10T08:51:32.224372",
     "source_category_ids": [
       2277
     ],
@@ -231518,7 +231516,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:31.831973",
+    "last_updated": "2026-12-10T08:51:45.374817",
     "source_category_ids": [
       1923
     ],
@@ -231553,7 +231551,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:32.122295",
+    "last_updated": "2026-12-10T08:51:50.732385",
     "source_category_ids": [
       1923
     ],
@@ -231587,7 +231585,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:32.590113",
+    "last_updated": "2026-12-10T08:51:50.897513",
     "source_category_ids": [
       1923
     ],
@@ -231662,7 +231660,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:34.102855",
+    "last_updated": "2026-12-10T08:51:52.520758",
     "source_category_ids": [
       1923
     ],
@@ -231798,7 +231796,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:15.092765",
+    "last_updated": "2026-12-10T08:51:52.616479",
     "source_category_ids": [
       1923
     ],
@@ -232002,7 +232000,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:38.629825",
+    "last_updated": "2026-12-10T08:51:59.518829",
     "source_category_ids": [
       1923
     ],
@@ -283577,7 +283575,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:10.484934",
+    "last_updated": "2026-12-10T08:51:31.523312",
     "source_category_ids": [
       2277
     ],
@@ -283645,7 +283643,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:11.312467",
+    "last_updated": "2026-12-10T08:51:45.445836",
     "source_category_ids": [
       1923
     ],
@@ -283680,7 +283678,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:11.859688",
+    "last_updated": "2026-12-10T08:51:50.656990",
     "source_category_ids": [
       1923
     ],
@@ -283751,7 +283749,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:12.556410",
+    "last_updated": "2026-12-10T08:51:51.266631",
     "source_category_ids": [
       1923
     ],
@@ -283893,7 +283891,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:15.354923",
+    "last_updated": "2026-12-10T08:51:52.860961",
     "source_category_ids": [
       1923
     ],
@@ -283961,7 +283959,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:16.089846",
+    "last_updated": "2026-12-10T08:51:55.853874",
     "source_category_ids": [
       1945
     ],
@@ -287933,7 +287931,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:24.834653",
+    "last_updated": "2026-12-10T08:51:59.884487",
     "source_category_ids": [
       1923
     ],
@@ -318391,7 +318389,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:20.431909",
+    "last_updated": "2026-12-10T08:51:31.732824",
     "source_category_ids": [
       2277
     ],
@@ -318425,7 +318423,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:21.016581",
+    "last_updated": "2026-12-10T08:51:36.236195",
     "source_category_ids": [
       1923
     ],
@@ -318602,7 +318600,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:24.568605",
+    "last_updated": "2026-12-10T08:51:59.308511",
     "source_category_ids": [
       1923
     ],
@@ -320181,7 +320179,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:07:46.688142",
+    "last_updated": "2026-12-10T08:51:50.439609",
     "source_category_ids": [
       1923
     ],
@@ -340368,7 +340366,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:11.772938",
+    "last_updated": "2026-12-10T08:51:56.641470",
     "source_category_ids": [
       2197
     ],
@@ -378563,7 +378561,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:28:41.818022",
+    "last_updated": "2026-12-10T08:51:55.382612",
     "source_category_ids": [
       1923
     ],
@@ -384648,6 +384646,1526 @@
       1993
     ],
     "source_product_id": 116050,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/a-house-full-of-love/",
+    "product_id": "77067",
+    "sku": "AR-HOUFLH",
+    "name": "A House Full of Love",
+    "original_price": 69.0,
+    "regular_price": 69.0,
+    "price": 80,
+    "regular_our_price": 80,
+    "description": "",
+    "full_description": "תיאור She loved all Jews. And they loved her. Now our children will learn to love her too. Welcome to Rebbetzin Batsheva Kanievsky's House Full of Love. Shmuel Blitz is the bestselling author of the ArtScroll Children's Siddur, ArtScroll Children's Haggadah, Children's Bedtime Stories, A House Full of Chesed, and more than 20 other popular children's books. Now, he introduces young readers to one of the most beloved figures of our time – Rebbetzin Batsheva Kanievsky. Our children (grandchildren too!) will love the stories about Rebbetzin Kanievsky's legendary devotion to Torah and her kindness to others, carefully chosen to interest and excite young readers. TheyÂ’ll love the beautiful full color illustrations by Lea Kron. And, especially, they will love Rebbetzin Batsheva – because they will feel her endless love for them!",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5142.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5142.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/u7RxXj.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/pR4K1F.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/GaGMMs.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:37.192384",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 77067,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/chessed-under-fire-deluxe-edition-lucite-cover/",
+    "product_id": "78449",
+    "sku": "AR-CHESSL",
+    "name": "Chessed Under Fire – Deluxe Edition Lucite Cover",
+    "original_price": 271.0,
+    "regular_price": 271.0,
+    "price": 312,
+    "regular_our_price": 312,
+    "description": "",
+    "full_description": "תיאור On October 7, 2023, the world changed for Am Yisrael. As Am Yisrael endured pain and loss on that horrific day, and in the months of war that followed, an extraordinary wave of unity and compassion swept through our nation. One of the people at the heart of this tidal wave of love and giving was Shai Graucher. Known for his deep empathy, boundless energy, and determination to help in any way he could, Shai became a living symbol of the nation’s caring. Whether it was delivering essentials to soldiers, supporting newly bereaved widows and orphans, helping kollel families or providing toys, clothes, and safe spaces for traumatized evacuees, he did it all. This powerful book tells Shai’s story — and through it, the story of a nation that refused to be broken. Chessed Under Fire also includes a moving tribute to Dedi Graucher, Shai’s father and a  Jewish music superstar, whose generosity of spirit served as Shai’s inspiration, as well as many fascinating stories about Shai’s relationship with his rebbe, Rav Chaim Kanievsky zt’l. You’ll feel inspired. And you’ll remember: even in our darkest moments, the light of Am Yisrael never dims.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4221.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4221.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:38.015628",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 78449,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/edmond-j-safra-french-ed-daf-yomi-talmud-01-berachos-vol-12a-30b/",
+    "product_id": "79342",
+    "sku": "AR-DFTBR1",
+    "name": "Edmond J. Safra – French Ed Daf Yomi Talmud [#01] – Berachos Vol 1(2a-30b)",
+    "original_price": 160.0,
+    "regular_price": 160.0,
+    "price": 184,
+    "regular_our_price": 184,
+    "description": "",
+    "full_description": "תיאור ArtScrollÆs ôFrench Revolutionö continues! The Edmond J. Safra French Edition Talmud The Schottenstein Edition Talmud Bavli sparked an ongoing revolution in the Jewish world, opening the TalmudÆs vast wisdom to hundreds of thousands. The Schottenstein Edition Hebrew Talmud continued bringing ArtScrollÆs innovative features to tens of thousands more. And then it was the turn for French speakers to rejoice, with the publication of the  Edmond J. Safra French Edition Talmud.  In France, Switzerland, Belgium, Israel, and Canada, French speakers could now enjoy the many features of the Schottenstein Edition, beautifully adapted into French by a team of scholars, translators, and editors. Every volume includes the features that made the Schottenstein Edition Talmud a household word û and all in beautiful French! Every word of the text appears, vowelized and translated Each phrase is explained so that the reader understands the reasoning and flow Each question, answer, proof and rebuttal is introduced so that the reader will know where the Gemara is taking him Notes expand on the explanation of the Gemara’s points, and explain unfamiliar ideas without interrupting the flow of the text Detailed diagrams Introductions to the entire tractate and to each topic, wherever necessary Glossary explains key expressions in each tractate Rashi headings in bold type Each translation page faces Gemara page of the classic Vilna Shas 9 x 12 page size Acid-free paper Magnificent specially sculpted cover Reinforced deluxe library binding for long use Ribbon-marker",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4381.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4381.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/mNgEG9.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/CNhDrd.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:37.930063",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 79342,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/fallout/",
+    "product_id": "80086",
+    "sku": "AR-FALLH",
+    "name": "Fallout",
+    "original_price": 112.0,
+    "regular_price": 112.0,
+    "price": 129,
+    "regular_our_price": 129,
+    "description": "",
+    "full_description": "תיאור Marjorie was young, angry, and rebellious. Was she searching or just running away?Annie’s life was predictable. Meaningful. And so good. Until everything changed.Everything came easily to Mutty. And then he went to Vietnam.A New Generation. New Challenges. A Whole New Story.In Freefall, readers met—and loved—the members of the Levine family, as they faced the overwhelming challenges of the Second World War. Now twenty years have passed, and the next generation, living in a fragile kind of peace, must make new and life-transforming decisions.Fallout is a gripping, emotionally rich novel about family, responsibility, and the price of growing up when the world is changing faster than anyone can hold onto.A sweeping continuation of Freefall, it stands on its own as a deeply human story of Jews searching for their traditions, their faith, and their identities—and learning to recognize Hashem’s guiding hand even when His presence seems hidden.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-8075.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-8075.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/L77F-1.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/FHtO-1.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/eeM8-1.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Cbox-1.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:39.862383",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 80086,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/family-megillah-enlarged-edition/",
+    "product_id": "80096",
+    "sku": "AR-MLFP",
+    "name": "Family Megillah: Enlarged Edition",
+    "original_price": 21.0,
+    "regular_price": 21.0,
+    "price": 25,
+    "regular_our_price": 25,
+    "description": "",
+    "full_description": "תיאור Book of Esther with translation, capsule comments, and introductions. Large 8 1/2 x 11 page size.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6166.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6166.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:40.062218",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 80096,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/food-for-thought/",
+    "product_id": "80162",
+    "sku": "AR-FFTH",
+    "name": "Food for Thought",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור Feed your brain. Nourish your neshamah. With stories … and not calories. With insights… and not junk food. Food for Thought is one of the most popular columns in Yated Neeman,  and deservedly so. The writing is engaging, the stories are unusual, and the inspiration is non-stop. Who was the \"kleiner rav,\" the short rabbi, whose blessing had such surprising, and wonderful, results? Why did Rav Chaim Kanievsky shlita advise a questioner to buy a ground floor apartment? How did a pair of valuable tefilin bring a boy back to the Torah world? Food for Thought gives us wholesome, nourishing fare – stories of emunah, kindness, leadership, and love for Torah. We meet some of Klal Yisrael's greatest leaders as well as \"regular\" people, we are inspired by them, often shocked by the power of their determination or their goodness. Food for Thought makes us laugh, cry – and think. Like a magnificent and nutritious meal, Food for Thought leaves us satisfied and healthy; a true treat for our hearts and minds.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4801.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4801.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Tpwtn9.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/IGmhXV.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/UpVqG8.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/4xg9pJ.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/R68Yzt.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/i3e5w6.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/n0ZjNO.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/oLJsB2.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/vuo8ic.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ee5n1m.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/nF20cc.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Y3OdSX.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/obf5OZ.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/X3oxpi.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/CrsvLj.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/XYKjCI.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/tX6icR.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/45HLKu.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/qmU2rT.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/gOhnZV.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/AkB4Mi.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Bs6BtI.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/RfsC87.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/tZSD46.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/FgiiiR.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:40.244676",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 80162,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/forever-a-talmid/",
+    "product_id": "80242",
+    "sku": "AR-FORTH",
+    "name": "Forever a Talmid",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור The Chinuch Legacy of Rabbi Chanina Herzberg – Infusing the essence of Rabbi Shlomo Freifeld into the next generation Forever a Talmid tells the story of mesorah reverently handed down generation to generation. The story of the timeless rebbi – talmid bond. The story of greatness in the yeshivah, the classroom, and the home — and the story of the power of one man’s warmth, determination, and belief in every Jew. Charlie Herzberg was a regular American boy. Fantastic third baseman, popular with his classmates, not a top student. But there were Torah scholars and leaders who saw a spark of greatness in young Charlie. Who believed in him, and helped him believe in himself. And so he grew up to become Rabbi Chanina Herzberg, the master mechanech who always believed in his talmidim and who always, always, remained a talmid of his own rebbi, Rav Shlomo Freifeld. A talmid muvhak of Rav Freifeld, Rabbi Herzberg was the recipient of a glorious mesorah – from the Alter of Slabodka to Rav Yitzchok Hutner to Rav Freifeld, whom he consulted on a daily regular basis. He brought that mesorah of gadlus ha’adam, the greatness of man, into every aspect of his life. As menahel of Yeshiva Toras Chaim at South Shore for decades, Rabbi Herzberg had a vision of what a yeshivah should be: A place where every child “connects to the Ribono shel Olam, and learns to be a mentsch.” He took care of everyone – rebbeim, morahs, teachers, parents and, of course, talmidim — bringing out the best in them, because he truly saw what was best in them. In Forever a Talmid we will read story after story about Rabbi Herzberg, Rav Freifeld, and the others who were so central to his life. We will learn how much work it takes to be a true talmid, and the enormous, uncountable benefits. And how a few words spoken at the right time can change a person’s life. And how if we believe in a child or talmid – indeed, in any person — he will learn to believe in himself. And, yes, we will learn how to believe in ",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4830.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4830.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/caec4C.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/kgUaHe.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/qhDP2L.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/pssSMg.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/9zIkn0.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/HPbj0f.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/s08S1L.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:40.267923",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 80242,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/in-the-spiders-web/",
+    "product_id": "81464",
+    "sku": "AR-SPIH",
+    "name": "In The Spiders Web",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור An international best-seller by Chaim Eliav. It’s a riveting,                 can’t-put-it-down novel that takes place on two continents, in two            generations, and has more gyrations than a roller coaster! It starts when     Jairo Silverman answers the phone in his plush Sao Paulo law office and hears that his friend Alberto is dead . . . or murdered. Then he learns that but let us not spoil the fun. Don’t miss this book!",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7120.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7120.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:40.339921",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 81464,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/kleinman-ed-midrash-rabbah-devarim/",
+    "product_id": "82329",
+    "sku": "AR-MRDEV",
+    "name": "Kleinman Ed Midrash Rabbah: Devarim",
+    "original_price": 173.0,
+    "regular_price": 173.0,
+    "price": 199,
+    "regular_our_price": 199,
+    "description": "",
+    "full_description": "תיאור If you want to unlock the spiritual and ethical treasures of Jewish thought… If you want to share the insights and brilliance of Midrashic commentators, both classic and contemporary… If you want to discover the depth and beauty of the Midrash… Now is the time to begin. A monumental and magnificent new Torah project: The Kleinman Edition Midrash Rabbah Like the Talmud, the Midrash is part of the Oral Law. The Midrash delves into the spiritual essence of the revealed Torah. It adds many missing details of the Torah’s narrative, and provides the ethical tradition that was passed down orally from generation to generation. Midrash Rabbah is the best known and most widely studied of all the Midrashic works. The Kleinman Edition Midrash Rabbah is a 16-volume project covering all of Midrash Rabbah, on the entire Chumash and the Five Megillahs. The Kleinman Edition Midrash Rabbah features: The Hebrew text, newly typeset, on pages facing the English translation and commentary Many classic Hebrew commentaries, including Rashi, Matnos Kehunah, Eitz Yosef, and Maharzu, plus the out-of-print classic Eshed HaNechalim — All newly typeset on the Hebrew page ArtScroll/Mesorah’s acclaimed phrase-by-phrase translation and elucidation of the Midrash text, created by an international team of Torah scholars for optimum understanding of the Midrash Explanatory footnotes to help clarify difficult passages and concepts A special Insights section that amplifies or complements our elucidated text and notes and at times brings a contemporary focus to the timeless words of the Midrash Insights: Midrashic teachings enriching our contemporary understanding The Midrash has been the source of Jewish ethical and spiritual teachings for millennia, and has been mined for its treasures particularly by the masters of Mussar and Chassidic thought. In the unique Insights feature, we see the Midrash through the eyes of classic early authorities as well as more contemporary giants of Torah thought suc",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6238.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6238.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/uRlSnP.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/WJKvh0.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/IyGyEa.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/B7P2QO.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:40.747478",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 82329,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/kol-dodi-on-megillas-esther/",
+    "product_id": "82557",
+    "sku": "AR-EDOH",
+    "name": "Kol Dodi on Megillas Esther",
+    "original_price": 90.0,
+    "regular_price": 90.0,
+    "price": 104,
+    "regular_our_price": 104,
+    "description": "",
+    "full_description": "תיאור Rabbi David Feinstein is Rosh Yeshivah of Mesivtha Tifereth Jerusalem and one of the great poskim of this generation. He is famous for his original insights on Chumash and Tanach. Now his broad and illuminating thoughts are available in print.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4702.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4702.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:41.726751",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 82557,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/lets-stay-safe/",
+    "product_id": "82965",
+    "sku": "AR-SAFEH",
+    "name": "Let’s Stay Safe",
+    "original_price": 62.0,
+    "regular_price": 62.0,
+    "price": 72,
+    "regular_our_price": 72,
+    "description": "",
+    "full_description": "תיאור STOP! LOOK! READ! This may well be the most important picture book you will ever share with your children. We all want to keep our children safe, secure, confident and happy. With its delightful pictures and child-friendly rhyming text, Let’s Stay Safe helps us give our children essential life lessons in safe and unsafe behavior. Personal safety Staying away from strangers Crossing the street safely Bicycle safety Fire safety Safety in the home In language that will empower and educate, we can give our children the tools to stay safe and secure in our increasingly difficult world. Over two years in the making and developed by Project Y.E.S. as part of its Karasick Child Safety Initiative. Let’s Stay Safe is a must for all concerned parents – and all of our beautiful children. There is nothing we treasure as much as our children. This book can help keep them safe.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6887.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6887.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/CftDsI.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/7VuyWY.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/OXwPlE.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/H0n8I8.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:41.794402",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 82965,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/machzor-yom-kippur-full-size-sefard/",
+    "product_id": "84545",
+    "sku": "AR-MSYH",
+    "name": "Machzor Yom Kippur Full Size Sefard",
+    "original_price": 126.0,
+    "regular_price": 126.0,
+    "price": 145,
+    "regular_our_price": 145,
+    "description": "",
+    "full_description": "תיאור A Prayer book for our times, it speaks to today’s Jew, relating the thoughts and words of our heritage to the mind and heart of modern, sophisticated Jews. The complete Hebrew text completely reset in crisp, modern type Scriptural sources Clear, concise instructions Hebrew subheads New, highly readable English translation of the entire prayer services A clear, inspirational commentary on every prayer, and an introductory overview providing perspective and insight Attractive, clear page layouts Lightweight, easy-to-handle opaque paper Special sections explaining in detail the laws of the prayer service and all special customs and observances Prayer services that are easy for everyone to follow Deluxe, gold-embossed binding to last for generations",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6294.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6294.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/SAXTqc.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/PQCd0j.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/wEtJPJ.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/doyX2V.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:42.267156",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 84545,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/nahar-shalom-on-the-torah-2/",
+    "product_id": "85481",
+    "sku": "AR-NAHAR4H",
+    "name": "Nahar Shalom on the Torah",
+    "original_price": 90.0,
+    "regular_price": 90.0,
+    "price": 104,
+    "regular_our_price": 104,
+    "description": "",
+    "full_description": "תיאור The Nahar Sholom series on Chamishei Chumshei Torah is a six-volume set of the chiddushim, mussar, and hashkafos of the Rosh HaYeshiva, Reb Sholom Reuven Feinstein, shlit”a. Culled from over fifteen hundred recordings, and personally edited by the Rosh HaYeshiva, shlit”a, the gems you will find inside this commentary will change the way you view the Chumash, and are sure to brighten your Shabbos table. Rabbi Avrohom Meir Weiss and Rabbi Yisroel Dovid Akerman have brought Reb Reuven’s Torah to life in this series, in his inimitable style, which you are sure to enjoy!",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6317.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6317.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:43.181402",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 85481,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/or-gedalyahu-on-the-yamim-noraim-and-the-festivals/",
+    "product_id": "86004",
+    "sku": "AR-OGYTH",
+    "name": "Or Gedalyahu on the Yamim Noraim and the Festivals",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור A Modern Torah Classic, Finally Available in English! Rav Aharon Kotler called Rav Gedaliah Schorr “the first American gadol.” Rav Meir Shapiro, founder of Yeshiva Chachmei Lublin and initiator of Daf Yomi, said that Gedaliah Schorr was the most brilliant young talmid chacham he met in America — and one of the most brilliant in the world. As Rosh Yeshivah of Torah Vodaath and Beis Medrash Elyon, Rav Schorr nurtured generations of talmidei chachamim, many of whom shaped today’s Torah world in America and Eretz Yisrael. Rav Schorr’s masterwork, Ohr Gedalyahu, is a basic text of gedolim and talmidim alike. Now, for the first time, this modern Torah classic is available in English! Brilliantly rendered by Rabbi Aryeh Gibber, this is a volume that will elevate and electrify anyone who seeks a deeper understanding of the holiest days on our calendar. A classic in Hebrew. Now a classic in English. This is a volume that will endure for generations!",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6351.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6351.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/EZKcTA.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/A7s8fX.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/w9N8CT.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/r78cd7.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/mO3qbU.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Q5bwc8.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/BaTiRw.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:44.845108",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 86004,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/or-hachaim-shemos-exodus-vol-1-shemos-yisro-yaakov-and-ilana-melohn-edition/",
+    "product_id": "86073",
+    "sku": "AR-ORSH1",
+    "name": "Or HaChaim Shemos/Exodus Vol. 1: Shemos – Yisro – Yaakov and Ilana Melohn Edition",
+    "original_price": 126.0,
+    "regular_price": 126.0,
+    "price": 145,
+    "regular_our_price": 145,
+    "description": "",
+    "full_description": "תיאור OrHaChaim's commentary is so rich, so profound, so wide-ranging, so broad and deep — it has been one of the foremost, most revered commentaries on Chumash for nearly three centuries. The uniqueness of Or HaChaim: Points out every nuance of the Chumash text Blends the plain meaning with the interpretations of the Sages Weaves Kabbalistic concepts into the commentary Explains basic principles of our faith The multi-layered commentary speaks to everyone Elucidates all the elements of the commentary seamlessly Created by an extraordinary team of talmidei chachamim, this is the finest elucidation of Or HaChaim in any language. It includes Text of the Chumash, Targum, and Rashi Accurate, well researched, vowelized Or HaChaim text Flowing Interpretive translation of Or HaChaim, following the famed pattern of the ArtScroll Talmud, Rashi, and Ramban Introductions of concepts Remarkably clear explanatory notes Bottom line? This is an absolute masterpiece! For anyone who wants to understand the Torah as only Or HaChaim explains it – this edition is a must!",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6386.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6386.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Brda1v.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/IOrQT1.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/unpH7A.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/3F10eS.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/GfqTZc.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:44.993367",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 86073,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/partners-with-hashem/",
+    "product_id": "86239",
+    "sku": "AR-PWHH",
+    "name": "Partners With Hashem",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור Are you a parent, who is over-stressed, under-appreciated, overwhelmed?  ArenÆt we all sometimes? For over 25 years, Dr. Wikler, one of the Orthodox communityÆs leading therapists and family counselors, has been helping and guiding parents, children and educators. With an eye not only on what is right, but also on what is ôdoable,ö Wikler deals with subjects such as instilling self-esteem in children, managing sibling rivalry, the right approaches to discipline, coping with homework and preparing children for marriage. The authorÆs down-to-earth, professional advice is filtered through traditional Torah sources, the guidance of Torah authorities and is laced with real case histories. Raising children and keeping a family on an even keel are always exciting û Partners with Hashem will make them more successful.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6673.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6673.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/uHipcv.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/JWQnL1.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/jeIvSr.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/pqRRaZ.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/UldlKO.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/1pHz2Q.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/HzPJfX.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:45.066389",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 86239,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/pele-yoeitz-volume-4-haas-family-edition/",
+    "product_id": "86399",
+    "sku": "AR-PY4H",
+    "name": "Pele Yoeitz Volume 4 – Haas Family Edition",
+    "original_price": 125.0,
+    "regular_price": 125.0,
+    "price": 144,
+    "regular_our_price": 144,
+    "description": "",
+    "full_description": "מידע נוסף Color Light Brown צבע חום בהיר Language Hebrew/English שפה עברית/אנגלית Binding Hardcover כריכה כריכה קשה",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-8099.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-8099.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:45.208746",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 86399,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/purim-with-bina-benny-and-chaggai-hayonah/",
+    "product_id": "87353",
+    "sku": "AR-YPUR",
+    "name": "Purim With Bina, Benny, And Chaggai Hayonah",
+    "original_price": 44.0,
+    "regular_price": 44.0,
+    "price": 51,
+    "regular_our_price": 51,
+    "description": "",
+    "full_description": "תיאור Welcome to the city of Shushan! It’s time for a Purim tour with Bina and Benny and Chaggai the holiday dove. In Shushan, nothing is what it seems to be, and nothing turns out the way you think it will. But of course Chaggai knows what will happen from the very beginning. So will you, once you’ve read the story. From Haman to hamantashen, you won’t want to miss a single word! Join Bina, Benny and their winged friend, Chaggai the holiday dove, in this fun-filled adventure explaining the background and observance of this Jewish holiday.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7898.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7898.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:45.556166",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 87353,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/salomon-says/",
+    "product_id": "88710",
+    "sku": "AR-SSAH",
+    "name": "Salomon Says",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור Let’s take a walk through life with Yaakov Salomon. In these marvelous stories – brimming with wit, understanding, a touch of irony and a large helping of authentic Torah perspective – we will walk with a renowned and experienced psychotherapist and popular author through the pathways of contemporary life: its crowded sidewalks, its pedestrian malls, and the occasional dead end street. This is a walk through our lives that will be fun, entertaining – and eye-opening. We’ll enjoy a fresh cinnamon danish from Gross’s Bakery – and learn a lesson on using our time effectively. We will revel in the five-star dining room of a Pesach hotel, and gain – no, not five pounds – but a new understanding of our priorities. In Wal-Mart we’ll find, not only discounted shirts and hothouse grapes, but a lesson that will help us navigate the aisles of the superstore called Life. We will meet a man struggling with gambling who finds a novel, and moving, way to beat his addiction, and we will learn from him a lesson that will serve us all well. In our full – sometimes overfull – and complex lives, Yaakov Salomon is a welcome and much-needed voice of sanity and reason. Salomon Says – a lot of things that we have to hear. He says them with humor, with humility, and with deep insight and wisdom. Salomon Says – and we will listen. And laugh. And learn.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7165.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7165.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/upjOEC.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/U9dVYh.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/j8p8G3.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Mso851.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/LfucZt.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/RD4WKc.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/TU8sLO.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/MpXkdg.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:46.204427",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 88710,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-daf-yomi-ed-talmud-english-49-sanhedrin-vol-3-84b-113b/",
+    "product_id": "89128",
+    "sku": "AR-DTSA3",
+    "name": "Schottenstein Daf Yomi Ed Talmud English [#49] – Sanhedrin Vol 3 (84b-113b)",
+    "original_price": 159.0,
+    "regular_price": 159.0,
+    "price": 183,
+    "regular_our_price": 183,
+    "description": "",
+    "full_description": "תיאור For many years, travelers have been asking for a smaller, lighter, edition of the Schottenstein Edition of the Talmud. Finally – it’s here! Every word of the full-size edition is here, but on a compact 7 x 10 page      size — lighter, with thinner paper.Learning is everywhere     — “when you are at home or on the road.” So now, in     addition to your full-size Gemara at home, you can now have a “travel    Gemara” for times when you need something more portable for the          road.As new volumes in the full-size Schottenstein Edition are         published in the series, we plan to publish this smaller, Daf Yomi size Edition, as well, so you can keep up with Daf Yomi or expand your sets on an ongoing basis. So — if you want the advantages of the full-size    edition, you’ll still have it. But if you’re a traveler who needs a smaller   size or your budget is tight, the “blatt Gemara” can still be yours, and you can take it with you.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4652.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4652.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Nkask0.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/asnS32.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/bozbH1.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/wdUymd.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:46.563913",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 89128,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-edition-ein-yaakov-berachos-volume-1-folios-2a-30b-chapters-1-4/",
+    "product_id": "89811",
+    "sku": "AR-EY1H",
+    "name": "Schottenstein Edition Ein Yaakov: Berachos volume 1 (Folios 2a-30b) (Chapters 1-4)",
+    "original_price": 138.0,
+    "regular_price": 138.0,
+    "price": 159,
+    "regular_our_price": 159,
+    "description": "",
+    "full_description": "תיאור Aggadah is the non-legal portion of the Talmud. It contains the stories, the moral and ethical lessons, the ideas of our faith and our religion. In the Aggadah, we meet the wise and holy Sages of the Talmud not only as masters of the law, but as masters of the human experience. Compiled in the 16th century, Ein Yaakov is a classic collection of all the Aggadic material found in Talmud Bavli and Talmud Yerushalmi. For many centuries it has been among the most popular of Talmudic works. Many shuls had Ein Yaakov classes, in which, after long days at work, men drew inspiration from the holy teachings, parables, stories and lessons contained in Ein Yaakov and its commentaries. Our Rabbis understood the workings of man and taught us lessons that are still relevant today. The Schottenstein Edition of Ein Yaakov includes many features that will enhance the study of this beloved classic: A new, flowing translation, designed for maximum readability. Notes based on the primary commentaries on Ein Yaakov and other sources. \"Insights\": This special feature illuminates various points in the text and brings out the many lessons and principles that are relevant in our daily lives. These Insights are drawn from a vast literature of various commentaries and Torah works, ranging from the Rishonim to the masters of Chassidus and Mussar. An \"Additional References\" section, where many additional sources are referenced with short descriptions of the point that are discussed, so that the reader can decide which he wishes to explore further. Receive every volume of Schottenstein Edition Ein Yaakov as they are published. Click HERE for more information and to sign up.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4756.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4756.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/IzEZGE.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Xd9teX.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/iODnsG.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/xHZu73.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:46.789431",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 89811,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-edition-of-the-mishnah-elucidated-complete-23-volume-set/",
+    "product_id": "90014",
+    "sku": "AR-MELSET",
+    "name": "Schottenstein Edition of the Mishnah Elucidated – Complete 23 Volume Set",
+    "original_price": 2514.0,
+    "regular_price": 2514.0,
+    "price": 2892,
+    "regular_our_price": 2892,
+    "description": "",
+    "full_description": "תיאור The Schottenstein Edition Talmud created a revolution in Gemara study. Now, the breakthrough format is available for the Mishnah as well. Ideal for: Mishnah learning for yahrzeits and sheloshim Students or parents helping their children with homework Beginners new to Mishnah study Anyone looking to review basic Mishnah The Schottenstein Edition of the Mishnah Elucidated features: Full vowelized Hebrew text of the Mishnah, and full text of the Rav’s (Rabbeinu Ovadiah of Bertinoro) classic Mishnah commentary. Phrase-by-phrase translation and elucidation, following the Schottenstein Edition Talmud format, based on the interpretation of Rabbeinu Ovadiah of Bertinoro, adds words and phrases to make the Mishnah text read smoothly and clearly. Notes to clarify and explain the Mishnah further by drawing on the Gemara or other classic Mishnah commentaries. General introductions to each masechta discuss many important concepts. Many detailed diagrams and illustrations.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6018-600x305.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6018.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/QanDz1.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/z2GhCV.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/RIEBly.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/QuD2Bg.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/oYh3UX.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:47.334141",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 90014,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-hebrew-travel-ed-talmud-59b-menachos-2b-52b-72b/",
+    "product_id": "90457",
+    "sku": "AR-HTRME2B",
+    "name": "Schottenstein Hebrew Travel Ed Talmud [59B] – Menachos 2B (52b – 72b)",
+    "original_price": 49.0,
+    "regular_price": 49.0,
+    "price": 57,
+    "regular_our_price": 57,
+    "description": "",
+    "full_description": "תיאור From early morning till late at night, people are using their Hebrew Schottenstein Talmud volumes and enriching their lives with the word of Hashem. Now – thanks to this new ultra-lightweight, paperback TRAVEL EDITION – more people than ever will be able to take Torah with them, on land, and in the air. A durable paperback book that slips easily into a briefcase or carry-on bag Includes every word of the English elucidation and commentary found in the full-size edition Less than a third the weight of the regular hard-cover Daf Yomi Edition the same high quality paper and printing you expect from ArtScroll/Mesorah",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5338.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5338.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:47.897868",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 90457,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-travel-ed-talmud-english-04a-shabbos-2a-36b-56b/",
+    "product_id": "91189",
+    "sku": "AR-TRSH2A",
+    "name": "Schottenstein Travel Ed Talmud – English [04A] – Shabbos 2A (36b – 56b)",
+    "original_price": 50.0,
+    "regular_price": 50.0,
+    "price": 58,
+    "regular_our_price": 58,
+    "description": "",
+    "full_description": "תיאור From early morning till late at night, people are using their Schottenstein  Talmud volumes and enriching their lives with the word of Hashem. Now – thanks to this new ultra-lightweight, paperback TRAVEL EDITION – more people than ever will be able to take Torah with them, on land, and in the air.                                                                     A durable paperback book that slips easily into a briefcase or carry-on bag                                                                 Includes every word of the English elucidation and commentary found in the full-size edition                                                      Less than a third the weight of the regular hard-cover Daf Yomi Edition  the same high quality paper and printing you expect from                                                                           ArtScroll/Mesorah",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7595.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7595.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/QGwVfE.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/b3nzyU.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/3aUTcT.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/81NT0Z.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/KPH94P.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/DgiAO3.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:49.699046",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 91189,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-travel-ed-talmud-english-16a-succah-2a-29b-42b/",
+    "product_id": "91381",
+    "sku": "AR-TRSU2A",
+    "name": "Schottenstein Travel Ed Talmud – English [16A] – Succah 2A (29b-42b)",
+    "original_price": 50.0,
+    "regular_price": 50.0,
+    "price": 58,
+    "regular_our_price": 58,
+    "description": "",
+    "full_description": "תיאור From early morning till late at night, people are using their Schottenstein  Talmud volumes and enriching their lives with the word of Hashem. Now – thanks to this new ultra-lightweight, paperback TRAVEL EDITION – more people than ever will be able to take Torah with them, on land, and in the air.                                                                     A durable paperback book that slips easily into a briefcase or carry-on bag                                                                 Includes every word of the English elucidation and commentary found in the full-size edition                                                      Less than a third the weight of the regular hard-cover Daf Yomi Edition  the same high quality paper and printing you expect from                                                                           ArtScroll/Mesorah",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7612.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7612.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/UIBnDO.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/dKFCJ8.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/1fVYTa.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/tKLKIr.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/FsJRDj.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/sK04dz.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:49.768144",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 91381,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-travel-ed-talmud-english-31b-nazir-1b-16a-34a/",
+    "product_id": "91497",
+    "sku": "AR-TRNA1B",
+    "name": "Schottenstein Travel Ed Talmud – English [31B] – Nazir 1B (16a-34a)",
+    "original_price": 50.0,
+    "regular_price": 50.0,
+    "price": 58,
+    "regular_our_price": 58,
+    "description": "",
+    "full_description": "תיאור From early morning till late at night, people are using their Schottenstein Talmud volumes and enriching their lives with the word of Hashem. Now – thanks to this new ultra-lightweight, paperback TRAVEL EDITION – more people than ever will be able to take Torah with them, on land, and in the air. A durable paperback book that slips easily into a briefcase or carry-on bag Includes every word of the English elucidation and commentary found in the full-size edition Less than a third the weight of the regular hard-cover Daf Yomi Edition the same high quality paper and printing you expect from ArtScroll/Mesorah",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7566.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7566.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:49.921583",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 91497,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/schottenstein-travel-ed-talmud-english-62b-chullin-2b-56a-67b/",
+    "product_id": "91627",
+    "sku": "AR-TRCH2B",
+    "name": "Schottenstein Travel Ed Talmud – English [62B] – Chullin 2B (56a – 67b)",
+    "original_price": 50.0,
+    "regular_price": 50.0,
+    "price": 58,
+    "regular_our_price": 58,
+    "description": "",
+    "full_description": "תיאור From early morning till late at night, people are using their Schottenstein  Talmud volumes and enriching their lives with the word of Hashem. Now – thanks to this new ultra-lightweight, paperback TRAVEL EDITION – more people than ever will be able to take Torah with them, on land, and in the air.                                                                     A durable paperback book that slips easily into a briefcase or carry-on bag                                                                 Includes every word of the English elucidation and commentary found in the full-size edition                                                      Less than a third the weight of the regular hard-cover Daf Yomi Edition  the same high quality paper and printing you expect from                                                                           ArtScroll/Mesorah",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7521.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7521.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:49.990707",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 91627,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/sefer-chofetz-chaim-vol-2-student-size/",
+    "product_id": "91891",
+    "sku": "AR-SSCC2H",
+    "name": "Sefer Chofetz Chaim Vol 2 Student Size",
+    "original_price": 108.0,
+    "regular_price": 108.0,
+    "price": 125,
+    "regular_our_price": 125,
+    "description": "",
+    "full_description": "תיאור The Laws of Rechilus Translated and Elucidated including Practical Illustrations, Notes, and Halachic Indexes Rav Yisrael Meir Kagan’s Sefer Chofetz Chaim is the foundation of the “shemiras halashon revolution” that changed the way we speak — and the way we live our lives. This monumental work, product of thousand of hours of research and writing by a dedicated team, makes the words of the Chofetz Chaim accessible to all, while notes and annotations bring valuable new insights • Full Hebrew text of the Sefer Chofetz Chaim • Phrase by phrase translation and elucidation, following the format of the Schottenstein Edition Talmud • Charts clarify the various aspects of the halachos • In-depth notes add background to the halachos • Special feature: Scenarios show the real-life application of the halachah, helping the reader see how relevant each halachah is to daily life. • Dates are marked on the halachos for ease of use for those following the “shemiras halashon yomi” calendar. WATCH: Inside ArtScroll with Rabbi Avrohom Neuberger, Chief Editor of the project:",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7168.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7168.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/OXzPnZ.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/jLTEvK.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/TBQkJd.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ucTXTA.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/LJgPiu.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Mgkc7v.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:50.194237",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 91891,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/siddur-heb-eng-pkt-sef-signature-leather-royal-brown/",
+    "product_id": "92471",
+    "sku": "AR-SSPL-R",
+    "name": "Siddur Heb./Eng. Pkt Sef. Signature Leather Royal Brown",
+    "original_price": 361.0,
+    "regular_price": 361.0,
+    "price": 416,
+    "regular_our_price": 416,
+    "description": "",
+    "full_description": "תיאור The rich scent of fine leather and the luxurious feel of hand-tooled       workmanship give our Yerushalayim Leather Complete Siddur a distinction all   its own A Prayer book for our times, it speaks to today’s Jew, relating the        thoughts  and words of our heritage to the mind and heart of modern,          sophisticated Jews.                                                        The complete Hebrew text completely reset in crisp, modern type      Scriptural sources Clear, concise instructions Hebrew subheads    New, highly readable English translation of the entire prayer services    A clear, inspirational commentary on every prayer, and an introductory    overview providing perspective and insight Attractive, clear page layouts Lightweight, easy-to-handle opaque paper Special sections explaining  in detail the laws of the prayer service and all special customs and          observances Prayer services that are easy for everyone to follow",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7211.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7211.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:51.078212",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 92471,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/siddur-hebrew-english-sabbath-and-festivals-full-size-ashkenaz-renov-edition/",
+    "product_id": "92585",
+    "sku": "AR-SAFH",
+    "name": "Siddur Hebrew/English: Sabbath and Festivals Full Size – Ashkenaz Renov Edition",
+    "original_price": 108.0,
+    "regular_price": 108.0,
+    "price": 125,
+    "regular_our_price": 125,
+    "description": "",
+    "full_description": "תיאור A Siddur just for Shabbos and Yom Tov. Streamlined for your convenience, it contains all the features you have come to treasure and depend upon when you need them, in a user-friendly format. Features slightly larger type and a translation of the Festiva",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6889.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6889.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:51.337834",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 92585,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/spanish-edition-of-chumash-with-the-teachings-of-the-talmud-wengrowsky-edition-4/",
+    "product_id": "94417",
+    "sku": "AR-SCT3H",
+    "name": "Spanish Edition of Chumash with the Teachings of the Talmud -Wengrowsky Edition",
+    "original_price": 126.0,
+    "regular_price": 126.0,
+    "price": 145,
+    "regular_our_price": 145,
+    "description": "",
+    "full_description": "תיאור The Oral Torah is based on the Written Torah, and it often cites verses from the Chumash. In this unique Chumash commentary, the original text of the Oral Torah and an easy-to-follow explanation appear with the verse that was cited in the Mishnah or Talmud. Here, we can see what the Oral Torah had to say about the Chumash verses, profoundly enriching our understanding of the Chumash itself. Following the success of the Milstein English Edition of Chumash with the Teachings of the Talmud, the Wengrowsky Spanish Edition of the Chumash with the Teachings of the Talmud will benefit thousands of Spanish-speaking Jews in Mexico, Panama, Argentina, Latin America in general, and wherever they may reside. It is revolutionary, fresh, and will enhance the way people study Chumash.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6931.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6931.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:51.767803",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 94417,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/take-me-to-the-holy-land/",
+    "product_id": "95098",
+    "sku": "AR-TAKH",
+    "name": "Take Me to the Holy Land",
+    "original_price": 80.0,
+    "regular_price": 80.0,
+    "price": 92,
+    "regular_our_price": 92,
+    "description": "",
+    "full_description": "תיאור “Someday my little children will want to go to Eretz Yisrael. What would I show them and how would I explain its history to them?” Mrs. Tsivia Yanofsky asked herself that question and decided to share her answers with the rest of us in this beautiful book. It is a very special kind of travelogue. In it, she visits numerous places, from the Kosel Hamaaravi to Maayan Elisha, and tells her children about them. Some history, some facts, some Midrashim, some interesting tidbits, some personal feelings – all made unusually appealing and interesting with the help of strikingly beautiful full-color photographs.Mrs. Yanofsky is a well-known educator, whose presentations tingle with excitement and yiras Shamayim. This outpouring of heart and soul will appeal to adults and children alike. It is an outstanding introduction of the holiness and beauty of the Holy Land.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7297.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7297.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ou92M5.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/0W5Nrn.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Xn90Bt.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/92R5W4.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cvUGLN.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:52.896346",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 95098,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/the-concealed-and-the-revealed/",
+    "product_id": "96167",
+    "sku": "AR-CONCH",
+    "name": "The Concealed and the Revealed",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור Megillas Esther tells a tale of concealment, a story of deep darkness. The Jewish community’s sin. Haman’s genocidal plot. Esther HaMalka’s fate. Even Hashem’s Name, hidden, never mentioned. Yet, deep darkness … transformed into the great light of Purim. Today, we experience a very different kind of concealment. Beneath the joy and merriment of our Purim celebrations lie many virtually unknown – and soul stirring- Torah truths that most of us have never encountered. Truths known to our Sages and Torah commentators, and now revealed to us through the scholarship and brilliance of Rabbi Daniel Glatstein. Rav and founder of Machon Maggid Harakiah in Cedarhurst, NY, Rabbi Glatstein is one of the contemporary Jewish world’s most popular speakers and respected maggidei shiur. His more than 7000 recorded shiurim have garnered millions of views on Torahanytime.com and other venues. His Hebrew sefarim as well have garnered acclaim throughout the Torah world. Rabbi Glatstein has a masterful grasp of an exceptional array of sefarim and commentaries, and a rare ability to explain profound teachings with remarkable clarity. In The Concealed and The Revealed, we will discover how seminal events throughout history are predicted in the Megillah and the astounding significance of the unusual letter formations. How all of Haman’s plans boomeranged right back at him and how Achashveirosh actually helped finance the rebuilding of the second Beis Hamikdash. We will learn about Eliyahu HaNavi’s mysterious appearances in the Megillah and why only an orphan like Queen Esther was chosen for her role to bring salvation to the Jewish People. So much wisdom, so many breathtaking chiddushim: The Concealed and The Revealed is like a generous and beautiful mishloach manos basket to Klal Yisrael, filled with delicacies that will nourish our souls and immeasurably enrich our joy on Purim and throughout our lives. Watch our Inside Artscroll interview with the author, Rabbi Daniel Glatstein",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4262.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4262.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/bTtXwg.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/liVahp.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/gw2fDR.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/l1b7pM.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/1Z9fo9.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/GFKWe6.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/bmNLOf.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:52.701893",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 96167,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/the-fortune-seekers/",
+    "product_id": "96444",
+    "sku": "AR-FSEH",
+    "name": "The Fortune Seekers",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור New Mexico in the heady days of the Gold Rush. It is 1849 and a haggard group of European Jews escaping persecution, arrive in the wild and booming American West looking for safety and fortune. Instead, they find hardship and danger. Fast forward to today, where a New York Rosh Yeshivah dispatches a group of Kollel families to infuse new Jewish life into the sleepy desert community of Lakewood, New Mexico. Plunged into this new and strange environment, these idealistic young families take on the challenge of bringing Yiddishkeit to a barren wasteland. While not expecting it to be easy, they  never dreamed they would be forced to face danger and deadly threats, as together, they solve a century old mystery. Libby Lazewnik’s unforgettable saga brings together a local sheriff, a  savvy Indian lawyer, and a group of Kollel families, who must unite to fight a menace threatening an entire Jewish community.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4845.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-4845.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ry9PFb.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/LfB6oH.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/5ep2cF.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/SRDiGD.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/3M9QQQ.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/LEhHEe.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:54.524133",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 96444,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/the-illuminated-megillat-ruth/",
+    "product_id": "96603",
+    "sku": "AR-WRUTH",
+    "name": "The Illuminated Megillat Ruth",
+    "original_price": 223.0,
+    "regular_price": 223.0,
+    "price": 257,
+    "regular_our_price": 257,
+    "description": "",
+    "full_description": "תיאור Megillat Ruth is the story of Ruth the Moabite convert, who clings to Naomi, and the precepts of Hashem. This Shavuot volume traces the lineage of the Davidic dynasty. Rabbi Weinrib's magnificent illuminations, profound commentary, and creative imagery bring this volume to life. Hebrew text with tropp Artistic imagery drawn from the Midrash Complete allegorical translation Literal translation English commentary",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7800.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7800.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:54.728171",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 96603,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/the-kestenbaum-edition-tikkun/",
+    "product_id": "96726",
+    "sku": "AR-TIKH",
+    "name": "The Kestenbaum Edition TIKKUN",
+    "original_price": 254.0,
+    "regular_price": 254.0,
+    "price": 293,
+    "regular_our_price": 293,
+    "description": "",
+    "full_description": "תיאור Includes the entire Chumash, the Haftaros, and the Five Megillos, in newly set Torah script – but there is much, much more! This is a Tikkun like none other! For the Bar Mitzvah boy or the experienced baal korei, this will be the Tikkun of choice! Of course, like other Tikkuns it has the column of script as it appears in the Sefer Torah, and next to it is the same Torah column with vowels, trop, verse numbers – everything the experienced baal korei or novice needs. But this Tikkun is unique – not only in the quality of its presentation, but in these many new features: Facing the Tikkun page is an English translation and a concise new commentary of Scriptural songs, dotted  letters, and so on Laws and customs of the Torah reading Bar Mitzvah Anthology with the laws and meaning of tefillin and the halachic customs of the Bar Mitzvah There is no better Pre-Bar Mitzvah Gift – but it’s thoughtful and useful for anyone with a love of the Torah reading and a desire to understand it better. And – this is a gift for a lifetime, because its usefulness never ends.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7422.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7422.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/WJyrVL.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/L29xX0.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/CSMphn.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/LeB8AI.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/jBAS9Z.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/xYbFLp.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/mRghOg.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/6dm8nj.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/SqL7ui.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:54.798974",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 96726,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/the-lost-legacy/",
+    "product_id": "96929",
+    "sku": "AR-LEGP",
+    "name": "The Lost Legacy",
+    "original_price": 54.0,
+    "regular_price": 54.0,
+    "price": 63,
+    "regular_our_price": 63,
+    "description": "",
+    "full_description": "תיאור All seems peaceful in the Jewish community of Gunther. But beneath the small town’s mask of tranquility lie many secrets… A fifty-year-old secret that can destroy the local school’s long-held dream… The newlywed wife’s secret that she doesn’t dare share even with those who love her most… The teacher’s secret that she fears will break her family’s heart… Libby Lazewnik, who pioneered the genre of Jewish novels for adults, once again displays her talent for creating engaging, vivid and realistic characters whose personalities and challenges resonate so strongly in our own lives.  The Lost Legacy is a novel that inspires, entertains and, yes, also transforms us – a book to pick up and not put down until the last beautifully-crafted page.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5818.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5818.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/BPW6hD.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/p490Z5.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/xVliVu.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/5DivNX.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ceOkfd.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:55.002331",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 96929,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/the-protocols/",
+    "product_id": "97584",
+    "sku": "AR-PROTH",
+    "name": "The Protocols",
+    "original_price": 113.0,
+    "regular_price": 113.0,
+    "price": 130,
+    "regular_our_price": 130,
+    "description": "",
+    "full_description": "תיאור A lone terrorist makes his way across the border into the United States, carrying a weapon with the ability to create carnage on an unprecedented scale. Alerted to his arrival, the U.S. border police engage in a desperate race against time to stop him. As the President deals with this crisis, he is unexpectedly alerted to the possible existence of a ruthless Jewish conspiracy aimed at world dominion. The repercussions that follow are global in scale. At the heart of these earth-shattering events is Yisrael Davis, a yeshivah boy from Jerusalem. Yisrael has recently been forced to face painful challenges-ones which have taught him a great deal about faith and even more about the strength of his own character. Now, unwittingly, he becomes a key player in affairs that will affect not only his own life, but the life of every Jew on the planet. The Protocols is a riveting combination of fact and fiction that will keep you at the edge of your seat from the first page to the last. It’s also a heartwarming tale about remaining staunch in the face of adversity and appreciating the mysterious workings of Divine Providence. With a cast of vividly-drawn characters and non-stop action, this is a book you will not be able to put down.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6635.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6635.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/S00ZYr.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/YBVFfD.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ARMYFY.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/laHIrL.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/zFEXP5.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/2j8oKG.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:55.206395",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 97584,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/very-good/",
+    "product_id": "99191",
+    "sku": "AR-VERYH",
+    "name": "Very Good",
+    "original_price": 54.0,
+    "regular_price": 54.0,
+    "price": 63,
+    "regular_our_price": 63,
+    "description": "",
+    "full_description": "תיאור A treasury of insightful dissertations illustrating how our struggles are, in essence, Very Good. Diagnosed with a painful muscular disease when he was nine years old, Ralph Mahana realized from a young age that he had a choice to make: fall into self-pity and depression, or live a full and happy life, focusing on his blessings and on the many benefits that yissurim, suffering, brings to a person. In this small – but very, very big – book, Ralph shares those benefits with us. How yissurim are a confirmation of G-d’s love for us. How increased effort means increased reward, in this world and the next. How suffering helps build our place in Olam Haba, the World to Come. Ralph has sought out many great Torah personalities, both in America and Israel, and he shares the wisdom they have taught him and the inspiration they’ve given him, as well as effective tools for coping with painful challenges. This is not a story of sickness and sadness. It is a testament to the power of emunah and bitachon, and to the power of an individual Jew – of all of us – to rise above challenges.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7734.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7734.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ZceYk1.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/ymwbwV.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/fsvMkp.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/y4ViLS.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/bv7F2G.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/gsltwZ.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/lomDO1.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:55.923890",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 99191,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/yad-avraham-mishnah-series35-tractate-keilim-vol-1-chapters-1-16-tohoros-1a/",
+    "product_id": "99958",
+    "sku": "AR-T1AH",
+    "name": "Yad Avraham Mishnah Series:35 Tractate KEILIM Vol 1 Chapters 1-16 (Tohoros 1a)",
+    "original_price": 126.0,
+    "regular_price": 126.0,
+    "price": 145,
+    "regular_our_price": 145,
+    "description": "",
+    "full_description": "תיאור THIS TRACTATE DISCUSSES THE RULES OF TUMAH FOR VARIOUS VESSELS. The ArtScroll Mishnah Series with Yad Avraham commentary brings the text to life as it is developed and clarified by contending minds in the study  hall. Hebrew text fully punctuated and vowelized New English translation distinguished for clarity In-depth introduction preceding each tractate Every phrase in the Mishnah is accounted for; no need to refer back and forth from text to commentary Illustrative diagrams to explain concepts Prefatory comments to introduce new concepts Yad Avraham commentary covering the full range of major, and many secondary, commentaries.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7280.jpg",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-7280.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/JiV6GG.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/2stVSn.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/aNrUY3.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/IVsSG3.jpg"
+    ],
+    "category": "English Books",
+    "parent_category": "English Books",
+    "child_category": "",
+    "categories": [
+      "English Books"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [],
+    "attribute_labels": {},
+    "attribute_options": {},
+    "last_updated": "2026-12-10T08:50:56.193118",
+    "source_category_ids": [
+      2263
+    ],
+    "source_product_id": 99958,
     "source_catalog_missing": false
   }
 ]
