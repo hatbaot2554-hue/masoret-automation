@@ -307,11 +307,17 @@ def parse_price(el):
 
 
 def scrape_product(url):
+    requested_url = url
     try:
         rate_limit()
         res = requests.get(url, headers=HEADERS, timeout=15)
+        if not res.ok:
+            print(f"  SKIP [{res.status_code}]: {requested_url}")
+            return None
         soup = BeautifulSoup(res.text, "html.parser")
         url = normalize_url(res.url)
+        if url != normalize_url(requested_url):
+            print(f"  REDIRECT: {requested_url} -> {url}")
 
         # שם המוצר
         name = ""
@@ -349,6 +355,7 @@ def scrape_product(url):
         current_price = sale_price if sale_price > 0 else regular_price
 
         if not name or current_price < 1:
+            print(f"  SKIP [name={bool(name)} price={current_price}]: {requested_url}")
             return None
 
         # מק"ט
@@ -360,6 +367,7 @@ def scrape_product(url):
         # מזהה מוצר
         product_id = extract_product_id(soup)
         if not product_id:
+            print(f"  SKIP [no product id]: {requested_url}")
             return None
 
         # תיאור קצר
@@ -529,9 +537,7 @@ def scrape_product(url):
             "last_updated": datetime.now().isoformat(),
         }
 
-    except Exception as e:
-        print(f"  שגיאה: {e}")
-        return None
+    except Exception as e:`n        print(f"  ERROR: {e} [{requested_url}]")`n        return None
 
 
 def products_are_different(old, new):
