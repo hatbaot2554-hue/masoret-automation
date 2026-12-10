@@ -18,7 +18,8 @@
     "parent_category": "ש\"ס תלמוד בבלי",
     "child_category": "",
     "categories": [
-      "ש\"ס תלמוד בבלי"
+      "ש\"ס תלמוד בבלי",
+      "וילנא"
     ],
     "tags": [],
     "in_stock": true,
@@ -26,7 +27,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:41:27.576307",
+    "last_updated": "2026-12-10T09:35:27.037051",
     "source_category_ids": [
       1913
     ],
@@ -55,7 +56,8 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "ש\"ס משניות"
+      "ש\"ס משניות",
+      "וגשל"
     ],
     "tags": [],
     "in_stock": true,
@@ -63,7 +65,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:41:29.772915",
+    "last_updated": "2026-12-10T09:35:28.946914",
     "source_category_ids": [
       1947,
       1954
@@ -22142,12 +22144,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%9e%d7%a9%d7%a0%d7%99%d7%95%d7%aa-%d7%9c%d7%aa%d7%9c%d7%9e%d7%99%d7%93%d7%99%d7%9d-%d7%9e%d7%a1%d7%9b%d7%aa-%d7%9e%d7%92%d7%99%d7%9c%d7%94-%d7%a2%d7%95%d7%96-%d7%95%d7%94%d7%93%d7%a8/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%A9%D7%A0%D7%99%D7%95%D7%AA-%D7%9C%D7%AA%D7%9C%D7%9E%D7%99%D7%93%D7%99%D7%9D-%D7%9E%D7%A1%D7%9B%D7%AA-%D7%9E%D7%92%D7%99%D7%9C%D7%94-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
     "product_id": "41021",
     "sku": "136111",
     "name": "משניות לתלמידים מסכת מגילה / עוז והדר",
-    "original_price": 15,
-    "regular_price": 15,
+    "original_price": 15.0,
+    "regular_price": 15.0,
     "price": 17.5,
     "regular_our_price": 17.5,
     "description": "משניות לתלמידים על מסכת מגילה מבית עוז והדר. כולל פירוש רבנו עובדיה מברטנורא מנוקד, עיקר תוספות יום טוב, ואיורים להמחשה.",
@@ -22163,17 +22165,16 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "משניות לתלמידים"
+      "משניות לתלמידים",
+      "עוז והדר"
     ],
     "tags": [],
-    "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "in_stock": true,
+    "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T10:57:39.898481",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:02:20.276520+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T09:35:31.181668",
     "source_category_ids": [
       1947,
       1948
@@ -22423,12 +22424,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%a8%d7%a4%d7%95%d7%90%d7%94-%d7%a2%d7%9e%d7%9e%d7%99%d7%aa-%d7%a9%d7%9c-%d7%99%d7%94%d7%95%d7%93%d7%99-%d7%91%d7%91%d7%9c-2-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d-%d7%93%d7%a8-%d7%90/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A8%D7%A4%D7%95%D7%90%D7%94-%D7%A2%D7%9E%D7%9E%D7%99%D7%AA-%D7%A9%D7%9C-%D7%99%D7%94%D7%95%D7%93%D7%99-%D7%91%D7%91%D7%9C-2-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%93%D7%A8-%D7%90/",
     "product_id": "59932",
     "sku": "B1744",
     "name": "סט רפואה עממית של יהודי בבל – 2 כרכים / ד\"ר אברהם בן יעקב",
-    "original_price": 115,
-    "regular_price": 140,
+    "original_price": 115.0,
+    "regular_price": 140.0,
     "price": 133,
     "regular_our_price": 161,
     "description": "",
@@ -22441,17 +22442,16 @@
     "parent_category": "בריאות ורפואה",
     "child_category": "",
     "categories": [
-      "בריאות ורפואה"
+      "בריאות ורפואה",
+      "ברזני"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T10:58:05.220671",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:02:28.077464+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T09:35:33.137778",
     "source_category_ids": [
       2190
     ],
@@ -22630,12 +22630,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%9c%d7%99%d7%97%d7%95%d7%aa-%d7%a9%d7%97%d7%a8%d7%99%d7%aa-%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%a4%d7%99%d7%95-%d7%9b%d7%a8%d7%99%d7%9b%d7%94-%d7%a8%d7%9b%d7%94-12-%d7%a1%d7%9e-%d7%a1-3/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%9C%D7%99%D7%97%D7%95%D7%AA-%D7%A9%D7%97%D7%A8%D7%99%D7%AA-%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-%D7%A4%D7%99%D7%95-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A8%D7%9B%D7%94-12-%D7%A1%D7%9E-%D7%A1-3/",
     "product_id": "45406",
     "sku": "712163",
     "name": "סליחות שחרית תהילים פיו כריכה רכה (12 ס\"מ) ספרד חום כ / עוז והדר",
-    "original_price": 35,
-    "regular_price": 35,
+    "original_price": 35.0,
+    "regular_price": 35.0,
     "price": 41,
     "regular_our_price": 41,
     "description": "",
@@ -22648,17 +22648,16 @@
     "parent_category": "סליחות",
     "child_category": "",
     "categories": [
-      "סליחות"
+      "סליחות",
+      "עוז והדר"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T10:58:24.385020",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:02:30.672870+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T09:35:35.068072",
     "source_category_ids": [
       1944
     ],
