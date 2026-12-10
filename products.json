@@ -30812,8 +30812,8 @@
     "attribute_labels": {},
     "last_updated": "2026-04-30T11:13:40.691416",
     "needs_revalidation": true,
-    "revalidation_attempts": 8,
-    "revalidation_checked_at": "2026-12-10T23:26:05.776379+00:00",
+    "revalidation_attempts": 9,
+    "revalidation_checked_at": "2026-12-10T23:26:41.048854+00:00",
     "source_category_ids": [
       1955,
       1973
@@ -58380,8 +58380,8 @@
     "attribute_labels": {},
     "last_updated": "2026-04-30T12:06:42.763237",
     "needs_revalidation": true,
-    "revalidation_attempts": 8,
-    "revalidation_checked_at": "2026-12-10T23:26:08.095368+00:00",
+    "revalidation_attempts": 9,
+    "revalidation_checked_at": "2026-12-10T23:26:43.410482+00:00",
     "source_category_ids": [],
     "source_product_id": 44017,
     "source_catalog_missing": false
@@ -86752,8 +86752,8 @@
     "attribute_labels": {},
     "last_updated": "2026-04-30T12:58:19.746986",
     "needs_revalidation": true,
-    "revalidation_attempts": 8,
-    "revalidation_checked_at": "2026-12-10T23:26:10.318396+00:00",
+    "revalidation_attempts": 9,
+    "revalidation_checked_at": "2026-12-10T23:26:45.732498+00:00",
     "source_category_ids": [
       1955
     ],
@@ -172209,8 +172209,8 @@
     "attribute_labels": {},
     "last_updated": "2026-04-29T15:05:55.085063",
     "needs_revalidation": true,
-    "revalidation_attempts": 7,
-    "revalidation_checked_at": "2026-12-10T23:25:56.280950+00:00",
+    "revalidation_attempts": 8,
+    "revalidation_checked_at": "2026-12-10T23:26:31.768618+00:00",
     "source_category_ids": [
       2013
     ],
@@ -187836,8 +187836,8 @@
     "attribute_labels": {},
     "last_updated": "2026-04-23T09:37:27.074075",
     "needs_revalidation": true,
-    "revalidation_attempts": 7,
-    "revalidation_checked_at": "2026-12-10T23:25:58.898952+00:00",
+    "revalidation_attempts": 8,
+    "revalidation_checked_at": "2026-12-10T23:26:34.387786+00:00",
     "source_category_ids": [
       1970,
       1998
@@ -202697,8 +202697,8 @@
     "attribute_labels": {},
     "last_updated": "2026-04-24T09:39:49.407677",
     "needs_revalidation": true,
-    "revalidation_attempts": 7,
-    "revalidation_checked_at": "2026-12-10T23:26:01.496075+00:00",
+    "revalidation_attempts": 8,
+    "revalidation_checked_at": "2026-12-10T23:26:36.985325+00:00",
     "source_category_ids": [
       1923
     ],
