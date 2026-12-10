@@ -9,6 +9,7 @@ scrape_products.py
 
 import requests
 from bs4 import BeautifulSoup
+import html
 import json
 import math
 import os
@@ -306,6 +307,74 @@ def parse_price(el):
         return 0.0
 
 
+STORE_API = BASE_URL + "/wp-json/wc/store/v1/products"
+
+
+def store_api_product(url):
+    """Fallback: read a product from the public store API when its page redirects."""
+    try:
+        slug = unquote(urlparse(url).path.rstrip("/").split("/")[-1])
+        rate_limit()
+        res = requests.get(STORE_API, headers=HEADERS, params={"slug": slug}, timeout=20)
+        if not res.ok:
+            print(f"  API SKIP [{res.status_code}]: {url}")
+            return None
+        rows = res.json()
+    except Exception as exc:
+        print(f"  API ERROR: {exc} [{url}]")
+        return None
+    if not isinstance(rows, list) or not rows:
+        return None
+    item = rows[0]
+    prices = item.get("prices") or {}
+    try:
+        minor = int(prices.get("currency_minor_unit", 2) or 0)
+    except (TypeError, ValueError):
+        minor = 2
+
+    def amount(key):
+        try:
+            return float(prices.get(key, 0)) / (10 ** minor)
+        except (TypeError, ValueError):
+            return 0.0
+
+    current_price = amount("price")
+    regular_price = amount("regular_price") or current_price
+    name = clean_category_name(html.unescape(item.get("name", "")))
+    if not name or current_price < 1:
+        return None
+    images = [img.get("src", "") for img in item.get("images", []) if img.get("src")]
+    names = [clean_category_name(html.unescape(c.get("name", ""))) for c in item.get("categories", [])]
+    names = [value for value in names if value]
+    parent_category = names[-2] if len(names) > 1 else (names[0] if names else "")
+    child_category = names[-1] if len(names) > 1 else ""
+    print(f"  API FILL: {url}")
+    return {
+        "url": normalize_url(url),
+        "product_id": str(item.get("id", "")),
+        "sku": str(item.get("sku") or ""),
+        "name": name,
+        "original_price": round(current_price, 2),
+        "regular_price": round(regular_price, 2),
+        "price": calc_our_price(current_price),
+        "regular_our_price": calc_our_price(regular_price),
+        "description": "",
+        "full_description": "",
+        "image": images[0] if images else "",
+        "images": images,
+        "category": child_category or parent_category,
+        "parent_category": parent_category,
+        "child_category": child_category,
+        "categories": names,
+        "tags": [],
+        "in_stock": bool(item.get("is_in_stock", True)),
+        "stock_text": "",
+        "variations": [],
+        "attribute_labels": {},
+        "attribute_options": {},
+        "last_updated": datetime.now().isoformat(),
+    }
+
 def scrape_product(url):
     requested_url = url
     try:
@@ -323,6 +392,9 @@ def scrape_product(url):
         url = normalize_url(res.url)
         if url != normalize_url(requested_url):
             print(f"  REDIRECT: {requested_url} -> {url}")
+            fallback = store_api_product(requested_url)
+            if fallback:
+                return fallback
 
         # שם המוצר
         name = ""
@@ -361,6 +433,9 @@ def scrape_product(url):
 
         if not name or current_price < 1:
             print(f"  SKIP [name={bool(name)} price={current_price}]: {requested_url}")
+            fallback = store_api_product(requested_url)
+            if fallback:
+                return fallback
             return None
 
         # מק"ט
