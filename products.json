@@ -18,7 +18,8 @@
     "parent_category": "ש\"ס תלמוד בבלי",
     "child_category": "",
     "categories": [
-      "ש\"ס תלמוד בבלי"
+      "ש\"ס תלמוד בבלי",
+      "וילנא"
     ],
     "tags": [],
     "in_stock": true,
@@ -26,7 +27,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:38.675218",
+    "last_updated": "2026-12-10T22:20:23.483709",
     "source_category_ids": [
       1913
     ],
@@ -55,7 +56,8 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "ש\"ס משניות"
+      "ש\"ס משניות",
+      "וגשל"
     ],
     "tags": [],
     "in_stock": true,
@@ -63,7 +65,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:35:28.946914",
+    "last_updated": "2026-12-10T22:20:25.554180",
     "source_category_ids": [
       1947,
       1954
@@ -26383,12 +26385,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%9e%d7%97%d7%96%d7%95%d7%a8-%d7%a8%d7%94-%d7%95%d7%99%d7%95%d7%9b-%d7%a4%d7%99%d7%95-%d7%9b%d7%a8%d7%99%d7%9b%d7%94-%d7%a8%d7%9b%d7%94-14-%d7%a1%d7%9e-%d7%a1%d7%a4%d7%a8%d7%93/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%A8%D7%94-%D7%95%D7%99%D7%95%D7%9B-%D7%A4%D7%99%D7%95-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A8%D7%9B%D7%94-14-%D7%A1%D7%9E-%D7%A1%D7%A4%D7%A8%D7%93/",
     "product_id": "45456",
     "sku": "712431",
     "name": "סט מחזור ר\"ה ויו\"כ פיו כריכה רכה (14 ס\"מ) ספרד ורוד / עוז והדר",
-    "original_price": 78,
-    "regular_price": 84,
+    "original_price": 78.0,
+    "regular_price": 84.0,
     "price": 90,
     "regular_our_price": 97,
     "description": "סט מחזורים מהודר ופרקטי לימים הנוראים (ראש השנה ויום הכיפורים) בכריכת פיו (PU) רכה וגמישה . שילוב מושלם של נוחות נשיאה, פתיחה קלה ועיצוב יוקרתי מבית \"עוז והדר\". הפתרון האידיאלי לתפילות הארוכות של ימי הדין, המאפשר אחיזה נוחה לאורך זמן, באותיות ברורות ומאירות עיניים שיעזרו לכם להתפלל מתוך יישוב הדעת והתרוממות הרוח.",
@@ -26401,17 +26403,16 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים"
+      "מחזורים",
+      "עוז והדר"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-15T08:28:41.356868",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:03:03.819558+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:20:27.990965",
     "source_category_ids": [
       1907
     ],
@@ -29271,12 +29272,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%aa%d7%a0%d7%99%d7%90-%d7%97%d7%a1%d7%99%d7%93%d7%95%d7%aa-%d7%9e%d7%91%d7%95%d7%90%d7%a8%d7%aa-%d7%90-%d7%90-%d7%97-%d7%94%d7%a8%d7%91-%d7%a9%d7%98%d7%99%d7%99%d7%a0%d7%96%d7%9c%d7%a5/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%AA%D7%A0%D7%99%D7%90-%D7%97%D7%A1%D7%99%D7%93%D7%95%D7%AA-%D7%9E%D7%91%D7%95%D7%90%D7%A8%D7%AA-%D7%90-%D7%90-%D7%97-%D7%94%D7%A8%D7%91-%D7%A9%D7%98%D7%99%D7%99%D7%A0%D7%96%D7%9C%D7%A5/",
     "product_id": "49751",
     "sku": "H5720292",
     "name": "תניא חסידות מבוארת א (א-ח) / הרב שטיינזלץ",
-    "original_price": 60,
-    "regular_price": 75,
+    "original_price": 60.0,
+    "regular_price": 75.0,
     "price": 69,
     "regular_our_price": 87,
     "description": "",
@@ -29295,13 +29296,11 @@
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T11:10:48.115623",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:03:21.551993+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:20:30.470857",
     "source_category_ids": [
       1967,
       2007,
@@ -29414,14 +29413,14 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%99%d7%93%d7%95%d7%a8-%d7%90%d7%99%d7%a9-%d7%9e%d7%a6%d7%9c%d7%99%d7%97-%d7%a9%d7%97%d7%a8%d7%99%d7%aa-%d7%a9%d7%9c-%d7%a9%d7%91%d7%aa-%d7%a4%d7%95%d7%a8%d7%9e%d7%98-%d7%92%d7%93%d7%95/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%90%D7%99%D7%A9-%D7%9E%D7%A6%D7%9C%D7%99%D7%97-%D7%A9%D7%97%D7%A8%D7%99%D7%AA-%D7%A9%D7%9C-%D7%A9%D7%91%D7%AA-%D7%A4%D7%95%D7%A8%D7%9E%D7%98-%D7%92%D7%93%D7%95/",
     "product_id": "45095",
     "sku": "32021",
     "name": "סידור איש מצליח שחרית של שבת – פורמט גדול – כריכה קשה -אותיות גדולות",
-    "original_price": 17,
-    "regular_price": 19,
-    "price": 20,
-    "regular_our_price": 22,
+    "original_price": 19.5,
+    "regular_price": 22.0,
+    "price": 23,
+    "regular_our_price": 26,
     "description": "סידור ייעודי לתפילת שחרית ומוסף של שבת מבית \"איש מצליח\" . פורמט גדול במיוחד, אותיות ענק מאירות עיניים וכריכה קשה. חוויית תפילה רגועה ונוחה.",
     "full_description": "תיאור להתענג על תפילת השבת – סידור איש מצליח שחרית של שבת (גדול, אותיות ענק) תפילת שחרית ומוסף של שבת היא התפילה הארוכה והחגיגית ביותר בשבוע. כדי שתוכלו להתפלל בנחת, בכוונה וללא כל מאמץ לעיניים, יצא לאור סידור \"איש מצליח\" המוקדש כולו לשחרית של שבת, בפורמט גדול ובאותיות ענק . חוויית תפילה שבתית מושלמת: קריאה ללא מאמץ: האותיות הגדולות והברורות במיוחד מונעות עייפות של העיניים. זהו הפתרון המושלם למבוגרים, לכבדי ראייה, או פשוט למי שאוהב להתרווח בכיסא בית הכנסת ולקרוא ממרחק נוח. משקל קל ונוח: מכיוון שהסידור מכיל אך ורק את תפילות הבוקר של שבת (ללא חול, מנחה או ערבית), למרות הפורמט הגדול והאותיות הענקיות, הספר נשאר קל משקל ונוח מאוד לאחיזה ממושכת. הדרכה והלכה: הסידור משובץ בהלכות שבת נחוצות, כוונות פשוטות והוראות מדויקות מתי לעמוד ולשבת, הכל על פי פסיקות מכון איש מצליח. עיצוב מכובד: כריכה קשה ומהודרת המכבדת את קדושת השבת ומשתלבת נהדר בסטנדר של בית הכנסת. העניקו לעצמכם או ליקיריכם את המתנה של תפילת שבת מאירה וברורה. הזמינו עכשיו!",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_adad17e5ee5c406f9304bd90fbbad54dmv2-600x699.jpg",
@@ -29432,17 +29431,16 @@
     "parent_category": "סידורים",
     "child_category": "",
     "categories": [
-      "סידורים"
+      "סידורים",
+      "מכון הרב מצליח"
     ],
     "tags": [],
     "in_stock": false,
-    "stock_text": "ממתין לאימות מחיר ומלאי",
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T11:11:00.836190",
-    "needs_revalidation": true,
-    "revalidation_attempts": 2,
-    "revalidation_checked_at": "2026-11-18T01:03:31.197285+00:00",
+    "attribute_options": {},
+    "last_updated": "2026-12-10T22:20:32.485148",
     "source_category_ids": [
       1923
     ],
