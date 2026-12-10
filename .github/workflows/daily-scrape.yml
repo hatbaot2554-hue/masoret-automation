@@ -35,6 +35,8 @@ jobs:
           SCRAPE_MAX_MINUTES: "25"
           SCRAPE_UPDATE_BATCH_SIZE: "250"
           SCRAPE_BATCH_SIZE: "500"
+          SCRAPE_WORKERS: "3"
+          SCRAPE_REQUEST_INTERVAL: "0.35"
         run: python scrape_products.py
 
       - name: Verify source taxonomy and product membership
