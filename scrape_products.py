@@ -309,8 +309,13 @@ def parse_price(el):
 def scrape_product(url):
     requested_url = url
     try:
-        rate_limit()
-        res = requests.get(url, headers=HEADERS, timeout=15)
+        for attempt in range(3):
+            rate_limit()
+            res = requests.get(url, headers=HEADERS, timeout=15)
+            if res.status_code != 429:
+                break
+            # The source site throttles bursts; back off before the next try.
+            time.sleep(5 * (attempt + 1))
         if not res.ok:
             print(f"  SKIP [{res.status_code}]: {requested_url}")
             return None
