@@ -214,7 +214,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:31.208484",
+    "last_updated": "2026-12-10T23:42:55.944870",
     "source_category_ids": [
       2023
     ],
@@ -2887,7 +2887,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:56.306271",
+    "last_updated": "2026-12-10T23:44:21.383506",
     "source_category_ids": [
       1945
     ],
@@ -4054,7 +4054,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:51.731950",
+    "last_updated": "2026-12-10T23:43:15.683566",
     "source_category_ids": [
       1945
     ],
@@ -4326,7 +4326,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:53.314280",
+    "last_updated": "2026-12-10T23:43:16.716381",
     "source_category_ids": [
       1923
     ],
@@ -5390,7 +5390,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:17.273700",
+    "last_updated": "2026-12-10T23:44:47.998853",
     "source_category_ids": [],
     "source_product_id": 42487,
     "source_catalog_missing": false
@@ -5456,7 +5456,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:50.975012",
+    "last_updated": "2026-12-10T23:44:15.608867",
     "source_category_ids": [
       2053
     ],
@@ -7269,7 +7269,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:27.775103",
+    "last_updated": "2026-12-10T23:44:57.190297",
     "source_category_ids": [
       2208
     ],
@@ -9535,7 +9535,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:21.109929",
+    "last_updated": "2026-12-10T23:44:51.399027",
     "source_category_ids": [
       1907
     ],
@@ -15270,7 +15270,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:57.288319",
+    "last_updated": "2026-12-10T23:43:19.965698",
     "source_category_ids": [
       2060
     ],
@@ -16098,7 +16098,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:38.611181",
+    "last_updated": "2026-12-10T23:44:04.248292",
     "source_category_ids": [
       2051
     ],
@@ -19512,7 +19512,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:30.655911",
+    "last_updated": "2026-12-10T23:44:59.662001",
     "source_category_ids": [
       1907
     ],
@@ -20051,7 +20051,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:17.273700",
+    "last_updated": "2026-12-10T23:44:47.998853",
     "source_category_ids": [],
     "source_product_id": 42487,
     "source_catalog_missing": false
@@ -20193,7 +20193,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:40.711494",
+    "last_updated": "2026-12-10T23:43:04.569962",
     "source_category_ids": [
       1943
     ],
@@ -22124,8 +22124,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/04/ba609e_d0df4b3f679944568117d2d543de8d4emv2.jpeg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/04/ba609e_24a24e181dd542ddac7c3c8466801812mv2.jpeg"
     ],
-    "category": "חינוך",
-    "parent_category": "חינוך",
+    "category": "ספרי אמונה",
+    "parent_category": "ספרי אמונה",
     "child_category": "",
     "categories": [
       "חינוך",
@@ -22138,7 +22138,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:57:44.574969",
+    "last_updated": "2026-12-10T23:46:22.660570",
     "source_category_ids": [
       2118,
       2000,
@@ -26273,7 +26273,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:39.680922",
+    "last_updated": "2026-12-10T23:44:05.351493",
     "source_category_ids": [
       1992
     ],
@@ -29641,7 +29641,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:27.201464",
+    "last_updated": "2026-12-10T23:44:56.685243",
     "source_category_ids": [
       2260
     ],
@@ -31181,8 +31181,7 @@
     "parent_category": "ספרי מוסר",
     "child_category": "",
     "categories": [
-      "ספרי מוסר",
-      "מכון אורחות יושר"
+      "ספרי מוסר"
     ],
     "tags": [],
     "in_stock": false,
@@ -31499,7 +31498,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:04.967954",
+    "last_updated": "2026-12-10T23:44:36.472456",
     "source_category_ids": [
       1907
     ],
@@ -31877,7 +31876,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:19.416427",
+    "last_updated": "2026-12-10T23:43:40.636001",
     "source_category_ids": [
       2021
     ],
@@ -34557,8 +34556,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": false,
@@ -36404,8 +36402,7 @@
     "parent_category": "סידורים",
     "child_category": "",
     "categories": [
-      "סידורים",
-      "עוז והדר"
+      "סידורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -37514,7 +37511,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:21.422623",
+    "last_updated": "2026-12-10T23:44:50.714080",
     "source_category_ids": [
       1924
     ],
@@ -38745,7 +38742,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:47.836859",
+    "last_updated": "2026-12-10T23:44:12.911977",
     "source_category_ids": [
       1907
     ],
@@ -39187,8 +39184,7 @@
     "parent_category": "ש\"ס משניות",
     "child_category": "",
     "categories": [
-      "ש\"ס משניות",
-      "נידם שיווק ספרי קודש"
+      "ש\"ס משניות"
     ],
     "tags": [],
     "in_stock": false,
@@ -39742,7 +39738,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:55.640294",
+    "last_updated": "2026-12-10T23:44:21.149178",
     "source_category_ids": [
       2023
     ],
@@ -39776,7 +39772,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:09.762066",
+    "last_updated": "2026-12-10T23:43:31.912772",
     "source_category_ids": [
       2079
     ],
@@ -41297,8 +41293,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "נידם שיווק ספרי קודש"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -42123,8 +42118,7 @@
     "parent_category": "שולחן ערוך מתיבתא",
     "child_category": "",
     "categories": [
-      "שולחן ערוך מתיבתא",
-      "עוז והדר"
+      "שולחן ערוך מתיבתא"
     ],
     "tags": [],
     "in_stock": false,
@@ -43069,7 +43063,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:05.958002",
+    "last_updated": "2026-12-10T23:44:36.858369",
     "source_category_ids": [
       2023
     ],
@@ -43095,8 +43089,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": false,
@@ -44039,8 +44032,7 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "משניות לתלמידים",
-      "עוז והדר"
+      "משניות לתלמידים"
     ],
     "tags": [],
     "in_stock": false,
@@ -44868,8 +44860,7 @@
     "parent_category": "מפרשי התורה",
     "child_category": "",
     "categories": [
-      "מפרשי התורה",
-      "עוז והדר"
+      "מפרשי התורה"
     ],
     "tags": [],
     "in_stock": true,
@@ -45433,7 +45424,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:33.883090",
+    "last_updated": "2026-12-10T23:42:58.905424",
     "source_category_ids": [
       2060
     ],
@@ -45496,8 +45487,7 @@
     "child_category": "",
     "categories": [
       "ספרי הלכה מפוסקי זמננו",
-      "שאלות ותשובות",
-      "וילנא"
+      "שאלות ותשובות"
     ],
     "tags": [],
     "in_stock": false,
@@ -45578,7 +45568,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:28.304384",
+    "last_updated": "2026-12-10T23:42:53.354949",
     "source_category_ids": [
       2053
     ],
@@ -46070,7 +46060,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:38.546727",
+    "last_updated": "2026-12-10T23:45:07.526218",
     "source_category_ids": [
       1995
     ],
@@ -46272,8 +46262,7 @@
     "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
-      "ספרי חסידות שונים",
-      "עוז והדר"
+      "ספרי חסידות שונים"
     ],
     "tags": [],
     "in_stock": false,
@@ -49386,8 +49375,7 @@
     "parent_category": "פרקי גמרא לתלמידים",
     "child_category": "",
     "categories": [
-      "פרקי גמרא לתלמידים",
-      "עוז והדר"
+      "פרקי גמרא לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -50012,8 +50000,7 @@
     "parent_category": "ספרי רבנו יוסף חיים",
     "child_category": "",
     "categories": [
-      "ספרי רבנו יוסף חיים",
-      "נידם שיווק ספרי קודש"
+      "ספרי רבנו יוסף חיים"
     ],
     "tags": [],
     "in_stock": false,
@@ -50537,8 +50524,7 @@
     "child_category": "",
     "categories": [
       "מבצעים לוהטים",
-      "תלמוד ירושלמי",
-      "עוז והדר"
+      "תלמוד ירושלמי"
     ],
     "tags": [],
     "in_stock": true,
@@ -51163,8 +51149,7 @@
     "parent_category": "זמירות לשבת ולכל אירוע",
     "child_category": "",
     "categories": [
-      "זמירות לשבת ולכל אירוע",
-      "מכון הרב מצליח"
+      "זמירות לשבת ולכל אירוע"
     ],
     "tags": [],
     "in_stock": false,
@@ -51376,7 +51361,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:27.615913",
+    "last_updated": "2026-12-10T23:44:56.568921",
     "source_category_ids": [
       1995
     ],
@@ -51805,8 +51790,7 @@
     "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
-      "ספרי חסידות שונים",
-      "עוז והדר"
+      "ספרי חסידות שונים"
     ],
     "tags": [],
     "in_stock": false,
@@ -51978,8 +51962,7 @@
     "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
-      "ספרי חסידות שונים",
-      "עוז והדר"
+      "ספרי חסידות שונים"
     ],
     "tags": [],
     "in_stock": false,
@@ -53653,8 +53636,7 @@
     "parent_category": "שיר ושבחה",
     "child_category": "",
     "categories": [
-      "שיר ושבחה",
-      "חושן"
+      "שיר ושבחה"
     ],
     "tags": [],
     "in_stock": false,
@@ -54743,7 +54725,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:32.901943",
+    "last_updated": "2026-12-10T23:45:02.090249",
     "source_category_ids": [
       2177
     ],
@@ -55027,7 +55009,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:27.201464",
+    "last_updated": "2026-12-10T23:44:56.685243",
     "source_category_ids": [
       2260
     ],
@@ -55097,7 +55079,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:44.498552",
+    "last_updated": "2026-12-10T23:44:09.769142",
     "source_category_ids": [
       1944
     ],
@@ -55123,8 +55105,7 @@
     "parent_category": "זמירות לשבת ולכל אירוע",
     "child_category": "",
     "categories": [
-      "זמירות לשבת ולכל אירוע",
-      "מכון הרב מצליח"
+      "זמירות לשבת ולכל אירוע"
     ],
     "tags": [],
     "in_stock": false,
@@ -55787,7 +55768,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:35.693149",
+    "last_updated": "2026-12-10T23:45:04.780209",
     "source_category_ids": [],
     "source_product_id": 44494,
     "source_catalog_missing": false
@@ -58746,8 +58727,7 @@
     "parent_category": "מפרשי הש\"ס",
     "child_category": "",
     "categories": [
-      "מפרשי הש\"ס",
-      "עוז והדר"
+      "מפרשי הש\"ס"
     ],
     "tags": [],
     "in_stock": false,
@@ -59094,8 +59074,7 @@
     "parent_category": "ספרי קידוש",
     "child_category": "",
     "categories": [
-      "ספרי קידוש",
-      "חושן"
+      "ספרי קידוש"
     ],
     "tags": [],
     "in_stock": false,
@@ -59819,8 +59798,7 @@
     "parent_category": "תפילת תודה הפרשת חלה הדלקת נרות",
     "child_category": "",
     "categories": [
-      "תפילת תודה הפרשת חלה הדלקת נרות",
-      "חושן"
+      "תפילת תודה הפרשת חלה הדלקת נרות"
     ],
     "tags": [],
     "in_stock": false,
@@ -60206,7 +60184,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:21.109929",
+    "last_updated": "2026-12-10T23:44:51.399027",
     "source_category_ids": [
       1907
     ],
@@ -60433,8 +60411,7 @@
     "parent_category": "פמוטים לשבת",
     "child_category": "",
     "categories": [
-      "פמוטים לשבת",
-      "חושן"
+      "פמוטים לשבת"
     ],
     "tags": [],
     "in_stock": false,
@@ -60920,8 +60897,7 @@
     "parent_category": "ספרי הלכה מפוסקי זמננו",
     "child_category": "",
     "categories": [
-      "ספרי הלכה מפוסקי זמננו",
-      "ברזני"
+      "ספרי הלכה מפוסקי זמננו"
     ],
     "tags": [],
     "in_stock": false,
@@ -62800,7 +62776,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:38.543688",
+    "last_updated": "2026-12-10T23:43:02.747254",
     "source_category_ids": [
       2023
     ],
@@ -62958,8 +62934,7 @@
     "parent_category": "הלכה",
     "child_category": "",
     "categories": [
-      "הלכה",
-      "ברזני"
+      "הלכה"
     ],
     "tags": [],
     "in_stock": false,
@@ -63608,8 +63583,7 @@
     "parent_category": "ספרי מחשבה",
     "child_category": "",
     "categories": [
-      "ספרי מחשבה",
-      "עוז והדר"
+      "ספרי מחשבה"
     ],
     "tags": [],
     "in_stock": false,
@@ -64091,8 +64065,7 @@
     "parent_category": "סידורים",
     "child_category": "",
     "categories": [
-      "סידורים",
-      "עוז והדר"
+      "סידורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -64879,8 +64852,7 @@
     "parent_category": "סליחות",
     "child_category": "",
     "categories": [
-      "סליחות",
-      "עוז והדר"
+      "סליחות"
     ],
     "tags": [],
     "in_stock": false,
@@ -65995,8 +65967,7 @@
     "parent_category": "סידורים מבוארים",
     "child_category": "",
     "categories": [
-      "סידורים מבוארים",
-      "עוז והדר"
+      "סידורים מבוארים"
     ],
     "tags": [],
     "in_stock": false,
@@ -66196,8 +66167,7 @@
     "parent_category": "מפרשי התורה",
     "child_category": "",
     "categories": [
-      "מפרשי התורה",
-      "עוז והדר"
+      "מפרשי התורה"
     ],
     "tags": [],
     "in_stock": false,
@@ -66413,7 +66383,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:05.958002",
+    "last_updated": "2026-12-10T23:44:36.858369",
     "source_category_ids": [
       2023
     ],
@@ -66474,8 +66444,7 @@
     "parent_category": "חנוכה",
     "child_category": "",
     "categories": [
-      "חנוכה",
-      "עוז והדר"
+      "חנוכה"
     ],
     "tags": [],
     "in_stock": false,
@@ -66613,8 +66582,7 @@
     "parent_category": "סידורים",
     "child_category": "",
     "categories": [
-      "סידורים",
-      "עוז והדר"
+      "סידורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -66785,8 +66753,7 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "משניות לתלמידים",
-      "עוז והדר"
+      "משניות לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -66856,8 +66823,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "עוז והדר"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -69056,8 +69022,7 @@
     "parent_category": "ש\"ס משניות",
     "child_category": "",
     "categories": [
-      "ש\"ס משניות",
-      "עוז והדר"
+      "ש\"ס משניות"
     ],
     "tags": [],
     "in_stock": false,
@@ -70340,7 +70305,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:59.126016",
+    "last_updated": "2026-12-10T23:44:30.412430",
     "source_category_ids": [
       1924
     ],
@@ -73192,7 +73157,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:27.775103",
+    "last_updated": "2026-12-10T23:44:57.190297",
     "source_category_ids": [
       2208
     ],
@@ -73261,7 +73226,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:32.901943",
+    "last_updated": "2026-12-10T23:45:02.090249",
     "source_category_ids": [
       2177
     ],
@@ -73419,10 +73384,7 @@
     "category": "כללי",
     "parent_category": "כללי",
     "child_category": "",
-    "categories": [
-      "כללי",
-      "מכון הרב מצליח"
-    ],
+    "categories": [],
     "tags": [],
     "in_stock": false,
     "stock_text": "המלאי אזל",
@@ -74881,7 +74843,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:23.011214",
+    "last_updated": "2026-12-10T23:43:43.560278",
     "source_category_ids": [
       1945
     ],
@@ -75944,8 +75906,7 @@
     "parent_category": "מפרשי השו\"ע",
     "child_category": "",
     "categories": [
-      "מפרשי השו\"ע",
-      "עוז והדר"
+      "מפרשי השו\"ע"
     ],
     "tags": [],
     "in_stock": false,
@@ -76056,7 +76017,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:10.322019",
+    "last_updated": "2026-12-10T23:44:41.713397",
     "source_category_ids": [
       2023
     ],
@@ -76194,8 +76155,7 @@
     "parent_category": "ספרי קבלה",
     "child_category": "",
     "categories": [
-      "ספרי קבלה",
-      "ברזני"
+      "ספרי קבלה"
     ],
     "tags": [],
     "in_stock": false,
@@ -76615,8 +76575,7 @@
     "parent_category": "ש\"ס משניות",
     "child_category": "",
     "categories": [
-      "ש\"ס משניות",
-      "נידם שיווק ספרי קודש"
+      "ש\"ס משניות"
     ],
     "tags": [],
     "in_stock": false,
@@ -76830,8 +76789,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": false,
@@ -77623,8 +77581,7 @@
     "parent_category": "משנה ברורה",
     "child_category": "",
     "categories": [
-      "משנה ברורה",
-      "עוז והדר"
+      "משנה ברורה"
     ],
     "tags": [],
     "in_stock": true,
@@ -78168,8 +78125,7 @@
     "parent_category": "מפרשי הש\"ס",
     "child_category": "",
     "categories": [
-      "מפרשי הש\"ס",
-      "עוז והדר"
+      "מפרשי הש\"ס"
     ],
     "tags": [],
     "in_stock": false,
@@ -78418,8 +78374,7 @@
     "parent_category": "חב\"ד",
     "child_category": "",
     "categories": [
-      "חב\"ד",
-      "אור החיים"
+      "חב\"ד"
     ],
     "tags": [],
     "in_stock": false,
@@ -79837,8 +79792,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "עוז והדר"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -80111,8 +80065,7 @@
     "parent_category": "פרקי גמרא לתלמידים",
     "child_category": "",
     "categories": [
-      "פרקי גמרא לתלמידים",
-      "עוז והדר"
+      "פרקי גמרא לתלמידים"
     ],
     "tags": [],
     "in_stock": false,
@@ -80192,7 +80145,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:45.010518",
+    "last_updated": "2026-12-10T23:43:08.971775",
     "source_category_ids": [
       2018
     ],
@@ -82495,8 +82448,7 @@
     "parent_category": "סדר שבת",
     "child_category": "",
     "categories": [
-      "סדר שבת",
-      "פאר היהדות"
+      "סדר שבת"
     ],
     "tags": [],
     "in_stock": false,
@@ -83116,7 +83068,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:36.225127",
+    "last_updated": "2026-12-10T23:45:04.910521",
     "source_category_ids": [
       1907
     ],
@@ -83350,8 +83302,7 @@
     "parent_category": "הדלקת נרות",
     "child_category": "",
     "categories": [
-      "הדלקת נרות",
-      "חושן"
+      "הדלקת נרות"
     ],
     "tags": [],
     "in_stock": false,
@@ -86437,8 +86388,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -87160,8 +87110,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "חושן"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -87485,7 +87434,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:38.654817",
+    "last_updated": "2026-12-10T23:43:02.929801",
     "source_category_ids": [
       2068
     ],
@@ -87511,8 +87460,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "עוז והדר"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -88785,8 +88733,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -89176,7 +89123,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:29.395016",
+    "last_updated": "2026-12-10T23:43:51.948712",
     "source_category_ids": [
       2277
     ],
@@ -89735,7 +89682,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:31.208484",
+    "last_updated": "2026-12-10T23:42:55.944870",
     "source_category_ids": [
       2023
     ],
@@ -89867,8 +89814,7 @@
     "parent_category": "מטפחות",
     "child_category": "",
     "categories": [
-      "מטפחות",
-      "חושן"
+      "מטפחות"
     ],
     "tags": [],
     "in_stock": false,
@@ -90084,8 +90030,7 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "משניות לתלמידים",
-      "עוז והדר"
+      "משניות לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -91233,7 +91178,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:49.036653",
+    "last_updated": "2026-12-10T23:43:13.002014",
     "source_category_ids": [
       2260
     ],
@@ -92589,7 +92534,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:23.715715",
+    "last_updated": "2026-12-10T23:44:53.527916",
     "source_category_ids": [
       2052
     ],
@@ -94506,8 +94451,7 @@
     "parent_category": "גדולי הדורות",
     "child_category": "",
     "categories": [
-      "גדולי הדורות",
-      "מכון הרב מצליח"
+      "גדולי הדורות"
     ],
     "tags": [],
     "in_stock": false,
@@ -94675,8 +94619,7 @@
     "parent_category": "ספרי קבלה",
     "child_category": "",
     "categories": [
-      "ספרי קבלה",
-      "ברזני"
+      "ספרי קבלה"
     ],
     "tags": [],
     "in_stock": false,
@@ -94926,7 +94869,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:34.850445",
+    "last_updated": "2026-12-10T23:42:58.643756",
     "source_category_ids": [
       2076
     ],
@@ -95260,8 +95203,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש",
-      "עוז והדר"
+      "נ\"ך מפורש"
     ],
     "tags": [],
     "in_stock": true,
@@ -95406,7 +95348,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:35.622296",
+    "last_updated": "2026-12-10T23:45:04.403328",
     "source_category_ids": [
       1945
     ],
@@ -98097,8 +98039,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": false,
@@ -98544,8 +98485,7 @@
     "parent_category": "סידורים מבוארים",
     "child_category": "",
     "categories": [
-      "סידורים מבוארים",
-      "עוז והדר"
+      "סידורים מבוארים"
     ],
     "tags": [],
     "in_stock": true,
@@ -99100,8 +99040,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "עוז והדר"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": true,
@@ -100061,7 +100000,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:55.640294",
+    "last_updated": "2026-12-10T23:44:21.149178",
     "source_category_ids": [
       2023
     ],
@@ -100735,7 +100674,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:48.229573",
+    "last_updated": "2026-12-10T23:43:11.951865",
     "source_category_ids": [
       2058
     ],
@@ -103923,8 +103862,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -104587,8 +104525,7 @@
     "parent_category": "מבוא לתורת הקבלה",
     "child_category": "",
     "categories": [
-      "מבוא לתורת הקבלה",
-      "נידם שיווק ספרי קודש"
+      "מבוא לתורת הקבלה"
     ],
     "tags": [],
     "in_stock": false,
@@ -104940,8 +104877,7 @@
     "child_category": "",
     "categories": [
       "זוהר",
-      "זוהר המבואר",
-      "עוז והדר"
+      "זוהר המבואר"
     ],
     "tags": [],
     "in_stock": false,
@@ -105532,8 +105468,7 @@
     "parent_category": "פסח",
     "child_category": "",
     "categories": [
-      "פסח",
-      "עוז והדר"
+      "פסח"
     ],
     "tags": [],
     "in_stock": false,
@@ -106740,8 +106675,7 @@
     "parent_category": "ספרי רבנו יוסף חיים",
     "child_category": "",
     "categories": [
-      "ספרי רבנו יוסף חיים",
-      "אור החיים"
+      "ספרי רבנו יוסף חיים"
     ],
     "tags": [],
     "in_stock": false,
@@ -107705,8 +107639,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "עוז והדר"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -109559,8 +109492,7 @@
     "parent_category": "סדר שבת",
     "child_category": "",
     "categories": [
-      "סדר שבת",
-      "חושן"
+      "סדר שבת"
     ],
     "tags": [],
     "in_stock": false,
@@ -110049,8 +109981,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -110222,8 +110153,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": false,
@@ -111246,7 +111176,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:42.491787",
+    "last_updated": "2026-12-10T23:44:07.698503",
     "source_category_ids": [
       1995
     ],
@@ -111308,8 +111238,7 @@
     "parent_category": "פרקי גמרא לתלמידים",
     "child_category": "",
     "categories": [
-      "פרקי גמרא לתלמידים",
-      "עוז והדר"
+      "פרקי גמרא לתלמידים"
     ],
     "tags": [],
     "in_stock": false,
@@ -112703,7 +112632,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:44.498552",
+    "last_updated": "2026-12-10T23:44:09.769142",
     "source_category_ids": [
       1944
     ],
@@ -113524,8 +113453,7 @@
     "parent_category": "מפרשי הש\"ס",
     "child_category": "",
     "categories": [
-      "מפרשי הש\"ס",
-      "עוז והדר"
+      "מפרשי הש\"ס"
     ],
     "tags": [],
     "in_stock": false,
@@ -113979,8 +113907,7 @@
     "parent_category": "תלמוד ירושלמי",
     "child_category": "",
     "categories": [
-      "תלמוד ירושלמי",
-      "עוז והדר"
+      "תלמוד ירושלמי"
     ],
     "tags": [],
     "in_stock": false,
@@ -114014,8 +113941,7 @@
     "parent_category": "ימים נוראים",
     "child_category": "",
     "categories": [
-      "ימים נוראים",
-      "חושן"
+      "ימים נוראים"
     ],
     "tags": [],
     "in_stock": false,
@@ -117445,8 +117371,7 @@
     "parent_category": "ספרי מוסר",
     "child_category": "",
     "categories": [
-      "ספרי מוסר",
-      "עוז והדר"
+      "ספרי מוסר"
     ],
     "tags": [],
     "in_stock": true,
@@ -117751,8 +117676,7 @@
     "child_category": "",
     "categories": [
       "מחזורים",
-      "ספרי קבלה",
-      "ברזני"
+      "ספרי קבלה"
     ],
     "tags": [],
     "in_stock": false,
@@ -119557,8 +119481,7 @@
     "child_category": "",
     "categories": [
       "תפילת תודה",
-      "תפילת תודה הפרשת חלה הדלקת נרות",
-      "חושן"
+      "תפילת תודה הפרשת חלה הדלקת נרות"
     ],
     "tags": [],
     "in_stock": false,
@@ -120189,7 +120112,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:51.731950",
+    "last_updated": "2026-12-10T23:43:15.683566",
     "source_category_ids": [
       1945
     ],
@@ -120249,8 +120172,7 @@
     "parent_category": "מדרשי חז\"ל",
     "child_category": "",
     "categories": [
-      "מדרשי חז\"ל",
-      "עוז והדר"
+      "מדרשי חז\"ל"
     ],
     "tags": [],
     "in_stock": false,
@@ -122406,8 +122328,7 @@
     "parent_category": "ביאורים על פרקי אבות",
     "child_category": "",
     "categories": [
-      "ביאורים על פרקי אבות",
-      "ברזני"
+      "ביאורים על פרקי אבות"
     ],
     "tags": [],
     "in_stock": false,
@@ -124933,7 +124854,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:51.455041",
+    "last_updated": "2026-12-10T23:44:16.378596",
     "source_category_ids": [
       2260
     ],
@@ -125571,7 +125492,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:32.736330",
+    "last_updated": "2026-12-10T23:45:01.765806",
     "source_category_ids": [
       1949
     ],
@@ -126011,7 +125932,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:53.500977",
+    "last_updated": "2026-12-10T23:44:18.438125",
     "source_category_ids": [
       1995
     ],
@@ -128229,7 +128150,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:54.139400",
+    "last_updated": "2026-12-10T23:44:18.773898",
     "source_category_ids": [
       1995
     ],
@@ -129025,7 +128946,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:33.354179",
+    "last_updated": "2026-12-10T23:45:02.263308",
     "source_category_ids": [
       1923
     ],
@@ -129121,8 +129042,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "עוז והדר"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -129726,7 +129646,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:31.964601",
+    "last_updated": "2026-12-10T23:42:56.171119",
     "source_category_ids": [
       2053
     ],
@@ -129996,8 +129916,7 @@
     "parent_category": "פרק שירה",
     "child_category": "",
     "categories": [
-      "פרק שירה",
-      "עוז והדר"
+      "פרק שירה"
     ],
     "tags": [],
     "in_stock": false,
@@ -130807,8 +130726,7 @@
     "parent_category": "ספרי קבלה",
     "child_category": "",
     "categories": [
-      "ספרי קבלה",
-      "נידם שיווק ספרי קודש"
+      "ספרי קבלה"
     ],
     "tags": [],
     "in_stock": false,
@@ -131075,8 +130993,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": false,
@@ -133221,7 +133138,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:36.225127",
+    "last_updated": "2026-12-10T23:45:04.910521",
     "source_category_ids": [
       1907
     ],
@@ -133318,8 +133235,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -133999,7 +133915,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:35.693149",
+    "last_updated": "2026-12-10T23:45:04.780209",
     "source_category_ids": [],
     "source_product_id": 44494,
     "source_catalog_missing": false
@@ -134091,8 +134007,7 @@
     "parent_category": "פרקי גמרא לתלמידים",
     "child_category": "",
     "categories": [
-      "פרקי גמרא לתלמידים",
-      "עוז והדר"
+      "פרקי גמרא לתלמידים"
     ],
     "tags": [],
     "in_stock": false,
@@ -134171,7 +134086,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:50.019602",
+    "last_updated": "2026-12-10T23:43:14.117291",
     "source_category_ids": [
       2018
     ],
@@ -135433,8 +135348,7 @@
     "parent_category": "מפרשי התורה",
     "child_category": "",
     "categories": [
-      "מפרשי התורה",
-      "עוז והדר"
+      "מפרשי התורה"
     ],
     "tags": [],
     "in_stock": false,
@@ -135678,8 +135592,7 @@
     "parent_category": "נטלות",
     "child_category": "",
     "categories": [
-      "נטלות",
-      "חושן"
+      "נטלות"
     ],
     "tags": [],
     "in_stock": false,
@@ -140656,8 +140569,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": false,
@@ -143598,8 +143510,7 @@
     "child_category": "",
     "categories": [
       "חומשים",
-      "מפרשי התורה",
-      "ברזני"
+      "מפרשי התורה"
     ],
     "tags": [],
     "in_stock": false,
@@ -144321,8 +144232,7 @@
     "parent_category": "מפרשי הש\"ס",
     "child_category": "",
     "categories": [
-      "מפרשי הש\"ס",
-      "עוז והדר"
+      "מפרשי הש\"ס"
     ],
     "tags": [],
     "in_stock": false,
@@ -146523,7 +146433,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:04.560558",
+    "last_updated": "2026-12-10T23:44:36.142698",
     "source_category_ids": [
       2225
     ],
@@ -146549,8 +146459,7 @@
     "parent_category": "משניות לתלמידים",
     "child_category": "",
     "categories": [
-      "משניות לתלמידים",
-      "עוז והדר"
+      "משניות לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -148185,8 +148094,7 @@
     "parent_category": "ספרי הפטרות",
     "child_category": "",
     "categories": [
-      "ספרי הפטרות",
-      "מכון הרב מצליח"
+      "ספרי הפטרות"
     ],
     "tags": [],
     "in_stock": false,
@@ -148984,8 +148892,7 @@
     "child_category": "",
     "categories": [
       "מפרשי התורה",
-      "פרשת השבוע",
-      "נידם שיווק ספרי קודש"
+      "פרשת השבוע"
     ],
     "tags": [],
     "in_stock": false,
@@ -149572,8 +149479,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -149716,7 +149622,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:50.975012",
+    "last_updated": "2026-12-10T23:44:15.608867",
     "source_category_ids": [
       2053
     ],
@@ -151253,7 +151159,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:56.306271",
+    "last_updated": "2026-12-10T23:44:21.383506",
     "source_category_ids": [
       1945
     ],
@@ -151871,7 +151777,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:04.560558",
+    "last_updated": "2026-12-10T23:44:36.142698",
     "source_category_ids": [
       2225
     ],
@@ -152486,8 +152392,7 @@
     "child_category": "",
     "categories": [
       "מפרשי התורה",
-      "ספרי קבלה",
-      "ברזני"
+      "ספרי קבלה"
     ],
     "tags": [],
     "in_stock": false,
@@ -154444,8 +154349,7 @@
     "parent_category": "ספרי קבלה",
     "child_category": "",
     "categories": [
-      "ספרי קבלה",
-      "ברזני"
+      "ספרי קבלה"
     ],
     "tags": [],
     "in_stock": false,
@@ -154483,8 +154387,7 @@
     "parent_category": "ספרי מרן הרב עובדיה",
     "child_category": "",
     "categories": [
-      "ספרי מרן הרב עובדיה",
-      "מאור ישראל"
+      "ספרי מרן הרב עובדיה"
     ],
     "tags": [],
     "in_stock": false,
@@ -155243,7 +155146,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:07.123275",
+    "last_updated": "2026-12-10T23:44:38.804127",
     "source_category_ids": [
       1945
     ],
@@ -155450,7 +155353,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:47.836859",
+    "last_updated": "2026-12-10T23:44:12.911977",
     "source_category_ids": [
       1907
     ],
@@ -156649,8 +156552,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "פאר היהדות"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -156760,7 +156662,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:38.611181",
+    "last_updated": "2026-12-10T23:44:04.248292",
     "source_category_ids": [
       2051
     ],
@@ -157340,8 +157242,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "עוז והדר"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -158279,7 +158180,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:10.097075",
+    "last_updated": "2026-12-10T23:44:41.604414",
     "source_category_ids": [
       1995
     ],
@@ -158730,8 +158631,7 @@
     "child_category": "",
     "categories": [
       "חנוכה",
-      "ספרי האר\"י",
-      "עוז והדר"
+      "ספרי האר\"י"
     ],
     "tags": [],
     "in_stock": true,
@@ -160271,7 +160171,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:07.123275",
+    "last_updated": "2026-12-10T23:44:38.804127",
     "source_category_ids": [
       1945
     ],
@@ -161497,10 +161397,7 @@
     "category": "כללי",
     "parent_category": "כללי",
     "child_category": "",
-    "categories": [
-      "כללי",
-      "חושן"
-    ],
+    "categories": [],
     "tags": [],
     "in_stock": false,
     "stock_text": "המלאי אזל",
@@ -162097,7 +161994,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:10.322019",
+    "last_updated": "2026-12-10T23:44:41.713397",
     "source_category_ids": [
       2023
     ],
@@ -162395,8 +162292,7 @@
     "parent_category": "ימים נוראים",
     "child_category": "",
     "categories": [
-      "ימים נוראים",
-      "חושן"
+      "ימים נוראים"
     ],
     "tags": [],
     "in_stock": false,
@@ -162540,7 +162436,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:30.186128",
+    "last_updated": "2026-12-10T23:44:59.527977",
     "source_category_ids": [
       1945
     ],
@@ -163882,7 +163778,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:19.912597",
+    "last_updated": "2026-12-10T23:44:50.584250",
     "source_category_ids": [
       2092
     ],
@@ -165082,8 +164978,7 @@
     "parent_category": "מקראות גדולות תורה",
     "child_category": "",
     "categories": [
-      "מקראות גדולות תורה",
-      "עוז והדר"
+      "מקראות גדולות תורה"
     ],
     "tags": [],
     "in_stock": false,
@@ -165390,8 +165285,7 @@
     "parent_category": "מטפחות",
     "child_category": "",
     "categories": [
-      "מטפחות",
-      "חושן"
+      "מטפחות"
     ],
     "tags": [],
     "in_stock": true,
@@ -166890,8 +166784,7 @@
     "categories": [
       "חומשים",
       "לשליח ציבור",
-      "ספרי הפטרות",
-      "מכון הרב מצליח"
+      "ספרי הפטרות"
     ],
     "tags": [],
     "in_stock": false,
@@ -167276,8 +167169,7 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "משניות לתלמידים",
-      "עוז והדר"
+      "משניות לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -170415,7 +170307,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:30.655911",
+    "last_updated": "2026-12-10T23:44:59.662001",
     "source_category_ids": [
       1907
     ],
@@ -172058,8 +171950,7 @@
     "parent_category": "מפרשי הש\"ס",
     "child_category": "",
     "categories": [
-      "מפרשי הש\"ס",
-      "עוז והדר"
+      "מפרשי הש\"ס"
     ],
     "tags": [],
     "in_stock": false,
@@ -172442,8 +172333,7 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "משניות לתלמידים",
-      "עוז והדר"
+      "משניות לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -174197,10 +174087,7 @@
     "category": "כללי",
     "parent_category": "כללי",
     "child_category": "",
-    "categories": [
-      "כללי",
-      "עוז והדר"
-    ],
+    "categories": [],
     "tags": [],
     "in_stock": false,
     "stock_text": "המלאי אזל",
@@ -174573,10 +174460,7 @@
     "category": "כללי",
     "parent_category": "כללי",
     "child_category": "",
-    "categories": [
-      "כללי",
-      "ברזני"
-    ],
+    "categories": [],
     "tags": [],
     "in_stock": false,
     "stock_text": "המלאי אזל",
@@ -176140,8 +176024,7 @@
     "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
-      "מחזורים",
-      "נידם שיווק ספרי קודש"
+      "מחזורים"
     ],
     "tags": [],
     "in_stock": false,
@@ -176353,8 +176236,7 @@
     "parent_category": "סליחות",
     "child_category": "",
     "categories": [
-      "סליחות",
-      "מוצרי איכות לנשמה"
+      "סליחות"
     ],
     "tags": [],
     "in_stock": false,
@@ -177090,8 +176972,7 @@
     "parent_category": "גדולי הדורות",
     "child_category": "",
     "categories": [
-      "גדולי הדורות",
-      "עוז והדר"
+      "גדולי הדורות"
     ],
     "tags": [],
     "in_stock": false,
@@ -178471,7 +178352,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:19.912597",
+    "last_updated": "2026-12-10T23:44:50.584250",
     "source_category_ids": [
       2092
     ],
@@ -180627,8 +180508,7 @@
     "parent_category": "פרקי גמרא לתלמידים",
     "child_category": "",
     "categories": [
-      "פרקי גמרא לתלמידים",
-      "עוז והדר"
+      "פרקי גמרא לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -182444,7 +182324,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:57.288319",
+    "last_updated": "2026-12-10T23:43:19.965698",
     "source_category_ids": [
       2060
     ],
@@ -183587,8 +183467,7 @@
     "parent_category": "משנה ברורה",
     "child_category": "",
     "categories": [
-      "משנה ברורה",
-      "עוז והדר"
+      "משנה ברורה"
     ],
     "tags": [],
     "in_stock": true,
@@ -185429,7 +185308,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:23.715715",
+    "last_updated": "2026-12-10T23:44:53.527916",
     "source_category_ids": [
       2052
     ],
@@ -186308,8 +186187,7 @@
     "parent_category": "פרשת השבוע",
     "child_category": "",
     "categories": [
-      "פרשת השבוע",
-      "עוז והדר"
+      "פרשת השבוע"
     ],
     "tags": [],
     "in_stock": false,
@@ -187066,8 +186944,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש",
-      "עוז והדר"
+      "נ\"ך מפורש"
     ],
     "tags": [],
     "in_stock": true,
@@ -189034,8 +188911,7 @@
     "parent_category": "ספרי מוסר",
     "child_category": "",
     "categories": [
-      "ספרי מוסר",
-      "עוז והדר"
+      "ספרי מוסר"
     ],
     "tags": [],
     "in_stock": false,
@@ -189833,8 +189709,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -190038,8 +189913,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -192716,8 +192590,7 @@
     "parent_category": "נטלות",
     "child_category": "",
     "categories": [
-      "נטלות",
-      "חושן"
+      "נטלות"
     ],
     "tags": [],
     "in_stock": false,
@@ -193890,8 +193763,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -194106,7 +193978,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:53.500977",
+    "last_updated": "2026-12-10T23:44:18.438125",
     "source_category_ids": [
       1995
     ],
@@ -194267,8 +194139,7 @@
     "parent_category": "פרקי גמרא לתלמידים",
     "child_category": "",
     "categories": [
-      "פרקי גמרא לתלמידים",
-      "עוז והדר"
+      "פרקי גמרא לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -194968,7 +194839,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:42:17.412847",
+    "last_updated": "2026-12-10T23:46:22.528222",
     "source_category_ids": [
       2000,
       2119
@@ -195966,8 +195837,7 @@
     "child_category": "",
     "categories": [
       "מבצעים לוהטים",
-      "ש\"ס תלמוד בבלי",
-      "עוז והדר"
+      "ש\"ס תלמוד בבלי"
     ],
     "tags": [],
     "in_stock": true,
@@ -196421,7 +196291,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:32.736330",
+    "last_updated": "2026-12-10T23:45:01.765806",
     "source_category_ids": [
       1949
     ],
@@ -196762,7 +196632,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:06:53.314280",
+    "last_updated": "2026-12-10T23:43:16.716381",
     "source_category_ids": [
       1923
     ],
@@ -197312,8 +197182,7 @@
     "parent_category": "סליחות",
     "child_category": "",
     "categories": [
-      "סליחות",
-      "עוז והדר"
+      "סליחות"
     ],
     "tags": [],
     "in_stock": false,
@@ -198429,7 +198298,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:33.354179",
+    "last_updated": "2026-12-10T23:45:02.263308",
     "source_category_ids": [
       1923
     ],
@@ -198776,8 +198645,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": false,
@@ -198990,8 +198858,7 @@
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
-      "משניות לתלמידים",
-      "עוז והדר"
+      "משניות לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -200921,8 +200788,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": false,
@@ -201094,8 +200960,7 @@
     "parent_category": "נטלות",
     "child_category": "",
     "categories": [
-      "נטלות",
-      "חושן"
+      "נטלות"
     ],
     "tags": [],
     "in_stock": false,
@@ -201234,8 +201099,7 @@
     "parent_category": "מגנטים",
     "child_category": "",
     "categories": [
-      "מגנטים",
-      "חושן"
+      "מגנטים"
     ],
     "tags": [],
     "in_stock": false,
@@ -204750,8 +204614,7 @@
     "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "גמרא כרכים בודדים",
-      "עוז והדר"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -205029,8 +204892,7 @@
     "parent_category": "ספרי קבלה",
     "child_category": "",
     "categories": [
-      "ספרי קבלה",
-      "ברזני"
+      "ספרי קבלה"
     ],
     "tags": [],
     "in_stock": false,
@@ -206237,8 +206099,7 @@
     "parent_category": "נטלות",
     "child_category": "",
     "categories": [
-      "נטלות",
-      "חושן"
+      "נטלות"
     ],
     "tags": [],
     "in_stock": false,
@@ -206660,7 +206521,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:21.422623",
+    "last_updated": "2026-12-10T23:44:50.714080",
     "source_category_ids": [
       1924
     ],
@@ -208068,7 +207929,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:07:23.011214",
+    "last_updated": "2026-12-10T23:43:43.560278",
     "source_category_ids": [
       1945
     ],
@@ -237917,7 +237778,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:59.668638",
+    "last_updated": "2026-12-10T23:45:11.161714",
     "source_category_ids": [
       2263
     ],
@@ -237958,7 +237819,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:01.185069",
+    "last_updated": "2026-12-10T23:45:11.686677",
     "source_category_ids": [
       2263
     ],
@@ -237992,7 +237853,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:01.482918",
+    "last_updated": "2026-12-10T23:45:12.883080",
     "source_category_ids": [
       2263
     ],
@@ -238033,7 +237894,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:01.359335",
+    "last_updated": "2026-12-10T23:45:13.045819",
     "source_category_ids": [
       2263
     ],
@@ -238071,7 +237932,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:01.664592",
+    "last_updated": "2026-12-10T23:45:14.973682",
     "source_category_ids": [
       2263
     ],
@@ -238109,7 +237970,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:02.139551",
+    "last_updated": "2026-12-10T23:45:17.587934",
     "source_category_ids": [
       2263
     ],
@@ -238147,7 +238008,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:02.667856",
+    "last_updated": "2026-12-10T23:45:20.906809",
     "source_category_ids": [
       2263
     ],
@@ -238201,7 +238062,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:03.196338",
+    "last_updated": "2026-12-10T23:45:23.009657",
     "source_category_ids": [
       2263
     ],
@@ -238243,7 +238104,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:04.145074",
+    "last_updated": "2026-12-10T23:45:26.699477",
     "source_category_ids": [
       2263
     ],
@@ -238277,7 +238138,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:04.234366",
+    "last_updated": "2026-12-10T23:45:28.742337",
     "source_category_ids": [
       2263
     ],
@@ -238320,7 +238181,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:04.797246",
+    "last_updated": "2026-12-10T23:45:31.173464",
     "source_category_ids": [
       2263
     ],
@@ -238354,7 +238215,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:06.577040",
+    "last_updated": "2026-12-10T23:45:33.063972",
     "source_category_ids": [
       2263
     ],
@@ -238394,7 +238255,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:06.638138",
+    "last_updated": "2026-12-10T23:45:33.722823",
     "source_category_ids": [
       2263
     ],
@@ -238434,7 +238295,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:06.807654",
+    "last_updated": "2026-12-10T23:45:34.652938",
     "source_category_ids": [
       2263
     ],
@@ -238476,7 +238337,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:06.870881",
+    "last_updated": "2026-12-10T23:45:35.299435",
     "source_category_ids": [
       2263
     ],
@@ -238515,7 +238376,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:07.275026",
+    "last_updated": "2026-12-10T23:45:38.307289",
     "source_category_ids": [
       2263
     ],
@@ -238549,7 +238410,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:07.861750",
+    "last_updated": "2026-12-10T23:45:40.992782",
     "source_category_ids": [
       2263
     ],
@@ -238589,7 +238450,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:08.272743",
+    "last_updated": "2026-12-10T23:45:43.052483",
     "source_category_ids": [
       2263
     ],
@@ -238627,7 +238488,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:08.738990",
+    "last_updated": "2026-12-10T23:45:46.433818",
     "source_category_ids": [
       2263
     ],
@@ -238661,7 +238522,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:09.569045",
+    "last_updated": "2026-12-10T23:45:49.417142",
     "source_category_ids": [
       2263
     ],
@@ -238701,7 +238562,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:09.664777",
+    "last_updated": "2026-12-10T23:45:52.130143",
     "source_category_ids": [
       2263
     ],
@@ -238750,7 +238611,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:11.548810",
+    "last_updated": "2026-12-10T23:45:55.281792",
     "source_category_ids": [
       2263
     ],
@@ -238794,7 +238655,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:11.492898",
+    "last_updated": "2026-12-10T23:45:55.929425",
     "source_category_ids": [
       2263
     ],
@@ -238839,7 +238700,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:11.641620",
+    "last_updated": "2026-12-10T23:45:56.033757",
     "source_category_ids": [
       2263
     ],
@@ -238892,7 +238753,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:11.796595",
+    "last_updated": "2026-12-10T23:45:58.821651",
     "source_category_ids": [
       2263
     ],
@@ -238937,7 +238798,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:12.125055",
+    "last_updated": "2026-12-10T23:46:02.087049",
     "source_category_ids": [
       2263
     ],
@@ -238971,7 +238832,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:13.204686",
+    "last_updated": "2026-12-10T23:46:04.340995",
     "source_category_ids": [
       2263
     ],
@@ -239012,7 +238873,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:13.118820",
+    "last_updated": "2026-12-10T23:46:06.316912",
     "source_category_ids": [
       2263
     ],
@@ -239056,7 +238917,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:13.568123",
+    "last_updated": "2026-12-10T23:46:08.456716",
     "source_category_ids": [
       2263
     ],
@@ -239090,7 +238951,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:14.214476",
+    "last_updated": "2026-12-10T23:46:12.073928",
     "source_category_ids": [
       2263
     ],
@@ -239127,7 +238988,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:14.568241",
+    "last_updated": "2026-12-10T23:46:14.515598",
     "source_category_ids": [
       2263
     ],
@@ -239161,7 +239022,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:16.364156",
+    "last_updated": "2026-12-10T23:46:17.133078",
     "source_category_ids": [
       2263
     ],
@@ -239197,7 +239058,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:16.422125",
+    "last_updated": "2026-12-10T23:46:18.244951",
     "source_category_ids": [
       2263
     ],
@@ -239234,7 +239095,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:16.235588",
+    "last_updated": "2026-12-10T23:46:18.572618",
     "source_category_ids": [
       2263
     ],
@@ -239276,7 +239137,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:16.616838",
+    "last_updated": "2026-12-10T23:46:20.661597",
     "source_category_ids": [
       2263
     ],
@@ -239319,7 +239180,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:17.096494",
+    "last_updated": "2026-12-10T23:46:24.852377",
     "source_category_ids": [
       2263
     ],
@@ -239359,7 +239220,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:17.586863",
+    "last_updated": "2026-12-10T23:46:26.472478",
     "source_category_ids": [
       2263
     ],
@@ -239397,7 +239258,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:18.543688",
+    "last_updated": "2026-12-10T23:46:30.348310",
     "source_category_ids": [
       2263
     ],
@@ -239431,7 +239292,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:18.595573",
+    "last_updated": "2026-12-10T23:46:32.469071",
     "source_category_ids": [
       2263
     ],
@@ -239472,7 +239333,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:19.387247",
+    "last_updated": "2026-12-10T23:46:35.258050",
     "source_category_ids": [
       2263
     ],
@@ -239513,7 +239374,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:19.633853",
+    "last_updated": "2026-12-10T23:46:38.220272",
     "source_category_ids": [
       2263
     ],
@@ -239553,7 +239414,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:21.356631",
+    "last_updated": "2026-12-10T23:46:39.871947",
     "source_category_ids": [
       2263
     ],
@@ -239595,7 +239456,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:21.445179",
+    "last_updated": "2026-12-10T23:46:40.326440",
     "source_category_ids": [
       2263
     ],
@@ -239629,7 +239490,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:21.554531",
+    "last_updated": "2026-12-10T23:46:40.437615",
     "source_category_ids": [
       2263
     ],
@@ -239694,7 +239555,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:21.709723",
+    "last_updated": "2026-12-10T23:46:42.538471",
     "source_category_ids": [
       2263
     ],
@@ -239734,7 +239595,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:22.150587",
+    "last_updated": "2026-12-10T23:46:46.095644",
     "source_category_ids": [
       2263
     ],
@@ -239774,7 +239635,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:22.968432",
+    "last_updated": "2026-12-10T23:46:48.390002",
     "source_category_ids": [
       2263
     ],
@@ -239813,7 +239674,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:23.221645",
+    "last_updated": "2026-12-10T23:46:51.039722",
     "source_category_ids": [
       2263
     ],
@@ -239852,7 +239713,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:23.667955",
+    "last_updated": "2026-12-10T23:46:53.988152",
     "source_category_ids": [
       2263
     ],
@@ -239886,7 +239747,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:24.443375",
+    "last_updated": "2026-12-10T23:46:56.223955",
     "source_category_ids": [
       2263
     ],
@@ -239922,7 +239783,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:24.702729",
+    "last_updated": "2026-12-10T23:46:58.371178",
     "source_category_ids": [
       2263
     ],
@@ -239960,7 +239821,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:26.185373",
+    "last_updated": "2026-12-10T23:46:59.861028",
     "source_category_ids": [
       2263
     ],
@@ -240002,7 +239863,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:26.237928",
+    "last_updated": "2026-12-10T23:47:01.622018",
     "source_category_ids": [
       2263
     ],
@@ -240049,7 +239910,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:26.354464",
+    "last_updated": "2026-12-10T23:47:01.775398",
     "source_category_ids": [
       2263
     ],
@@ -240083,7 +239944,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:26.654948",
+    "last_updated": "2026-12-10T23:47:03.947838",
     "source_category_ids": [
       2263
     ],
@@ -240126,7 +239987,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:27.666706",
+    "last_updated": "2026-12-10T23:47:06.158412",
     "source_category_ids": [
       2263
     ],
@@ -240167,7 +240028,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:27.959211",
+    "last_updated": "2026-12-10T23:47:07.658141",
     "source_category_ids": [
       2263
     ],
@@ -240201,7 +240062,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:28.392898",
+    "last_updated": "2026-12-10T23:47:11.646070",
     "source_category_ids": [
       2263
     ],
@@ -240235,7 +240096,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:28.763845",
+    "last_updated": "2026-12-10T23:47:13.667748",
     "source_category_ids": [
       2263
     ],
@@ -240271,7 +240132,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:29.557810",
+    "last_updated": "2026-12-10T23:47:17.484703",
     "source_category_ids": [
       2263
     ],
@@ -240307,7 +240168,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:29.884691",
+    "last_updated": "2026-12-10T23:47:19.794624",
     "source_category_ids": [
       2263
     ],
@@ -240343,7 +240204,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:31.633848",
+    "last_updated": "2026-12-10T23:47:21.631949",
     "source_category_ids": [
       2263
     ],
@@ -240379,7 +240240,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:31.762399",
+    "last_updated": "2026-12-10T23:47:21.740970",
     "source_category_ids": [
       2263
     ],
@@ -240415,7 +240276,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:31.999266",
+    "last_updated": "2026-12-10T23:47:22.909305",
     "source_category_ids": [
       2263
     ],
@@ -240451,7 +240312,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:32.052018",
+    "last_updated": "2026-12-10T23:47:23.535126",
     "source_category_ids": [
       2263
     ],
@@ -240487,7 +240348,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:32.558181",
+    "last_updated": "2026-12-10T23:47:25.899845",
     "source_category_ids": [
       2263
     ],
@@ -240523,7 +240384,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:32.714069",
+    "last_updated": "2026-12-10T23:47:29.543945",
     "source_category_ids": [
       2263
     ],
@@ -240559,7 +240420,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:33.162179",
+    "last_updated": "2026-12-10T23:47:31.453089",
     "source_category_ids": [
       2263
     ],
@@ -240595,7 +240456,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:34.063903",
+    "last_updated": "2026-12-10T23:47:33.783782",
     "source_category_ids": [
       2263
     ],
@@ -240631,7 +240492,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:34.121146",
+    "last_updated": "2026-12-10T23:47:37.306588",
     "source_category_ids": [
       2263
     ],
@@ -240667,7 +240528,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:34.838331",
+    "last_updated": "2026-12-10T23:47:39.612437",
     "source_category_ids": [
       2263
     ],
@@ -240703,7 +240564,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:35.256944",
+    "last_updated": "2026-12-10T23:47:41.948166",
     "source_category_ids": [
       2263
     ],
@@ -240739,7 +240600,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:36.898677",
+    "last_updated": "2026-12-10T23:47:43.779996",
     "source_category_ids": [
       2263
     ],
@@ -240775,7 +240636,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:37.073607",
+    "last_updated": "2026-12-10T23:47:43.672290",
     "source_category_ids": [
       2263
     ],
@@ -240811,7 +240672,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:37.183228",
+    "last_updated": "2026-12-10T23:47:44.348849",
     "source_category_ids": [
       2263
     ],
@@ -240845,7 +240706,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:37.332048",
+    "last_updated": "2026-12-10T23:47:46.001284",
     "source_category_ids": [
       2263
     ],
@@ -240879,7 +240740,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:37.566437",
+    "last_updated": "2026-12-10T23:47:48.013495",
     "source_category_ids": [
       2263
     ],
@@ -240913,7 +240774,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:38.185563",
+    "last_updated": "2026-12-10T23:47:52.262945",
     "source_category_ids": [
       2263
     ],
@@ -240947,7 +240808,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:23:39.236504",
+    "last_updated": "2026-12-10T23:47:54.498826",
     "source_category_ids": [
       2263
     ],
@@ -290905,7 +290766,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:21.645695",
+    "last_updated": "2026-12-10T23:45:09.732285",
     "source_category_ids": [
       2263
     ],
@@ -290941,7 +290802,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:21.762436",
+    "last_updated": "2026-12-10T23:45:09.838614",
     "source_category_ids": [
       2263
     ],
@@ -290979,7 +290840,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:22.283831",
+    "last_updated": "2026-12-10T23:45:17.481485",
     "source_category_ids": [
       2263
     ],
@@ -291023,7 +290884,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:22.736814",
+    "last_updated": "2026-12-10T23:45:21.832771",
     "source_category_ids": [
       2263
     ],
@@ -291066,7 +290927,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:24.549991",
+    "last_updated": "2026-12-10T23:45:25.556078",
     "source_category_ids": [
       2263
     ],
@@ -291100,7 +290961,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:25.005142",
+    "last_updated": "2026-12-10T23:45:25.663105",
     "source_category_ids": [
       2263
     ],
@@ -291134,7 +290995,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:24.667095",
+    "last_updated": "2026-12-10T23:45:27.292526",
     "source_category_ids": [
       2263
     ],
@@ -291172,7 +291033,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:24.940880",
+    "last_updated": "2026-12-10T23:45:29.476332",
     "source_category_ids": [
       2263
     ],
@@ -291238,7 +291099,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:25.734455",
+    "last_updated": "2026-12-10T23:45:36.491014",
     "source_category_ids": [
       2263
     ],
@@ -291278,7 +291139,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:25.858090",
+    "last_updated": "2026-12-10T23:45:40.885605",
     "source_category_ids": [
       2263
     ],
@@ -291312,7 +291173,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:26.467723",
+    "last_updated": "2026-12-10T23:45:44.914022",
     "source_category_ids": [
       2263
     ],
@@ -291346,7 +291207,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:26.817170",
+    "last_updated": "2026-12-10T23:45:50.145677",
     "source_category_ids": [
       2263
     ],
@@ -291391,7 +291252,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:27.283997",
+    "last_updated": "2026-12-10T23:45:53.802584",
     "source_category_ids": [
       2263
     ],
@@ -291442,7 +291303,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:29.281747",
+    "last_updated": "2026-12-10T23:45:58.149038",
     "source_category_ids": [
       2263
     ],
@@ -291489,7 +291350,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:29.466288",
+    "last_updated": "2026-12-10T23:46:00.130772",
     "source_category_ids": [
       2263
     ],
@@ -291529,7 +291390,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:29.109555",
+    "last_updated": "2026-12-10T23:46:00.238159",
     "source_category_ids": [
       2263
     ],
@@ -291563,7 +291424,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:29.577795",
+    "last_updated": "2026-12-10T23:46:02.571841",
     "source_category_ids": [
       2263
     ],
@@ -291607,7 +291468,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:29.796453",
+    "last_updated": "2026-12-10T23:46:08.345546",
     "source_category_ids": [
       2263
     ],
@@ -291641,7 +291502,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:30.298764",
+    "last_updated": "2026-12-10T23:46:12.551770",
     "source_category_ids": [
       2263
     ],
@@ -291677,7 +291538,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:30.928905",
+    "last_updated": "2026-12-10T23:46:15.275049",
     "source_category_ids": [
       2263
     ],
@@ -291724,7 +291585,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:31.726383",
+    "last_updated": "2026-12-10T23:46:20.094428",
     "source_category_ids": [
       2263
     ],
@@ -291764,7 +291625,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:31.868545",
+    "last_updated": "2026-12-10T23:46:26.169739",
     "source_category_ids": [
       2263
     ],
@@ -291798,7 +291659,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:33.526988",
+    "last_updated": "2026-12-10T23:46:30.455673",
     "source_category_ids": [
       2263
     ],
@@ -291832,7 +291693,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:33.924950",
+    "last_updated": "2026-12-10T23:46:30.741145",
     "source_category_ids": [
       2263
     ],
@@ -291866,7 +291727,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:33.803233",
+    "last_updated": "2026-12-10T23:46:32.117310",
     "source_category_ids": [
       2263
     ],
@@ -291900,7 +291761,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:34.043026",
+    "last_updated": "2026-12-10T23:46:33.690134",
     "source_category_ids": [
       2263
     ],
@@ -291934,7 +291795,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:34.559765",
+    "last_updated": "2026-12-10T23:46:38.108552",
     "source_category_ids": [
       2263
     ],
@@ -291984,7 +291845,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:35.063184",
+    "last_updated": "2026-12-10T23:46:43.866817",
     "source_category_ids": [
       2263
     ],
@@ -292024,7 +291885,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:35.358757",
+    "last_updated": "2026-12-10T23:46:46.313136",
     "source_category_ids": [
       2263
     ],
@@ -292063,7 +291924,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:35.831139",
+    "last_updated": "2026-12-10T23:46:50.516144",
     "source_category_ids": [
       2263
     ],
@@ -292102,7 +291963,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:36.329490",
+    "last_updated": "2026-12-10T23:46:55.650780",
     "source_category_ids": [
       2263
     ],
@@ -292142,7 +292003,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:38.129829",
+    "last_updated": "2026-12-10T23:46:59.636913",
     "source_category_ids": [
       2263
     ],
@@ -292176,7 +292037,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:38.386426",
+    "last_updated": "2026-12-10T23:47:02.110091",
     "source_category_ids": [
       2263
     ],
@@ -292210,7 +292071,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:38.256155",
+    "last_updated": "2026-12-10T23:47:03.362967",
     "source_category_ids": [
       2263
     ],
@@ -292250,7 +292111,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:38.517784",
+    "last_updated": "2026-12-10T23:47:04.989301",
     "source_category_ids": [
       2263
     ],
@@ -292284,7 +292145,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:38.840731",
+    "last_updated": "2026-12-10T23:47:09.641075",
     "source_category_ids": [
       2263
     ],
@@ -292328,7 +292189,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:39.546950",
+    "last_updated": "2026-12-10T23:47:14.662172",
     "source_category_ids": [
       2263
     ],
@@ -292364,7 +292225,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:39.793085",
+    "last_updated": "2026-12-10T23:47:15.590433",
     "source_category_ids": [
       2263
     ],
@@ -292400,7 +292261,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:40.253266",
+    "last_updated": "2026-12-10T23:47:21.093705",
     "source_category_ids": [
       2263
     ],
@@ -292436,7 +292297,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:40.751579",
+    "last_updated": "2026-12-10T23:47:27.663858",
     "source_category_ids": [
       2263
     ],
@@ -292472,7 +292333,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:42.522290",
+    "last_updated": "2026-12-10T23:47:31.558339",
     "source_category_ids": [
       2263
     ],
@@ -292508,7 +292369,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:42.778776",
+    "last_updated": "2026-12-10T23:47:33.423344",
     "source_category_ids": [
       2263
     ],
@@ -292544,7 +292405,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:42.813260",
+    "last_updated": "2026-12-10T23:47:33.602029",
     "source_category_ids": [
       2263
     ],
@@ -292580,7 +292441,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:42.932612",
+    "last_updated": "2026-12-10T23:47:35.730587",
     "source_category_ids": [
       2263
     ],
@@ -292616,7 +292477,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:43.623955",
+    "last_updated": "2026-12-10T23:47:41.619447",
     "source_category_ids": [
       2263
     ],
@@ -292650,7 +292511,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:43.969601",
+    "last_updated": "2026-12-10T23:47:47.908528",
     "source_category_ids": [
       2263
     ],
@@ -292684,7 +292545,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:44.277173",
+    "last_updated": "2026-12-10T23:47:50.119066",
     "source_category_ids": [
       2263
     ],
@@ -292718,7 +292579,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:47:45.096786",
+    "last_updated": "2026-12-10T23:47:55.710402",
     "source_category_ids": [
       2263
     ],
@@ -321918,7 +321779,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:12.220537",
+    "last_updated": "2026-12-10T23:45:13.719516",
     "source_category_ids": [
       2263
     ],
@@ -321957,7 +321818,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:13.670143",
+    "last_updated": "2026-12-10T23:45:14.777165",
     "source_category_ids": [
       2263
     ],
@@ -321991,7 +321852,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:13.757356",
+    "last_updated": "2026-12-10T23:45:15.236737",
     "source_category_ids": [
       2263
     ],
@@ -322029,7 +321890,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:13.869361",
+    "last_updated": "2026-12-10T23:45:17.294814",
     "source_category_ids": [
       2263
     ],
@@ -322067,7 +321928,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:14.257816",
+    "last_updated": "2026-12-10T23:45:21.182331",
     "source_category_ids": [
       2263
     ],
@@ -322106,7 +321967,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:14.719883",
+    "last_updated": "2026-12-10T23:45:28.572908",
     "source_category_ids": [
       2263
     ],
@@ -322149,7 +322010,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:15.248682",
+    "last_updated": "2026-12-10T23:45:36.661654",
     "source_category_ids": [
       2263
     ],
@@ -322183,7 +322044,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:15.669155",
+    "last_updated": "2026-12-10T23:45:41.560264",
     "source_category_ids": [
       2263
     ],
@@ -322221,7 +322082,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:16.161522",
+    "last_updated": "2026-12-10T23:45:46.568953",
     "source_category_ids": [
       2263
     ],
@@ -322261,7 +322122,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:16.911974",
+    "last_updated": "2026-12-10T23:45:53.292258",
     "source_category_ids": [
       2263
     ],
@@ -322308,7 +322169,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:18.745434",
+    "last_updated": "2026-12-10T23:45:58.038699",
     "source_category_ids": [
       2263
     ],
@@ -322353,7 +322214,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:18.907956",
+    "last_updated": "2026-12-10T23:46:00.917265",
     "source_category_ids": [
       2263
     ],
@@ -322398,7 +322259,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:19.016717",
+    "last_updated": "2026-12-10T23:46:02.376255",
     "source_category_ids": [
       2263
     ],
@@ -322439,7 +322300,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:19.066137",
+    "last_updated": "2026-12-10T23:46:04.445864",
     "source_category_ids": [
       2263
     ],
@@ -322473,7 +322334,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:19.290665",
+    "last_updated": "2026-12-10T23:46:10.542926",
     "source_category_ids": [
       2263
     ],
@@ -322512,7 +322373,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:19.788454",
+    "last_updated": "2026-12-10T23:46:16.493099",
     "source_category_ids": [
       2263
     ],
@@ -322546,7 +322407,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:20.186928",
+    "last_updated": "2026-12-10T23:46:22.822717",
     "source_category_ids": [
       2263
     ],
@@ -322584,7 +322445,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:20.720205",
+    "last_updated": "2026-12-10T23:46:28.381606",
     "source_category_ids": [
       2263
     ],
@@ -322618,7 +322479,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:21.154296",
+    "last_updated": "2026-12-10T23:46:34.663292",
     "source_category_ids": [
       2263
     ],
@@ -322658,7 +322519,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:21.652581",
+    "last_updated": "2026-12-10T23:46:42.002246",
     "source_category_ids": [
       2263
     ],
@@ -322700,7 +322561,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:23.162314",
+    "last_updated": "2026-12-10T23:46:43.176592",
     "source_category_ids": [
       2263
     ],
@@ -322740,7 +322601,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:23.308744",
+    "last_updated": "2026-12-10T23:46:44.043426",
     "source_category_ids": [
       2263
     ],
@@ -322779,7 +322640,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:23.617070",
+    "last_updated": "2026-12-10T23:46:46.033372",
     "source_category_ids": [
       2263
     ],
@@ -322818,7 +322679,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:23.729073",
+    "last_updated": "2026-12-10T23:46:49.920994",
     "source_category_ids": [
       2263
     ],
@@ -322857,7 +322718,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:24.154407",
+    "last_updated": "2026-12-10T23:46:56.115637",
     "source_category_ids": [
       2263
     ],
@@ -322897,7 +322758,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:24.674031",
+    "last_updated": "2026-12-10T23:47:05.595237",
     "source_category_ids": [
       2263
     ],
@@ -322935,7 +322796,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:25.602186",
+    "last_updated": "2026-12-10T23:47:11.333842",
     "source_category_ids": [
       2263
     ],
@@ -322971,7 +322832,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:25.712594",
+    "last_updated": "2026-12-10T23:47:17.665619",
     "source_category_ids": [
       2263
     ],
@@ -323007,7 +322868,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:26.255711",
+    "last_updated": "2026-12-10T23:47:25.536866",
     "source_category_ids": [
       2263
     ],
@@ -323043,7 +322904,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:27.806636",
+    "last_updated": "2026-12-10T23:47:25.794252",
     "source_category_ids": [
       2263
     ],
@@ -323079,7 +322940,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:27.885473",
+    "last_updated": "2026-12-10T23:47:27.326583",
     "source_category_ids": [
       2263
     ],
@@ -323115,7 +322976,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:28.022812",
+    "last_updated": "2026-12-10T23:47:27.919604",
     "source_category_ids": [
       2263
     ],
@@ -323151,7 +323012,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:28.263239",
+    "last_updated": "2026-12-10T23:47:30.685237",
     "source_category_ids": [
       2263
     ],
@@ -323187,7 +323048,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:28.719882",
+    "last_updated": "2026-12-10T23:47:39.237930",
     "source_category_ids": [
       2263
     ],
@@ -323221,7 +323082,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:29.192784",
+    "last_updated": "2026-12-10T23:47:47.456580",
     "source_category_ids": [
       2263
     ],
@@ -323255,7 +323116,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:08:29.708528",
+    "last_updated": "2026-12-10T23:47:53.819985",
     "source_category_ids": [
       2263
     ],
@@ -342482,7 +342343,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:26.328299",
+    "last_updated": "2026-12-10T23:45:09.360329",
     "source_category_ids": [
       2263
     ],
@@ -342516,7 +342377,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:26.896561",
+    "last_updated": "2026-12-10T23:45:19.626791",
     "source_category_ids": [
       2263
     ],
@@ -342559,7 +342420,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:28.556209",
+    "last_updated": "2026-12-10T23:45:30.616431",
     "source_category_ids": [
       2263
     ],
@@ -342593,7 +342454,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:28.678396",
+    "last_updated": "2026-12-10T23:45:32.911145",
     "source_category_ids": [
       2263
     ],
@@ -342627,7 +342488,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:28.886061",
+    "last_updated": "2026-12-10T23:45:34.948565",
     "source_category_ids": [
       2263
     ],
@@ -342669,7 +342530,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:28.944140",
+    "last_updated": "2026-12-10T23:45:42.871314",
     "source_category_ids": [
       2263
     ],
@@ -342706,7 +342567,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:29.353041",
+    "last_updated": "2026-12-10T23:45:49.314067",
     "source_category_ids": [
       2263
     ],
@@ -342747,7 +342608,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:30.302178",
+    "last_updated": "2026-12-10T23:46:06.426069",
     "source_category_ids": [
       2263
     ],
@@ -342787,7 +342648,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:30.358357",
+    "last_updated": "2026-12-10T23:46:10.310037",
     "source_category_ids": [
       2263
     ],
@@ -342830,7 +342691,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:30.970807",
+    "last_updated": "2026-12-10T23:46:20.555901",
     "source_category_ids": [
       2263
     ],
@@ -342868,7 +342729,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:31.443830",
+    "last_updated": "2026-12-10T23:46:28.483766",
     "source_category_ids": [
       2263
     ],
@@ -342902,7 +342763,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:32.962788",
+    "last_updated": "2026-12-10T23:46:34.241753",
     "source_category_ids": [
       2263
     ],
@@ -342936,7 +342797,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:33.257797",
+    "last_updated": "2026-12-10T23:46:36.131178",
     "source_category_ids": [
       2263
     ],
@@ -342970,7 +342831,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:33.367279",
+    "last_updated": "2026-12-10T23:46:36.234205",
     "source_category_ids": [
       2263
     ],
@@ -343010,7 +342871,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:33.313423",
+    "last_updated": "2026-12-10T23:46:47.814922",
     "source_category_ids": [
       2263
     ],
@@ -343049,7 +342910,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:33.782750",
+    "last_updated": "2026-12-10T23:46:53.880812",
     "source_category_ids": [
       2263
     ],
@@ -343093,7 +342954,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:34.530384",
+    "last_updated": "2026-12-10T23:47:04.059392",
     "source_category_ids": [
       2263
     ],
@@ -343133,7 +342994,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:34.752443",
+    "last_updated": "2026-12-10T23:47:09.883028",
     "source_category_ids": [
       2263
     ],
@@ -343169,7 +343030,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:35.603901",
+    "last_updated": "2026-12-10T23:47:17.772130",
     "source_category_ids": [
       2263
     ],
@@ -343205,7 +343066,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:36.090347",
+    "last_updated": "2026-12-10T23:47:29.650946",
     "source_category_ids": [
       2263
     ],
@@ -343241,7 +343102,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:37.771738",
+    "last_updated": "2026-12-10T23:47:37.760404",
     "source_category_ids": [
       2263
     ],
@@ -343277,7 +343138,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:37.825861",
+    "last_updated": "2026-12-10T23:47:37.682519",
     "source_category_ids": [
       2263
     ],
@@ -343313,7 +343174,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:37.876288",
+    "last_updated": "2026-12-10T23:47:39.717016",
     "source_category_ids": [
       2263
     ],
@@ -343347,7 +343208,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:37.972996",
+    "last_updated": "2026-12-10T23:47:45.564411",
     "source_category_ids": [
       2263
     ],
@@ -343381,7 +343242,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:38.322071",
+    "last_updated": "2026-12-10T23:47:52.183403",
     "source_category_ids": [
       2263
     ],
@@ -356733,7 +356594,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:21.300547",
+    "last_updated": "2026-12-10T23:45:19.772934",
     "source_category_ids": [
       2263
     ],
@@ -356785,7 +356646,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:23.926436",
+    "last_updated": "2026-12-10T23:45:23.335913",
     "source_category_ids": [
       2263
     ],
@@ -356819,7 +356680,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:23.222214",
+    "last_updated": "2026-12-10T23:45:25.050789",
     "source_category_ids": [
       2263
     ],
@@ -356861,7 +356722,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:23.757357",
+    "last_updated": "2026-12-10T23:45:27.493562",
     "source_category_ids": [
       2263
     ],
@@ -356901,7 +356762,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:23.505069",
+    "last_updated": "2026-12-10T23:45:30.413294",
     "source_category_ids": [
       2263
     ],
@@ -356935,7 +356796,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:23.411375",
+    "last_updated": "2026-12-10T23:45:39.036042",
     "source_category_ids": [
       2263
     ],
@@ -356969,7 +356830,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:24.364355",
+    "last_updated": "2026-12-10T23:45:51.377921",
     "source_category_ids": [
       2263
     ],
@@ -357013,7 +356874,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:24.604723",
+    "last_updated": "2026-12-10T23:46:07.007030",
     "source_category_ids": [
       2263
     ],
@@ -357054,7 +356915,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:25.212143",
+    "last_updated": "2026-12-10T23:46:10.649314",
     "source_category_ids": [
       2263
     ],
@@ -357097,7 +356958,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:25.611959",
+    "last_updated": "2026-12-10T23:46:24.245936",
     "source_category_ids": [
       2263
     ],
@@ -357131,7 +356992,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:26.860293",
+    "last_updated": "2026-12-10T23:46:38.417937",
     "source_category_ids": [
       2263
     ],
@@ -357170,7 +357031,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:28.662585",
+    "last_updated": "2026-12-10T23:46:52.012323",
     "source_category_ids": [
       2263
     ],
@@ -357209,7 +357070,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:28.855757",
+    "last_updated": "2026-12-10T23:46:54.196981",
     "source_category_ids": [
       2263
     ],
@@ -357243,7 +357104,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:28.948920",
+    "last_updated": "2026-12-10T23:46:57.318674",
     "source_category_ids": [
       2263
     ],
@@ -357279,7 +357140,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:28.761037",
+    "last_updated": "2026-12-10T23:46:57.781493",
     "source_category_ids": [
       2263
     ],
@@ -357315,7 +357176,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:29.222754",
+    "last_updated": "2026-12-10T23:46:58.937974",
     "source_category_ids": [
       2263
     ],
@@ -357349,7 +357210,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:29.147143",
+    "last_updated": "2026-12-10T23:47:07.526116",
     "source_category_ids": [
       2263
     ],
@@ -357390,7 +357251,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:30.257604",
+    "last_updated": "2026-12-10T23:47:13.564525",
     "source_category_ids": [
       2263
     ],
@@ -357426,7 +357287,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:30.350482",
+    "last_updated": "2026-12-10T23:47:19.720309",
     "source_category_ids": [
       2263
     ],
@@ -357462,7 +357323,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:30.741446",
+    "last_updated": "2026-12-10T23:47:35.423425",
     "source_category_ids": [
       2263
     ],
@@ -357496,7 +357357,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:31.188869",
+    "last_updated": "2026-12-10T23:47:50.224955",
     "source_category_ids": [
       2263
     ],
@@ -367168,7 +367029,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:21.856982",
+    "last_updated": "2026-12-10T23:45:22.663101",
     "source_category_ids": [
       2263
     ],
@@ -367202,7 +367063,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:23.575448",
+    "last_updated": "2026-12-10T23:45:43.155282",
     "source_category_ids": [
       2263
     ],
@@ -367238,7 +367099,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:23.642873",
+    "last_updated": "2026-12-10T23:45:44.691244",
     "source_category_ids": [
       2263
     ],
@@ -367272,7 +367133,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:23.714091",
+    "last_updated": "2026-12-10T23:45:45.079291",
     "source_category_ids": [
       2263
     ],
@@ -367310,7 +367171,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:23.911519",
+    "last_updated": "2026-12-10T23:45:53.906240",
     "source_category_ids": [
       2263
     ],
@@ -367344,7 +367205,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:24.509107",
+    "last_updated": "2026-12-10T23:46:16.382032",
     "source_category_ids": [
       2263
     ],
@@ -367378,7 +367239,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:24.885754",
+    "last_updated": "2026-12-10T23:46:32.673658",
     "source_category_ids": [
       2263
     ],
@@ -367412,7 +367273,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:25.188557",
+    "last_updated": "2026-12-10T23:47:06.494620",
     "source_category_ids": [
       2263
     ],
@@ -367448,7 +367309,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:26.017605",
+    "last_updated": "2026-12-10T23:47:19.346096",
     "source_category_ids": [
       2263
     ],
@@ -367482,7 +367343,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:26.599199",
+    "last_updated": "2026-12-10T23:47:45.930524",
     "source_category_ids": [
       2263
     ],
@@ -367516,7 +367377,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:28.330015",
+    "last_updated": "2026-12-10T23:47:51.911720",
     "source_category_ids": [
       2263
     ],
@@ -367550,7 +367411,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:04:28.401267",
+    "last_updated": "2026-12-10T23:47:53.927986",
     "source_category_ids": [
       2263
     ],
@@ -373622,7 +373483,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:16:07.342212",
+    "last_updated": "2026-12-10T23:45:11.481358",
     "source_category_ids": [
       2263
     ],
@@ -373656,7 +373517,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:16:08.006805",
+    "last_updated": "2026-12-10T23:45:47.410817",
     "source_category_ids": [
       2263
     ],
@@ -373698,7 +373559,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:16:08.365423",
+    "last_updated": "2026-12-10T23:46:08.887519",
     "source_category_ids": [
       2263
     ],
@@ -373738,7 +373599,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:16:08.958629",
+    "last_updated": "2026-12-10T23:46:28.026553",
     "source_category_ids": [
       2263
     ],
@@ -373777,7 +373638,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:16:09.392985",
+    "last_updated": "2026-12-10T23:46:51.895840",
     "source_category_ids": [
       2263
     ],
@@ -373811,7 +373672,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:16:11.172912",
+    "last_updated": "2026-12-10T23:47:09.534667",
     "source_category_ids": [
       2263
     ],
@@ -373855,7 +373716,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:16:11.392887",
+    "last_updated": "2026-12-10T23:47:11.871290",
     "source_category_ids": [
       2263
     ],
@@ -373895,7 +373756,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:16:11.651825",
+    "last_updated": "2026-12-10T23:47:13.046629",
     "source_category_ids": [
       2263
     ],
@@ -373931,7 +373792,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:16:11.680598",
+    "last_updated": "2026-12-10T23:47:35.781284",
     "source_category_ids": [
       2263
     ],
@@ -378594,7 +378455,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:27:58.579227",
+    "last_updated": "2026-12-10T23:45:19.044016",
     "source_category_ids": [
       2263
     ],
@@ -378637,7 +378498,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:27:58.694311",
+    "last_updated": "2026-12-10T23:45:37.205102",
     "source_category_ids": [
       2263
     ],
@@ -378676,7 +378537,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:27:58.804960",
+    "last_updated": "2026-12-10T23:45:38.439735",
     "source_category_ids": [
       2263
     ],
@@ -378718,7 +378579,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:27:59.197895",
+    "last_updated": "2026-12-10T23:46:12.658330",
     "source_category_ids": [
       2263
     ],
@@ -378752,7 +378613,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:27:59.314822",
+    "last_updated": "2026-12-10T23:46:18.678850",
     "source_category_ids": [
       2263
     ],
@@ -378792,7 +378653,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:27:59.919806",
+    "last_updated": "2026-12-10T23:46:48.276551",
     "source_category_ids": [
       2263
     ],
@@ -378831,7 +378692,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:28:00.359856",
+    "last_updated": "2026-12-10T23:46:49.424899",
     "source_category_ids": [
       2263
     ],
@@ -378867,7 +378728,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:28:00.966939",
+    "last_updated": "2026-12-10T23:47:41.731473",
     "source_category_ids": [
       2263
     ],
@@ -382104,7 +381965,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:39:20.198147",
+    "last_updated": "2026-12-10T23:46:26.336285",
     "source_category_ids": [
       2263
     ],
@@ -382140,7 +382001,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:39:22.230115",
+    "last_updated": "2026-12-10T23:47:23.641123",
     "source_category_ids": [
       2263
     ],
@@ -382176,7 +382037,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:39:22.340606",
+    "last_updated": "2026-12-10T23:47:28.958448",
     "source_category_ids": [
       2263
     ],
@@ -382210,7 +382071,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:39:22.446514",
+    "last_updated": "2026-12-10T23:47:49.944704",
     "source_category_ids": [
       2263
     ],
@@ -384477,7 +384338,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:50:38.015628",
+    "last_updated": "2026-12-10T23:45:51.481460",
     "source_category_ids": [
       2263
     ],
@@ -384513,7 +384374,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:50:37.930063",
+    "last_updated": "2026-12-10T23:47:15.484024",
     "source_category_ids": [
       2263
     ],
@@ -385999,7 +385860,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:01:52.418717",
+    "last_updated": "2026-12-10T23:46:14.865423",
     "source_category_ids": [
       2263
     ],
@@ -387243,7 +387104,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:12:33.790793",
+    "last_updated": "2026-12-10T23:46:03.698226",
     "source_category_ids": [
       2263
     ],
@@ -387285,7 +387146,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:12:34.260998",
+    "last_updated": "2026-12-10T23:46:41.563556",
     "source_category_ids": [
       2263
     ],
@@ -388804,7 +388665,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:21:19.867672",
+    "last_updated": "2026-12-10T23:46:24.593631",
     "source_category_ids": [
       2263
     ],
