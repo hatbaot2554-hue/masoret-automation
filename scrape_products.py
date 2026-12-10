@@ -537,7 +537,9 @@ def scrape_product(url):
             "last_updated": datetime.now().isoformat(),
         }
 
-    except Exception as e:`n        print(f"  ERROR: {e} [{requested_url}]")`n        return None
+    except Exception as e:
+        print(f"  ERROR: {e} [{requested_url}]")
+        return None
 
 
 def products_are_different(old, new):
