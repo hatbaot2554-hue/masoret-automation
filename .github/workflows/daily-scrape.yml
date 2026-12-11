@@ -39,6 +39,9 @@ jobs:
           SCRAPE_REQUEST_INTERVAL: "0.35"
         run: python scrape_products.py
 
+      - name: Fill products whose page is unavailable
+        run: python -u fill_missing_from_api.py
+
       - name: Verify source taxonomy and product membership
         run: python -u sync_source_taxonomy.py
 
