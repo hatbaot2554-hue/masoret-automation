@@ -78,6 +78,42 @@ def build(source, wanted_url):
     }
 
 
+def build_unavailable(source, wanted_url):
+    name = html.unescape(source.get('name', '') or '').strip()
+    if not name:
+        return None
+    images = [img.get('src', '') for img in source.get('images', []) if img.get('src')]
+    names = [html.unescape(cat.get('name', '')) for cat in source.get('categories', [])]
+    names = [value for value in names if value]
+    parent = names[-2] if len(names) > 1 else (names[0] if names else '')
+    child = names[-1] if len(names) > 1 else ''
+    return {
+        'url': normalize_url(wanted_url or source.get('permalink', '')),
+        'product_id': str(source.get('id', '')),
+        'sku': str(source.get('sku') or ''),
+        'name': name,
+        'original_price': 0,
+        'regular_price': 0,
+        'price': 0,
+        'regular_our_price': 0,
+        'description': '',
+        'full_description': '',
+        'image': images[0] if images else '',
+        'images': images,
+        'category': child or parent,
+        'parent_category': parent,
+        'child_category': child,
+        'categories': names,
+        'tags': [],
+        'in_stock': False,
+        'stock_text': '׳׳–׳',
+        'variations': [],
+        'attribute_labels': {},
+        'attribute_options': {},
+        'last_updated': datetime.now().isoformat(),
+    }
+
+
 def read_source(product_id):
     try:
         response = requests.get(API + str(product_id), headers=HEADERS, timeout=20)
@@ -106,6 +142,8 @@ def fill_missing(products):
             continue
         entry = build(source, item.get('url', ''))
         if not entry:
+            entry = build_unavailable(source, item.get('url', ''))
+        if not entry:
             print(f'  API EMPTY {product_id}', flush=True)
             continue
         filled.append(entry)
@@ -128,6 +166,8 @@ def clear_pending(products):
         if not source:
             continue
         entry = build(source, product.get('url', ''))
+        if not entry:
+            entry = build_unavailable(source, product.get('url', ''))
         if not entry:
             print(f'  PENDING EMPTY {product_id}', flush=True)
             continue
