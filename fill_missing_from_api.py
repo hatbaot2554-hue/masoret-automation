@@ -12,6 +12,12 @@ PRODUCTS = Path('products.json')
 MISSING = Path('missing-source-products.json')
 API = BASE_URL + '/wp-json/wc/store/v1/products/'
 
+FIELDS = (
+    'name', 'original_price', 'regular_price', 'price', 'regular_our_price',
+    'image', 'images', 'in_stock', 'categories', 'category',
+    'parent_category', 'child_category', 'last_updated',
+)
+
 
 def load(path, default):
     if path.exists():
@@ -72,8 +78,22 @@ def build(source, wanted_url):
     }
 
 
-def main():
-    products = load(PRODUCTS, [])
+def read_source(product_id):
+    try:
+        response = requests.get(API + str(product_id), headers=HEADERS, timeout=20)
+    except Exception as exc:
+        print(f'  API ERROR {product_id}: {exc}', flush=True)
+        return None
+    if not response.ok:
+        print(f'  API SKIP [{response.status_code}] {product_id}', flush=True)
+        return None
+    try:
+        return response.json()
+    except ValueError:
+        return None
+
+
+def fill_missing(products):
     missing = load(MISSING, [])
     print(f'missing listed: {len(missing)}', flush=True)
     filled = []
@@ -81,15 +101,10 @@ def main():
         product_id = item.get('id')
         if not product_id:
             continue
-        try:
-            response = requests.get(API + str(product_id), headers=HEADERS, timeout=20)
-        except Exception as exc:
-            print(f'  API ERROR {product_id}: {exc}', flush=True)
+        source = read_source(product_id)
+        if not source:
             continue
-        if not response.ok:
-            print(f'  API SKIP [{response.status_code}] {product_id}', flush=True)
-            continue
-        entry = build(response.json(), item.get('url', ''))
+        entry = build(source, item.get('url', ''))
         if not entry:
             print(f'  API EMPTY {product_id}', flush=True)
             continue
@@ -97,9 +112,40 @@ def main():
         print(f'  FILL {product_id}: {entry["name"]} {entry["price"]}', flush=True)
     if not filled:
         print('nothing to fill', flush=True)
-        return
-    save(PRODUCTS, stable_product_merge(products, filled))
-    print(f'filled {len(filled)} products', flush=True)
+        return products
+    return stable_product_merge(products, filled)
+
+
+def clear_pending(products):
+    changed = 0
+    for product in products:
+        if not product.get('needs_revalidation') or product.get('source_catalog_missing'):
+            continue
+        product_id = product.get('product_id') or product.get('source_product_id')
+        if not product_id:
+            continue
+        source = read_source(product_id)
+        if not source:
+            continue
+        entry = build(source, product.get('url', ''))
+        if not entry:
+            print(f'  PENDING EMPTY {product_id}', flush=True)
+            continue
+        for field in FIELDS:
+            product[field] = entry[field]
+        for field in ('needs_revalidation', 'revalidation_attempts', 'revalidation_checked_at'):
+            product.pop(field, None)
+        changed += 1
+        print(f'  PENDING FILL {product_id}: {product["name"]}', flush=True)
+    return changed
+
+
+def main():
+    products = fill_missing(load(PRODUCTS, []))
+    changed = clear_pending(products)
+    if changed:
+        print(f'cleared {changed} pending products', flush=True)
+    save(PRODUCTS, products)
 
 
 if __name__ == '__main__':
