@@ -1,0 +1,30 @@
+name: Run database setup
+
+on:
+  workflow_dispatch:
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout dashboard
+        uses: actions/checkout@v4
+        with:
+          repository: hatbaot2554-hue/masoret-dashboard
+          ref: main
+          path: dashboard
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install dependencies
+        run: cd dashboard && npm install
+      - name: Run migrations
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_SSL: "true"
+        run: cd dashboard && node db/migrate.mjs
+      - name: Sync products
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_SSL: "true"
+        run: cd dashboard && node db/sync-products.mjs
