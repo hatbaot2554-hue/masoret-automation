@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-14T20:45:05.461156+00:00",
-  "source_products": 10378,
-  "local_products": 10741,
+  "checked_at": "2026-12-15T18:52:54.093711+00:00",
+  "source_products": 10381,
+  "local_products": 10743,
   "source_categories": 182,
   "root_categories": 59,
   "source_menu_groups": 15,
-  "matched_products": 10407,
+  "matched_products": 10409,
   "local_not_in_source": 334,
-  "missing_products": 0,
+  "missing_products": 1,
   "pending_revalidation": 0,
   "local_not_in_source_indexes": [
     81,
