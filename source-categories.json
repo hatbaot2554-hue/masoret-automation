@@ -1218,6 +1218,27 @@
     "permalink": "https://www.seferkodesh.co.il/product-category/%d7%9c%d7%92-%d7%91%d7%a2%d7%95%d7%9e%d7%a8/"
   },
   {
+    "id": 2282,
+    "name": "לקט תפילות",
+    "slug": "%d7%9c%d7%a7%d7%98-%d7%aa%d7%a4%d7%99%d7%9c%d7%95%d7%aa",
+    "description": "",
+    "parent": 0,
+    "count": 10,
+    "image": {
+      "id": 73014,
+      "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork.jpg",
+      "thumbnail": "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork-300x233.jpg",
+      "srcset": "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork.jpg 1570w, https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork-300x233.jpg 300w, https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork-1024x796.jpg 1024w, https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork-768x597.jpg 768w, https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork-1536x1195.jpg 1536w, https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork-600x467.jpg 600w",
+      "sizes": "(max-width: 1570px) 100vw, 1570px",
+      "thumbnail_srcset": "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork-300x233.jpg 300w, https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork-1024x796.jpg 1024w, https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork-768x597.jpg 768w, https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork-1536x1195.jpg 1536w, https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork-600x467.jpg 600w, https://www.seferkodesh.co.il/wp-content/uploads/2025/07/Untitled_Artwork.jpg 1570w",
+      "thumbnail_sizes": "(max-width: 300px) 100vw, 300px",
+      "name": "Untitled_Artwork",
+      "alt": ""
+    },
+    "review_count": 0,
+    "permalink": "https://www.seferkodesh.co.il/product-category/%d7%9c%d7%a7%d7%98-%d7%aa%d7%a4%d7%99%d7%9c%d7%95%d7%aa/"
+  },
+  {
     "id": 1961,
     "name": "לשליח ציבור",
     "slug": "%d7%9c%d7%a9%d7%9c%d7%99%d7%97-%d7%a6%d7%99%d7%91%d7%95%d7%a8",
@@ -2315,7 +2336,7 @@
     "slug": "%d7%a1%d7%99%d7%93%d7%95%d7%a8%d7%99%d7%9d-%d7%9e%d7%a0%d7%97%d7%94-%d7%95%d7%a2%d7%a8%d7%91%d7%99%d7%aa",
     "description": "<strong>סידורי מנחה וערבית</strong> מרכזים את תפילות היום לשימוש קבוע, בבית, בבית הכנסת או במקום העבודה.",
     "parent": 0,
-    "count": 33,
+    "count": 32,
     "image": {
       "id": 21050,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_9520f757835a4c8e9793ff4a39fe8fe2mv2-rotated.jpg",
@@ -2371,27 +2392,6 @@
     },
     "review_count": 0,
     "permalink": "https://www.seferkodesh.co.il/product-category/%d7%a1%d7%a4%d7%a8-%d7%93%d7%91%d7%a8%d7%99%d7%9d/"
-  },
-  {
-    "id": 1971,
-    "name": "ספרוני כיס מנחה וערבית",
-    "slug": "%d7%a1%d7%a4%d7%a8%d7%95%d7%a0%d7%99-%d7%9b%d7%99%d7%a1-%d7%9e%d7%a0%d7%97%d7%94-%d7%95%d7%a2%d7%a8%d7%91%d7%99%d7%aa",
-    "description": "<strong>ספרוני כיס מנחה וערבית</strong> לנשיאה בדרך ולתפילה מחוץ לבית, בפורמט קטן המתאים לשימוש אישי יומיומי.",
-    "parent": 0,
-    "count": 0,
-    "image": {
-      "id": 36046,
-      "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2.jpg",
-      "thumbnail": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2-300x300.jpg",
-      "srcset": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2.jpg 800w, https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2-300x300.jpg 300w, https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2-100x100.jpg 100w, https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2-600x600.jpg 600w, https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2-150x150.jpg 150w, https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2-768x768.jpg 768w",
-      "sizes": "(max-width: 800px) 100vw, 800px",
-      "thumbnail_srcset": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2-300x300.jpg 300w, https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2-100x100.jpg 100w, https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2-600x600.jpg 600w, https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2-150x150.jpg 150w, https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2-768x768.jpg 768w, https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2.jpg 800w",
-      "thumbnail_sizes": "(max-width: 300px) 100vw, 300px",
-      "name": "ספרון כיס לקט תפילות – כריכה",
-      "alt": "ספרון כיס לקט תפילות, כריכה עם פרחים ורודים ומסגרת עגולה"
-    },
-    "review_count": 0,
-    "permalink": "https://www.seferkodesh.co.il/product-category/%d7%a1%d7%a4%d7%a8%d7%95%d7%a0%d7%99-%d7%9b%d7%99%d7%a1-%d7%9e%d7%a0%d7%97%d7%94-%d7%95%d7%a2%d7%a8%d7%91%d7%99%d7%aa/"
   },
   {
     "id": 2000,
@@ -3449,7 +3449,7 @@
     "slug": "%d7%a9%d7%99%d7%a8-%d7%95%d7%a9%d7%91%d7%97%d7%94",
     "description": "<strong>ספר שיר ושבחה</strong> לקריאה בתכנים הכלולים במהדורה, לשימוש אישי ולהענקה במפגשים ובאירועים משפחתיים.",
     "parent": 0,
-    "count": 19,
+    "count": 10,
     "image": {
       "id": 36046,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a64441b248b44f4a8134f3c862b4af6cmv2.jpg",
