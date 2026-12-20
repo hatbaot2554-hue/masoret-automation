@@ -5,7 +5,7 @@
     "slug": "english-books",
     "description": "<strong>Jewish books in English</strong> bring Jewish subjects to English-speaking readers, from individual study to shared reading at home.",
     "parent": 0,
-    "count": 3515,
+    "count": 3519,
     "image": {
       "id": 84136,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5983.jpg",
@@ -110,7 +110,7 @@
     "slug": "%d7%91%d7%99%d7%90%d7%95%d7%a8%d7%99%d7%9d-%d7%a2%d7%9c-%d7%a4%d7%a8%d7%a7%d7%99-%d7%90%d7%91%d7%95%d7%aa",
     "description": "<strong>ספרי פירושים על פרקי אבות</strong> מעמיקים במשניות המסכת ובמסריה, ללימוד מידות, לעיון ולקריאה סביב שולחן השבת.",
     "parent": 0,
-    "count": 35,
+    "count": 37,
     "image": {
       "id": 22621,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_7b3b17d0c53d47d5b4766da56c0c21famv2.png",
@@ -152,7 +152,7 @@
     "slug": "%d7%91%d7%99%d7%aa-%d7%94%d7%9e%d7%a7%d7%93%d7%a9",
     "description": "<strong>ספרים על בית המקדש</strong> להיכרות עם המקדש ועבודתו דרך חיבורים המוקדשים למבנהו, למקורותיו ולנושאים הקשורים בו.",
     "parent": 0,
-    "count": 10,
+    "count": 11,
     "image": {
       "id": 75928,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/סט-תבנית-בית-המקדש-573800.d110a0.webp",
@@ -257,7 +257,7 @@
     "slug": "%d7%91%d7%a8%d7%9b%d7%95%d7%aa-%d7%94%d7%a9%d7%97%d7%a8",
     "description": "<strong>ברכות השחר מעוצבות</strong> מרכזות את הברכות לפתיחת היום בפריט מודפס, לקריאה בבית או להענקה.",
     "parent": 0,
-    "count": 26,
+    "count": 27,
     "image": {
       "id": 36832,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_5a7da5147b2b4f22ad724224b850d2c6mv2.jpg",
@@ -341,7 +341,7 @@
     "slug": "%d7%91%d7%a8%d7%9b%d7%aa-%d7%9b%d7%9c%d7%94",
     "description": "<strong>ברכת כלה מעוצבת</strong> מלווה את הכלה ביום חתונתה ונשארת מזכרת אישית מן המעמד המשמח.",
     "parent": 0,
-    "count": 4,
+    "count": 7,
     "image": {
       "id": 36599,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_130546cfd6744dc7ae147e214b0d2d13mv2.jpg",
@@ -446,7 +446,7 @@
     "slug": "%d7%92%d7%9e%d7%a8%d7%90-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d-%d7%91%d7%95%d7%93%d7%93%d7%99%d7%9d",
     "description": "<strong>גמרא כרכים בודדים</strong> למסכת הנלמדת עכשיו או להשלמת כרך חסר, בלי לרכוש מחדש את הסדרה כולה.",
     "parent": 0,
-    "count": 743,
+    "count": 738,
     "image": {
       "id": 17944,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_0cbaf3ace7f348a7be90e7aa5c96db7fmv2.png",
@@ -467,7 +467,7 @@
     "slug": "%d7%94%d7%92%d7%93%d7%95%d7%aa-%d7%9c%d7%a4%d7%a1%d7%97",
     "description": "<strong>הגדות לפסח</strong> לקריאה בליל הסדר ולעיון בפירושים, לשימוש משפחתי או למתנה לקראת החג.",
     "parent": 0,
-    "count": 99,
+    "count": 104,
     "image": {
       "id": 37920,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/80bc6c_c4ae043798134fb89038dde8ebc65975mv2.png",
@@ -509,7 +509,7 @@
     "slug": "%d7%91%d7%94%d7%9c%d7%9b%d7%94-%d7%95%d7%91%d7%90%d7%92%d7%93%d7%94",
     "description": "<strong>ספרי הלכה</strong> ללימוד מסודר, לחזרה ולעיון במקורות, בנושאים המעסיקים את הלומד בחיי היום יום.",
     "parent": 0,
-    "count": 75,
+    "count": 80,
     "image": {
       "id": 25186,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_d35a1d2960734224af7c6b3340327e4amv2.jpg",
@@ -530,7 +530,7 @@
     "slug": "%d7%94%d7%9c%d7%9b%d7%95%d7%aa-%d7%a9%d7%91%d7%aa",
     "description": "<strong>ספרי הלכות שבת</strong> ללימוד מסודר של דיני השבת, לעיון במקורות ולחזרה על ההלכות במהלך השנה.",
     "parent": 0,
-    "count": 10,
+    "count": 30,
     "image": {
       "id": 59321,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/01/10.jpg",
@@ -698,7 +698,7 @@
     "slug": "%d7%97%d7%95%d7%91%d7%a8%d7%aa-%d7%9c%d7%97%d7%99%d7%93%d7%95%d7%a9%d7%99-%d7%aa%d7%95%d7%a8%d7%94",
     "description": "<strong>חוברת לחידושי תורה</strong> שומרת את הרעיונות שעולים במהלך הלימוד, לרישום שאלות, סיכומים וביאורים אישיים.",
     "parent": 0,
-    "count": 1,
+    "count": 8,
     "image": {
       "id": 74059,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1438.jpg",
@@ -782,7 +782,7 @@
     "slug": "%d7%97%d7%95%d7%a9%d7%9f-%d7%9e%d7%a9%d7%a4%d7%98",
     "description": "<strong>ספרי חושן משפט</strong> לעיון בדיני ממונות ובהלכות הנוגעות להם, ללימוד סוגיות ולהרחבת ספריית ההלכה.",
     "parent": 0,
-    "count": 10,
+    "count": 39,
     "image": {
       "id": 48669,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/סט-מכתלי-בית-הדין-4-כרכים.png",
@@ -929,7 +929,7 @@
     "slug": "%d7%98%d7%95-%d7%91%d7%a9%d7%91%d7%98",
     "description": "<strong>ספרים לט״ו בשבט</strong> מוסיפים תוכן למפגש וללימוד סביב היום, דרך סדרי קריאה וחיבורים בנושאים הקשורים אליו.",
     "parent": 0,
-    "count": 8,
+    "count": 12,
     "image": {
       "id": 58993,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/01/אוצר-פניני-החסידות-טו-בשבט-528197.png",
@@ -950,7 +950,7 @@
     "slug": "%d7%98%d7%94%d7%a8%d7%94",
     "description": "<strong>ספרי טהרת המשפחה</strong> ללימוד מסודר של דיני טהרה ולהעמקה במקורות, לחזרה ולהרחבת ספריית ההלכה הביתית.",
     "parent": 0,
-    "count": 9,
+    "count": 19,
     "image": {
       "id": 56551,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-28-at-09.37.48.jpeg",
@@ -1034,7 +1034,7 @@
     "slug": "%d7%99%d7%9e%d7%99%d7%9d-%d7%a0%d7%95%d7%a8%d7%90%d7%99%d7%9d",
     "description": "<strong>ספרים לימים נוראים</strong> מעמיקים בהלכה, בתפילה ובמשמעות ימי התשובה, להכנה לקראת ראש השנה ויום הכיפורים.",
     "parent": 0,
-    "count": 40,
+    "count": 44,
     "image": {
       "id": 103367,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/08/d8d673c5556797e99398232695a3ca23.jpeg",
@@ -1055,7 +1055,7 @@
     "slug": "%d7%99%d7%9e%d7%99%d7%9d-%d7%a0%d7%95%d7%a8%d7%90%d7%99%d7%9d-%d7%9c%d7%a9%d7%9c%d7%99%d7%97-%d7%a6%d7%99%d7%91%d7%95%d7%a8",
     "description": "<strong>מחזורים לימים נוראים לשליח ציבור</strong> מלווים את הובלת התפילות בראש השנה וביום הכיפורים, בהתאם לנוסח של הקהילה.",
     "parent": 0,
-    "count": 2,
+    "count": 5,
     "image": {
       "id": 53465,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/09/20250916_155213-scaled.jpg",
@@ -1076,7 +1076,7 @@
     "slug": "%d7%9b%d7%95%d7%a1%d7%95%d7%aa-%d7%a7%d7%99%d7%93%d7%95%d7%a9",
     "description": "<strong>כוסות קידוש</strong> לרגע הקידוש בשבת ובחגים, כפריט לשולחן המשפחה או כמתנה לבית יהודי.",
     "parent": 0,
-    "count": 1,
+    "count": 4,
     "image": {
       "id": 72306,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-12-at-19.36.14.jpeg",
@@ -1160,7 +1160,7 @@
     "slug": "%d7%9b%d7%9c%d7%9c%d7%99",
     "description": "<strong>ספרי קודש שונים</strong> לקריאה וללימוד בנושאים מגוונים, למי שרוצים להכיר כותרים נוספים מעבר למדורים הנושאיים.",
     "parent": 0,
-    "count": 343,
+    "count": 177,
     "image": {
       "id": 103737,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/תמונת-מוצר-סט-9-ספרים-10-ו-11-4.png",
@@ -1181,7 +1181,7 @@
     "slug": "%d7%9b%d7%a9%d7%a8%d7%95%d7%aa",
     "description": "<strong>ספרי הלכות כשרות</strong> ללימוד ולעיון בדינים הנוגעים למזון ולכלים, מתוך החיבורים המוקדשים לנושאי התחום.",
     "parent": 0,
-    "count": 3,
+    "count": 21,
     "image": {
       "id": 20940,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_b35c1e9ba158480fb7e61c6944200d65mv2.jpeg",
@@ -1202,7 +1202,7 @@
     "slug": "%d7%9c%d7%92-%d7%91%d7%a2%d7%95%d7%9e%d7%a8",
     "description": "<strong>ספרים לל״ג בעומר</strong> להעמקה בתכני היום ובמקורות הקשורים אליו, לקריאה אישית וללימוד לקראת המועד.",
     "parent": 0,
-    "count": 6,
+    "count": 7,
     "image": {
       "id": 25684,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_1e1be8aacdc343d6b1159e4069bf14demv2.png",
@@ -1244,7 +1244,7 @@
     "slug": "%d7%9c%d7%a9%d7%9c%d7%99%d7%97-%d7%a6%d7%99%d7%91%d7%95%d7%a8",
     "description": "<strong>סידורים לשליח ציבור</strong> לתפילה בבית הכנסת ולשימוש בעמדת התפילה, בהתאם לנוסח ולצורכי המוביל את הציבור.",
     "parent": 0,
-    "count": 4,
+    "count": 14,
     "image": {
       "id": 16352,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_ab06a448d0cd4fbc9fc03412cb1aa076mv2.webp",
@@ -1307,7 +1307,7 @@
     "slug": "%d7%9e%d7%92%d7%99%d7%9c%d7%95%d7%aa",
     "description": "<strong>ספרוני מגילות</strong> מודפסים לקריאה ולעיון בטקסט, בפורמט נפרד המאפשר להתמקד במגילה המבוקשת.",
     "parent": 0,
-    "count": 21,
+    "count": 27,
     "image": {
       "id": 24670,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_8d9637557e274bc8bb01c158c6db94f5mv2.png",
@@ -1328,7 +1328,7 @@
     "slug": "%d7%9e%d7%92%d7%99%d7%9c%d7%aa-%d7%90%d7%a1%d7%aa%d7%a8",
     "description": "<strong>מגילת אסתר מודפסת</strong> לקריאה ולעיון בטקסט ובתוכן הנלווה, לשימוש אישי או להענקה לקראת פורים.",
     "parent": 0,
-    "count": 4,
+    "count": 23,
     "image": {
       "id": 74067,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1589.jpg",
@@ -1391,7 +1391,7 @@
     "slug": "%d7%9e%d7%95%d7%a2%d7%93%d7%99%d7%9d",
     "description": "<strong>ספרים על מועדי ישראל</strong> מעניקים מבט על מעגל השנה, ללימוד רעיונות והלכות העוסקים במועדים השונים.",
     "parent": 0,
-    "count": 4,
+    "count": 10,
     "image": {
       "id": 75915,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/3211875.jpg",
@@ -1433,7 +1433,7 @@
     "slug": "%d7%9e%d7%97%d7%96%d7%95%d7%a8%d7%99%d7%9d",
     "description": "<strong>מחזורים לחגים</strong> מרכזים את תפילות המועדים, לשימוש בבית הכנסת ולתפילה בבית בהתאם לנוסח המתפלל.",
     "parent": 0,
-    "count": 319,
+    "count": 316,
     "image": {
       "id": 32032,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_5118ab87f84b4d9c88b323cc9085f236mv2.jpeg",
@@ -1601,7 +1601,7 @@
     "slug": "%d7%9e%d7%a4%d7%a8%d7%a9%d7%99-%d7%94%d7%a9%d7%a1",
     "description": "<strong>ספרי מפרשי הש״ס</strong> לביאור דברי הגמרא ולהעמקה בסוגיותיה, עם פירושים המלווים את לימוד המסכת המבוקשת.",
     "parent": 0,
-    "count": 160,
+    "count": 162,
     "image": {
       "id": 21407,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_82477ee304ee4d5f8fae67dad08433b2mv2.jpg",
@@ -1643,7 +1643,7 @@
     "slug": "%d7%9e%d7%a4%d7%a8%d7%a9%d7%99-%d7%94%d7%aa%d7%95%d7%a8%d7%94",
     "description": "<strong>ספרי פירושים על התורה</strong> מוסיפים דרכי הבנה לפסוקים ולפרשות, ללימוד שבועי ולהעמקה בתורתו של מפרש מסוים.",
     "parent": 0,
-    "count": 200,
+    "count": 223,
     "image": {
       "id": 70936,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/04/3210389.jpg",
@@ -1685,7 +1685,7 @@
     "slug": "%d7%9e%d7%a7%d7%a8%d7%90%d7%95%d7%aa-%d7%92%d7%93%d7%95%d7%9c%d7%95%d7%aa-%d7%aa%d7%95%d7%a8%d7%94",
     "description": "<strong>מקראות גדולות תורה</strong> מרכזות את פסוקי החומש לצד מפרשים, ללימוד הפרשה ולהשוואה בין דרכי הביאור.",
     "parent": 0,
-    "count": 132,
+    "count": 136,
     "image": {
       "id": 49024,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/06/0780371-scaled.jpg",
@@ -1727,7 +1727,7 @@
     "slug": "%d7%9e%d7%a9%d7%a0%d7%94-%d7%91%d7%a8%d7%95%d7%a8%d7%94",
     "description": "<strong>סט משנה ברורה</strong> ללימוד הלכה, לחזרה ולעיון לאורך השנה, עם הכרכים הנדרשים להרחבת ספריית הלימוד.",
     "parent": 0,
-    "count": 104,
+    "count": 107,
     "image": {
       "id": 16451,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_5ad3d6ae601d479dbff8cfd68a3db645mv2.png",
@@ -1790,7 +1790,7 @@
     "slug": "%d7%9e%d7%a9%d7%a0%d7%99%d7%95%d7%aa-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d-%d7%91%d7%95%d7%93%d7%93%d7%99%d7%9d",
     "description": "<strong>משניות כרכים בודדים</strong> למסכת שאתם לומדים או להשלמת ספר חסר, בלי צורך ברכישת סט שלם.",
     "parent": 0,
-    "count": 55,
+    "count": 52,
     "image": {
       "id": 53718,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/09/D79ED7A9D7A0D799D795D7AA-D793D7A3-D799D795D79ED799-D791D79BD7A8D79A-D790D797D793.png",
@@ -1853,7 +1853,7 @@
     "slug": "%d7%9e%d7%a9%d7%a0%d7%99%d7%95%d7%aa-%d7%a9%d7%95%d7%98%d7%a0%d7%a9%d7%98%d7%99%d7%99%d7%9f",
     "description": "<strong>משניות שוטנשטיין</strong> מצרפות ביאור ללשון המשנה, ללימוד מסכתות ולהשלמת הכרכים הנחוצים בסדרה.",
     "parent": 0,
-    "count": 36,
+    "count": 39,
     "image": {
       "id": 101817,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-6441.jpg",
@@ -1937,7 +1937,7 @@
     "slug": "%d7%a0%d7%9a-%d7%9e%d7%a4%d7%95%d7%a8%d7%a9",
     "description": "<strong>נ״ך עם פירוש</strong> מעמיק את הבנת נביאים וכתובים, לקריאת הפסוקים לצד הסברים ולעיון בספר מסוים.",
     "parent": 0,
-    "count": 99,
+    "count": 94,
     "image": {
       "id": 16223,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_5f1438f77ef146aaa5f1f188b70dd31dmv2.jpg",
@@ -1958,7 +1958,7 @@
     "slug": "%d7%a0%d7%98%d7%9c%d7%95%d7%aa",
     "description": "<strong>נטלות לנטילת ידיים</strong> לשימוש יומיומי בבית ולשולחן האירוח, בפריטים המשלבים צורך מעשי וסגנון עיצוב אישי.",
     "parent": 0,
-    "count": 14,
+    "count": 13,
     "image": {
       "id": 52905,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/09/68558bd86c8a400efbb88e12a921a2ec.jpeg",
@@ -2084,7 +2084,7 @@
     "slug": "%d7%a1%d7%93%d7%a8-%d7%94%d7%a0%d7%97%d7%aa-%d7%aa%d7%a4%d7%99%d7%9c%d7%99%d7%9f",
     "description": "<strong>סדר הנחת תפילין לקנייה</strong> ולקריאה לצד ההנחה, במהדורות מודפסות הכוללות את הברכות והטקסטים המפורטים במוצר.",
     "parent": 0,
-    "count": 1,
+    "count": 3,
     "image": {
       "id": 37141,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_81b661b245ef44aa86c20dcac1b0e94emv2.jpg",
@@ -2126,7 +2126,7 @@
     "slug": "%d7%a1%d7%93%d7%a8-%d7%a9%d7%91%d7%aa",
     "description": "<strong>ספרון סדר שבת</strong> מרכז טקסטים לקריאה סביב שולחן המשפחה, לקידוש, לברכות ולהענקה כמזכרת משמחה.",
     "parent": 0,
-    "count": 11,
+    "count": 12,
     "image": {
       "id": 15002,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_4dd89b6ca1484adfb9c9d453284d7e64mv2.jpg",
@@ -2147,7 +2147,7 @@
     "slug": "%d7%a1%d7%95%d7%9b%d7%95%d7%aa",
     "description": "<strong>ספרים לסוכות</strong> לעיון בהלכות החג וברעיונותיו, כהכנה לקראתו וכחומר ללימוד אישי ולשיעורים.",
     "parent": 0,
-    "count": 23,
+    "count": 29,
     "image": {
       "id": 14274,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_3da587c099f04e4fa1cb84d671b1d649mv2.jpeg",
@@ -2189,7 +2189,7 @@
     "slug": "%d7%a1%d7%98-%d7%a1%d7%99%d7%93%d7%95%d7%a8%d7%99%d7%9d",
     "description": "<strong>סט סידורים</strong> לתפילה בבית או בבית הכנסת, מרכז ספרי תפילה להרחבת הספרייה ולהענקה.",
     "parent": 0,
-    "count": 8,
+    "count": 40,
     "image": {
       "id": 22380,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_e09dbf14abd842dca460f65a5ee75d05mv2.png",
@@ -2231,7 +2231,7 @@
     "slug": "%d7%a1%d7%99%d7%93%d7%95%d7%a8%d7%99%d7%9d",
     "description": "<strong>קניית סידורים</strong> לתפילה בבית ובבית הכנסת, עם מהדורות לשימוש יומיומי, לשבת ולהענקה כמתנה.",
     "parent": 0,
-    "count": 391,
+    "count": 390,
     "image": {
       "id": 32178,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_2497d09941b642679dcb6f069c9e5972mv2.jpg",
@@ -2252,7 +2252,7 @@
     "slug": "%d7%a1%d7%99%d7%93%d7%95%d7%a8%d7%99%d7%9d-%d7%91%d7%9b%d7%a8%d7%99%d7%9b%d7%aa-%d7%91%d7%93",
     "description": "<strong>סידורים בכריכת בד</strong> משלבים נוסח תפילה וכריכה מעוצבת, לשימוש אישי או כמתנה בעלת תוכן יהודי.",
     "parent": 0,
-    "count": 9,
+    "count": 6,
     "image": {
       "id": 104021,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/06/exec-46c9e0c0-6dec-41b6-8bb3-a37a5979af1d.png",
@@ -2273,7 +2273,7 @@
     "slug": "%d7%a1%d7%99%d7%93%d7%95%d7%a8%d7%99%d7%9d-%d7%9c%d7%91%d7%aa-%d7%99%d7%a9%d7%a8%d7%90%d7%9c",
     "description": "<strong>סידורים לנשים</strong> לקריאה בבית ובבית הכנסת, כתוספת אישית לספריית התפילה וכמתנה לבת המשפחה.",
     "parent": 0,
-    "count": 99,
+    "count": 103,
     "image": {
       "id": 49791,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/06/5220111.jpg",
@@ -2294,7 +2294,7 @@
     "slug": "%d7%a1%d7%99%d7%93%d7%95%d7%a8%d7%99%d7%9d-%d7%9c%d7%99%d7%9c%d7%93%d7%99%d7%9d",
     "description": "<strong>סידורים לילדים</strong> מלווים את ההיכרות עם התפילה, לשימוש בבית ובמסגרת הלימוד ולהתנסות בקריאה עצמאית.",
     "parent": 0,
-    "count": 5,
+    "count": 3,
     "image": {
       "id": 17534,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_f9e4a24e9d8d49b6aa9d6a63de2b556amv2.png",
@@ -2357,7 +2357,7 @@
     "slug": "%d7%a1%d7%9c%d7%99%d7%97%d7%95%d7%aa",
     "description": "<strong>ספרי סליחות</strong> לקריאה בימי התשובה ולעיון בנוסח, לשימוש אישי או לתפילה משותפת בבית הכנסת.",
     "parent": 0,
-    "count": 43,
+    "count": 45,
     "image": {
       "id": 52481,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/WhatsApp-Image-2025-09-01-at-16.31.44.jpeg",
@@ -2420,7 +2420,7 @@
     "slug": "%d7%a1%d7%a4%d7%a8%d7%99-%d7%93%d7%a7%d7%93%d7%95%d7%a7-%d7%9c%d7%a9%d7%95%d7%9f-%d7%94%d7%a7%d7%95%d7%93%d7%a9",
     "description": "<strong>ספרי דקדוק לשון הקודש</strong> לדיוק בקריאה ולהבנת מבנה השפה, עם כללים ודוגמאות לחזרה ולהעמקה.",
     "parent": 0,
-    "count": 4,
+    "count": 8,
     "image": {
       "id": 52491,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/09/WhatsApp-Image-2025-08-24-at-19.08.08.jpeg",
@@ -2504,7 +2504,7 @@
     "slug": "%d7%a1%d7%a4%d7%a8%d7%99-%d7%94%d7%a8%d7%90%d7%a9%d7%95%d7%a0%d7%99%d7%9d",
     "description": "<strong>ספרי הראשונים</strong> מוסיפים מקורות לעיון התורני, להעמקה במסכת או בנושא ולהשלמת חיבורים בספריית הלימוד.",
     "parent": 0,
-    "count": 30,
+    "count": 31,
     "image": {
       "id": 50706,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-14-at-13.40.31.jpeg",
@@ -2567,7 +2567,7 @@
     "slug": "%d7%9e%d7%95%d7%a6%d7%a8%d7%99-%d7%90%d7%99%d7%9b%d7%95%d7%aa-%d7%9c%d7%a0%d7%a9%d7%9e%d7%94",
     "description": "<strong>ספרי הרב רונן חזיזה</strong> לקריאה ולהענקה, עם כותרים ותכנים הניתנים לשילוב בשגרת הלימוד ובמזכרות מאירועים.",
     "parent": 0,
-    "count": 31,
+    "count": 34,
     "image": {
       "id": 16222,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_4b4dfa1920504da79cd399ede5b8099amv2.jpg",
@@ -2651,7 +2651,7 @@
     "slug": "%d7%a1%d7%a4%d7%a8%d7%99-%d7%97%d7%a1%d7%99%d7%93%d7%95%d7%aa-%d7%a9%d7%95%d7%a0%d7%99%d7%9d",
     "description": "<strong>ספרי חסידות</strong> בכרכים בודדים להעמקה בתורת המחברים, ללימוד ספר מסוים ולהשלמת חיבורים בספרייה.",
     "parent": 0,
-    "count": 171,
+    "count": 204,
     "image": {
       "id": 13772,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_f5f67c90fec04b628664672a87e35f96mv2.png",
@@ -2756,7 +2756,7 @@
     "slug": "%d7%a1%d7%a4%d7%a8%d7%99-%d7%a7%d7%91%d7%9c%d7%94",
     "description": "<strong>ספרי קבלה</strong> להעמקה במקורות ובביאורים, ללימוד חיבור מסוים ולהרחבת ספריית העיון בתחום.",
     "parent": 0,
-    "count": 199,
+    "count": 201,
     "image": {
       "id": 13278,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_9785924d88c04975bd138c66a62fa3d9mv2.jpg",
@@ -2777,7 +2777,7 @@
     "slug": "%d7%a1%d7%a4%d7%a8%d7%99-%d7%a7%d7%99%d7%93%d7%95%d7%a9",
     "description": "<strong>ספרוני קידוש לשבת</strong> מרכזים את נוסח הקידוש לשולחן המשפחה, ומתאימים גם כמזכרת שימושית מאירועים.",
     "parent": 0,
-    "count": 29,
+    "count": 30,
     "image": {
       "id": 36650,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_3ea63e31c055456fa341ed2596336e70mv2.jpg",
@@ -2798,7 +2798,7 @@
     "slug": "%d7%a1%d7%a4%d7%a8%d7%99-%d7%a7%d7%99%d7%a0%d7%95%d7%aa",
     "description": "<strong>ספרי קינות לתשעה באב</strong> מלווים את קריאת הקינות ואת העיון במשמעותן, לשימוש בבית הכנסת ובבית.",
     "parent": 0,
-    "count": 15,
+    "count": 16,
     "image": {
       "id": 50953,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/945cadae-3eae-4e6b-962f-8918b8483946.jpg",
@@ -2819,7 +2819,7 @@
     "slug": "%d7%a1%d7%a4%d7%a8%d7%99-%d7%a8%d7%91%d7%a0%d7%95-%d7%99%d7%95%d7%a1%d7%a3-%d7%97%d7%99%d7%99%d7%9d",
     "description": "<strong>ספרי הבן איש חי</strong> להיכרות עם חיבורי רבי יוסף חיים, ללימוד אישי ולהרחבת העיון בתכנים שבספריו.",
     "parent": 0,
-    "count": 11,
+    "count": 14,
     "image": {
       "id": 72593,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-19-at-12.45.03.jpeg",
@@ -2840,7 +2840,7 @@
     "slug": "%d7%a1%d7%a4%d7%a8%d7%99%d7%9d-%d7%9c%d7%99%d7%9c%d7%93%d7%99%d7%9d",
     "description": "<strong>ספרי יהדות לילדים</strong> מקרבים תכנים יהודיים לקוראים צעירים, לקריאה עצמאית, לזמן משפחתי ולמתנה.",
     "parent": 0,
-    "count": 46,
+    "count": 62,
     "image": {
       "id": 21417,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_b51b3769f56d406882e16122744495e6mv2.jpg",
@@ -2882,7 +2882,7 @@
     "slug": "%d7%a2%d7%99%d7%9f-%d7%99%d7%a2%d7%a7%d7%91",
     "description": "<strong>סט עין יעקב</strong> מרכז את אגדות התלמוד לעיון וללימוד עם פירושים, כבסיס לקריאה קבועה ולהעמקה.",
     "parent": 0,
-    "count": 10,
+    "count": 13,
     "image": {
       "id": 31459,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_9c09e9d73d91491c8979ae962b25d461mv2.jpg",
@@ -2903,7 +2903,7 @@
     "slug": "%d7%a4%d7%95%d7%a8%d7%99%d7%9d",
     "description": "<strong>ספרים לפורים</strong> מרחיבים את הלימוד בהלכות היום ובתכניו, להכנה לחג, לקריאה ולשיעורים.",
     "parent": 0,
-    "count": 38,
+    "count": 37,
     "image": {
       "id": 37272,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_1307654afbca471c91d1fa3615e3d772mv2.jpg",
@@ -2924,7 +2924,7 @@
     "slug": "%d7%a4%d7%99%d7%98%d7%95%d7%9d-%d7%94%d7%a7%d7%98%d7%95%d7%a8%d7%aa",
     "description": "<strong>פיטום הקטורת מעוצב</strong> מציג את נוסח הקריאה בפריט מודפס, לשימוש אישי ולהענקה כמזכרת בעלת תוכן.",
     "parent": 0,
-    "count": 15,
+    "count": 14,
     "image": {
       "id": 53032,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/09/679044c0e02b22f6eb5fb3a677d64822-scaled-1.jpg",
@@ -2966,7 +2966,7 @@
     "slug": "%d7%a4%d7%a1%d7%97",
     "description": "<strong>ספרים לפסח</strong> להכנה לחג ולהעמקה בהלכותיו, ללימוד משפחתי, לעיון אישי ולהכנת שיעורים.",
     "parent": 0,
-    "count": 33,
+    "count": 29,
     "image": {
       "id": 52699,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/09/9d66ebe7f2e776c8f7a234b08276a8e2.jpeg",
@@ -2987,7 +2987,7 @@
     "slug": "%d7%a4%d7%a8%d7%a7-%d7%a9%d7%99%d7%a8%d7%94",
     "description": "<strong>ספרון פרק שירה</strong> לקריאה בטקסט ולנשיאה, כמוצר אישי או כמזכרת משמחות וממפגשים משפחתיים.",
     "parent": 0,
-    "count": 19,
+    "count": 21,
     "image": {
       "id": 37219,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_7e9a8eb2dc7a4c67b5c88ce243b94383mv2.gif",
@@ -3029,7 +3029,7 @@
     "slug": "%d7%a4%d7%a8%d7%a7%d7%99-%d7%92%d7%9e%d7%a8%d7%90-%d7%9c%d7%aa%d7%9c%d7%9e%d7%99%d7%93%d7%99%d7%9d",
     "description": "<strong>פרקי גמרא לתלמידים</strong> ממקדים את הקריאה בחומר הנלמד בכיתה, לתרגול, לחזרה ולהמשך הלימוד בבית.",
     "parent": 0,
-    "count": 105,
+    "count": 106,
     "image": {
       "id": 18085,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_0aaf7b09e1c44504bfc06cc405970a86mv2.png",
@@ -3071,7 +3071,7 @@
     "slug": "%d7%a4%d7%a8%d7%a9%d7%aa-%d7%94%d7%a9%d7%91%d7%95%d7%a2-%d7%9c%d7%99%d7%9c%d7%93%d7%99%d7%9d",
     "description": "<strong>ספרי פרשת השבוע לילדים</strong> מקרבים את תכני הפרשה לקוראים צעירים, לקריאה משותפת ולזמן משפחתי בשבת.",
     "parent": 0,
-    "count": 9,
+    "count": 14,
     "image": {
       "id": 49107,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/06/2071046-9.jpg",
@@ -3176,7 +3176,7 @@
     "slug": "%d7%a7%d7%a8%d7%99%d7%90%d7%aa-%d7%a9%d7%9e%d7%a2-%d7%a2%d7%9c-%d7%94%d7%9e%d7%99%d7%98%d7%94",
     "description": "<strong>קריאת שמע שעל המיטה מעוצבת</strong> מרכזת את סדר הקריאה לפני השינה, לשימוש ליד המיטה ולהענקה כמזכרת.",
     "parent": 0,
-    "count": 29,
+    "count": 28,
     "image": {
       "id": 14929,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_591e9ec45ae14dca86174069987abcc3mv2.jpg",
@@ -3239,7 +3239,7 @@
     "slug": "%d7%a9%d7%a1-%d7%9e%d7%a9%d7%a0%d7%99%d7%95%d7%aa",
     "description": "<strong>סט ש״ס משניות</strong> ללימוד סדרי המשנה ברצף, להרחבת הספרייה הביתית ולשימוש במסגרת לימוד קבועה.",
     "parent": 0,
-    "count": 25,
+    "count": 24,
     "image": {
       "id": 25198,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_85aad28b15054248988fd456e37de373mv2.png",
@@ -3281,7 +3281,7 @@
     "slug": "%d7%a9%d7%90%d7%9c%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%95%d7%91%d7%95%d7%aa",
     "description": "<strong>ספרי שו״ת</strong> ללימוד בירורי הלכה ודרכי פסיקה, לעיון לפי נושא ולהעמקה בתשובות הפוסקים.",
     "parent": 0,
-    "count": 69,
+    "count": 70,
     "image": {
       "id": 16493,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_05489a017b6248b6984367a7fc9426damv2.webp",
@@ -3302,7 +3302,7 @@
     "slug": "%d7%a9%d7%91%d7%95%d7%a2%d7%95%d7%aa",
     "description": "<strong>ספרים לשבועות</strong> מוסיפים תוכן להכנה לחג וללימוד במהלכו, עם חיבורים וסדרי קריאה הקשורים אליו.",
     "parent": 0,
-    "count": 15,
+    "count": 23,
     "image": {
       "id": 24395,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_15a820909b384add87ade7a000e61adfmv2.png",
@@ -3316,6 +3316,17 @@
     },
     "review_count": 0,
     "permalink": "https://www.seferkodesh.co.il/product-category/%d7%a9%d7%91%d7%95%d7%a2%d7%95%d7%aa/"
+  },
+  {
+    "id": 2283,
+    "name": "שוטנשטיין",
+    "slug": "%d7%a9%d7%95%d7%98%d7%a0%d7%a9%d7%98%d7%99%d7%99%d7%9f-2",
+    "description": "",
+    "parent": 0,
+    "count": 0,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://www.seferkodesh.co.il/product-category/%d7%a9%d7%95%d7%98%d7%a0%d7%a9%d7%98%d7%99%d7%99%d7%9f-2/"
   },
   {
     "id": 1973,
@@ -3344,7 +3355,7 @@
     "slug": "%d7%a9%d7%95%d7%98%d7%a0%d7%a9%d7%98%d7%99%d7%99%d7%9f-%d7%91%d7%91%d7%9c%d7%99",
     "description": "<strong>גמרא שוטנשטיין בבלי</strong> משלבת את הטקסט התלמודי וביאורו, ללימוד המסכת המבוקשת ולהשלמת כרכים בסדרה.",
     "parent": 0,
-    "count": 119,
+    "count": 196,
     "image": {
       "id": 101428,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-5420.jpg",
@@ -3365,7 +3376,7 @@
     "slug": "%d7%a9%d7%95%d7%98%d7%a0%d7%a9%d7%98%d7%99%d7%99%d7%9f-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%9e%d7%99",
     "description": "<strong>תלמוד ירושלמי שוטנשטיין</strong> מצרף ביאור ללשון התלמוד, להעמקה במסכתות ולעיון רציף במהדורה הנלמדת.",
     "parent": 0,
-    "count": 102,
+    "count": 106,
     "image": {
       "id": 100729,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/cover-8049.jpg",
@@ -3428,7 +3439,7 @@
     "slug": "%d7%a9%d7%99%d7%a8-%d7%94%d7%a9%d7%99%d7%a8%d7%99%d7%9d",
     "description": "<strong>ספר שיר השירים</strong> במהדורה מודפסת לקריאה אישית, לעיון בטקסט ולהענקה כמזכרת עם תוכן מקראי.",
     "parent": 0,
-    "count": 2,
+    "count": 5,
     "image": {
       "id": 71742,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/05/WhatsApp-Image-2025-09-29-at-17.10.11.jpeg",
@@ -3512,7 +3523,7 @@
     "slug": "%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d",
     "description": "<strong>ספרי תהילים לקנייה</strong> ולקריאה בבית או בדרך, עם מהדורות לשימוש אישי, לעיון ולהענקה כמתנה.",
     "parent": 0,
-    "count": 220,
+    "count": 218,
     "image": {
       "id": 105336,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/tehillim-avoda-shebalev-pink.png",
@@ -3549,12 +3560,23 @@
     "permalink": "https://www.seferkodesh.co.il/product-category/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%9c%d7%99%d7%95%d7%9d-%d7%94%d7%a9%d7%91%d7%aa/"
   },
   {
+    "id": 2284,
+    "name": "תהילים מחולק",
+    "slug": "%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%9e%d7%97%d7%95%d7%9c%d7%a7-2",
+    "description": "",
+    "parent": 0,
+    "count": 0,
+    "image": null,
+    "review_count": 0,
+    "permalink": "https://www.seferkodesh.co.il/product-category/%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%9e%d7%97%d7%95%d7%9c%d7%a7-2/"
+  },
+  {
     "id": 2236,
     "name": "תהילים מחולק",
     "slug": "%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%9e%d7%97%d7%95%d7%9c%d7%a7",
     "description": "<strong>סט תהילים מחולק</strong> מאפשר לחלק את הקריאה בין משתתפים, למפגש, לקבוצה ולקריאת תהילים משותפת.",
     "parent": 1924,
-    "count": 5,
+    "count": 8,
     "image": {
       "id": 70968,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-16-at-09.57.29.jpeg",
@@ -3575,7 +3597,7 @@
     "slug": "%d7%aa%d7%94%d7%99%d7%9c%d7%99%d7%9d-%d7%9e%d7%a2%d7%95%d7%a6%d7%91%d7%99%d7%9d",
     "description": "<strong>תהילים מעוצבים</strong> משלבים את ספר התהילים עם מראה אישי, למתנה, למזכרת ולקריאה יומיומית.",
     "parent": 0,
-    "count": 68,
+    "count": 67,
     "image": {
       "id": 35982,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_cd58844231e94036900c181366be5e01mv2.jpg",
@@ -3617,7 +3639,7 @@
     "slug": "%d7%a1%d7%92%d7%95%d7%9c%d7%95%d7%aa-%d7%aa%d7%97%d7%99%d7%a0%d7%95%d7%aa-%d7%95%d7%aa%d7%a4%d7%99%d7%9c%d7%95%d7%aa",
     "description": "<strong>ספרי תפילות וסגולות</strong> מרכזים טקסטים ונושאים לקריאה אישית, לעיון ולהענקה למבקשים להרחיב את ספריית התפילה.",
     "parent": 0,
-    "count": 60,
+    "count": 69,
     "image": {
       "id": 20627,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_ada4b67dd52b4d6b95d712aa96f9fc7cmv2.jpeg",
@@ -3638,7 +3660,7 @@
     "slug": "%d7%aa%d7%99%d7%a7%d7%95%d7%9f-%d7%94%d7%9b%d7%9c%d7%9c%d7%99",
     "description": "<strong>ספרון תיקון הכללי</strong> מרכז את סדר הקריאה בפורמט אישי, לנשיאה, לשימוש בבית ולהענקה כמזכרת.",
     "parent": 0,
-    "count": 28,
+    "count": 29,
     "image": {
       "id": 71709,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/05/WhatsApp-Image-2026-04-27-at-11.38.38-3.jpeg",
@@ -3680,7 +3702,7 @@
     "slug": "%d7%aa%d7%9c%d7%9e%d7%95%d7%93-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%9e%d7%99",
     "description": "<strong>תלמוד ירושלמי לקנייה</strong> וללימוד מסכתותיו, עם מהדורות וביאורים להרחבת העיון ולהשלמת כרכים בספרייה.",
     "parent": 0,
-    "count": 80,
+    "count": 82,
     "image": {
       "id": 22484,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_d302205f1c65445aa34b58be47867869mv2.png",
@@ -3722,7 +3744,7 @@
     "slug": "%d7%aa%d7%a0%d7%9a",
     "description": "<strong>ספרי תנ״ך לקנייה</strong> וללימוד המקרא, לקריאת פרקים, לעיון אישי ולשימוש בבית או במסגרת לימוד.",
     "parent": 0,
-    "count": 6,
+    "count": 7,
     "image": {
       "id": 75751,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/1181-1.jpg",
@@ -3806,7 +3828,7 @@
     "slug": "%d7%aa%d7%a9%d7%a2%d7%94-%d7%91%d7%90%d7%91",
     "description": "<strong>ספרים לתשעה באב</strong> מעמיקים בנושאי החורבן ובמגילת איכה, ללימוד לקראת היום ולעיון בביאורים המוצגים.",
     "parent": 0,
-    "count": 3,
+    "count": 22,
     "image": {
       "id": 74859,
       "src": "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/על-זה-היה.png",
