@@ -1737,14 +1737,6 @@
     "nodes": []
   },
   {
-    "id": 2283,
-    "name": "שוטנשטיין",
-    "parent_id": 0,
-    "children": [],
-    "parent": "שוטנשטיין",
-    "nodes": []
-  },
-  {
     "id": 2237,
     "name": "שיר השירים",
     "parent_id": 0,
@@ -1758,14 +1750,6 @@
     "parent_id": 0,
     "children": [],
     "parent": "תהילים ליום השבת",
-    "nodes": []
-  },
-  {
-    "id": 2284,
-    "name": "תהילים מחולק",
-    "parent_id": 0,
-    "children": [],
-    "parent": "תהילים מחולק",
     "nodes": []
   },
   {

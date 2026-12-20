@@ -1888,7 +1888,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -1898,7 +1898,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T08:29:36.225914",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 40931,
     "source_catalog_missing": false
@@ -2429,7 +2429,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -2439,7 +2439,7 @@
     "attribute_options": {},
     "last_updated": "2026-05-20T17:46:45.636748",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 40932,
     "source_catalog_missing": false
@@ -2903,7 +2903,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:37.183038",
+    "last_updated": "2026-12-20T17:02:12.303961",
     "source_category_ids": [
       1945
     ],
@@ -3457,7 +3457,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:06.644367",
+    "last_updated": "2026-12-20T17:05:32.376906",
     "source_category_ids": [
       1915
     ],
@@ -3513,8 +3513,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/01/מנורת-הזהב-המבואר-כיס-פיו-17-חום-558904.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "ספרי מוסר",
+    "parent_category": "ספרי מוסר",
     "child_category": "",
     "categories": [
       "חסידות",
@@ -3526,7 +3526,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:37.025697",
+    "last_updated": "2026-12-20T17:06:29.005906",
     "source_category_ids": [
       2185,
       1940
@@ -4074,7 +4074,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:03:52.982449",
+    "last_updated": "2026-12-20T17:00:34.445067",
     "source_category_ids": [
       1945
     ],
@@ -4347,7 +4347,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:03:52.946895",
+    "last_updated": "2026-12-20T17:00:34.094367",
     "source_category_ids": [
       1923
     ],
@@ -4721,7 +4721,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "נ\"ך מפורש",
+      "שיר השירים"
     ],
     "tags": [],
     "in_stock": false,
@@ -4731,7 +4732,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-25T14:04:08.067025",
     "source_category_ids": [
-      1916
+      1916,
+      2237
     ],
     "source_product_id": 42325,
     "source_catalog_missing": false
@@ -4972,12 +4974,12 @@
       "ט\"ו בשבט"
     ],
     "tags": [],
-    "in_stock": false,
-    "stock_text": "המלאי אזל",
+    "in_stock": true,
+    "stock_text": "",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:47.648104",
+    "last_updated": "2026-12-20T17:06:08.363159",
     "source_category_ids": [
       1936,
       1969
@@ -5422,7 +5424,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:05.667148",
+    "last_updated": "2026-12-20T17:02:45.746419",
     "source_category_ids": [
       2074
     ],
@@ -5491,7 +5493,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:26.424786",
+    "last_updated": "2026-12-20T17:02:02.533909",
     "source_category_ids": [
       2053
     ],
@@ -5873,7 +5875,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:56.064727",
+    "last_updated": "2026-12-20T17:05:04.302880",
     "source_category_ids": [
       1907
     ],
@@ -6225,7 +6227,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:06.058127",
+    "last_updated": "2026-12-20T17:05:08.099197",
     "source_category_ids": [
       1907
     ],
@@ -7060,8 +7062,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_a873151a7cca44b5b2ea64c9122066c2mv2.jpeg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ספרי דקדוק לשון הקודש",
+    "parent_category": "ספרי דקדוק לשון הקודש",
     "child_category": "",
     "categories": [
       "ספרי דקדוק לשון הקודש"
@@ -7072,7 +7074,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:24.420550",
+    "last_updated": "2026-12-20T17:05:48.048708",
     "source_category_ids": [
       2089
     ],
@@ -7312,7 +7314,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:23.514063",
+    "last_updated": "2026-12-20T17:03:04.582031",
     "source_category_ids": [
       2208
     ],
@@ -8869,7 +8871,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:11.403367",
+    "last_updated": "2026-12-20T17:06:04.342757",
     "source_category_ids": [
       1983
     ],
@@ -9067,7 +9069,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -9077,7 +9079,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:04:26.389313",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41908,
     "source_catalog_missing": false
@@ -9587,7 +9589,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:14.782504",
+    "last_updated": "2026-12-20T17:02:54.034429",
     "source_category_ids": [
       1907
     ],
@@ -10139,7 +10141,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -10149,7 +10151,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:02:57.628794",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41916,
     "source_catalog_missing": false
@@ -11425,7 +11427,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:53.125806",
+    "last_updated": "2026-12-20T17:04:19.761222",
     "source_category_ids": [
       1907
     ],
@@ -12428,7 +12430,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:51.170010",
+    "last_updated": "2026-12-20T17:04:16.019453",
     "source_category_ids": [
       1907
     ],
@@ -12912,7 +12914,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:53.905753",
+    "last_updated": "2026-12-20T17:04:26.669400",
     "source_category_ids": [
       1907
     ],
@@ -13724,7 +13726,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:03.590391",
+    "last_updated": "2026-12-20T17:05:05.707496",
     "source_category_ids": [
       1907
     ],
@@ -13792,7 +13794,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:34:38.213413",
+    "last_updated": "2026-12-20T17:04:25.911322",
     "source_category_ids": [
       1907
     ],
@@ -14071,7 +14073,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:51.118376",
+    "last_updated": "2026-12-20T17:04:15.716038",
     "source_category_ids": [
       1907
     ],
@@ -14243,7 +14245,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:33:43.969386",
+    "last_updated": "2026-12-20T17:04:05.786921",
     "source_category_ids": [
       1965
     ],
@@ -15244,8 +15246,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_3eec8ec347f74aa99e3defef336e16a5mv2.png"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ספרי חסידות שונים",
+    "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
       "ספרי חסידות שונים"
@@ -15256,7 +15258,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:39:01.437178",
+    "last_updated": "2026-12-20T17:06:35.676888",
     "source_category_ids": [
       1922
     ],
@@ -15498,7 +15500,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:08.723136",
+    "last_updated": "2026-12-20T17:06:00.468803",
     "source_category_ids": [
       1949
     ],
@@ -16191,7 +16193,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:04.844742",
+    "last_updated": "2026-12-20T17:01:43.225091",
     "source_category_ids": [
       2051
     ],
@@ -17425,7 +17427,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -17435,7 +17437,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:14.907576",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41900,
     "source_catalog_missing": false
@@ -18239,7 +18241,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:01.745450",
+    "last_updated": "2026-12-20T17:05:01.583542",
     "source_category_ids": [
       1907
     ],
@@ -18375,7 +18377,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:10.807785",
+    "last_updated": "2026-12-20T17:05:09.330977",
     "source_category_ids": [
       1907
     ],
@@ -19623,7 +19625,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:29.255290",
+    "last_updated": "2026-12-20T17:03:09.124424",
     "source_category_ids": [
       1907
     ],
@@ -20165,7 +20167,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:05.667148",
+    "last_updated": "2026-12-20T17:02:45.746419",
     "source_category_ids": [
       2074
     ],
@@ -20966,7 +20968,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:22.163557",
+    "last_updated": "2026-12-20T17:05:12.393659",
     "source_category_ids": [
       1907
     ],
@@ -21612,7 +21614,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": false,
@@ -21622,7 +21624,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:26.880529",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41912,
     "source_catalog_missing": false
@@ -21654,7 +21656,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:34:35.811144",
+    "last_updated": "2026-12-20T17:04:24.540942",
     "source_category_ids": [
       1907
     ],
@@ -22860,8 +22862,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -22871,8 +22873,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:53.081547",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42149,
     "source_catalog_missing": false
@@ -23728,7 +23730,7 @@
         "15 ס\"מ"
       ]
     },
-    "last_updated": "2026-11-24T19:33:31.619213",
+    "last_updated": "2026-12-20T17:04:00.261557",
     "source_category_ids": [
       2064
     ],
@@ -26435,7 +26437,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:03.880334",
+    "last_updated": "2026-12-20T17:01:44.247710",
     "source_category_ids": [
       1992
     ],
@@ -26854,7 +26856,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:13.718506",
+    "last_updated": "2026-12-20T17:06:20.208970",
     "source_category_ids": [
       1919
     ],
@@ -27633,7 +27635,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "נ\"ך מפורש",
+      "שיר השירים"
     ],
     "tags": [],
     "in_stock": true,
@@ -27643,7 +27646,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-25T14:04:10.293112",
     "source_category_ids": [
-      1916
+      1916,
+      2237
     ],
     "source_product_id": 41060,
     "source_catalog_missing": false
@@ -28164,7 +28168,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:53.347600",
+    "last_updated": "2026-12-20T17:04:24.481240",
     "source_category_ids": [
       1907
     ],
@@ -30629,7 +30633,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:54.693606",
+    "last_updated": "2026-12-20T17:06:11.074739",
     "source_category_ids": [
       1949
     ],
@@ -31558,7 +31562,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:13.172674",
+    "last_updated": "2026-12-20T17:05:09.603342",
     "source_category_ids": [
       1907
     ],
@@ -31698,7 +31702,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:51.806558",
+    "last_updated": "2026-12-20T17:02:26.417766",
     "source_category_ids": [
       1907
     ],
@@ -31769,7 +31773,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:01.690475",
+    "last_updated": "2026-12-20T17:04:59.683949",
     "source_category_ids": [
       1907,
       1937
@@ -32077,7 +32081,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:04:32.399155",
+    "last_updated": "2026-12-20T17:01:16.294384",
     "source_category_ids": [
       2021
     ],
@@ -32707,7 +32711,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:53.000683",
+    "last_updated": "2026-12-20T17:04:21.142787",
     "source_category_ids": [
       1907
     ],
@@ -33220,7 +33224,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "נ\"ך מפורש",
+      "שבועות"
     ],
     "tags": [],
     "in_stock": true,
@@ -33230,7 +33235,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-25T14:04:05.762634",
     "source_category_ids": [
-      1916
+      1916,
+      1951
     ],
     "source_product_id": 42326,
     "source_catalog_missing": false
@@ -33911,7 +33917,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -33921,7 +33927,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:02:52.721564",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41917,
     "source_catalog_missing": false
@@ -34293,8 +34299,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -34304,8 +34310,8 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T07:52:35.159560",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42144,
     "source_catalog_missing": false
@@ -34961,7 +34967,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:04.237336",
+    "last_updated": "2026-12-20T17:05:18.093917",
     "source_category_ids": [
       1907
     ],
@@ -36158,7 +36164,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:35.710649",
+    "last_updated": "2026-12-20T17:06:00.274565",
     "source_category_ids": [
       1949
     ],
@@ -37752,7 +37758,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:14.465631",
+    "last_updated": "2026-12-20T17:02:50.014626",
     "source_category_ids": [
       1924
     ],
@@ -38674,7 +38680,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -38684,7 +38690,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T07:52:30.484923",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41904,
     "source_catalog_missing": false
@@ -38990,7 +38996,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:22.728189",
+    "last_updated": "2026-12-20T17:02:01.814186",
     "source_category_ids": [
       1907
     ],
@@ -39218,8 +39224,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/01/מנחם-ציון-המפואר.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "ספרי חסידות שונים",
+    "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
       "ספרי חסידות שונים",
@@ -39231,7 +39237,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:17.712943",
+    "last_updated": "2026-12-20T17:06:36.467694",
     "source_category_ids": [
       1922,
       1940
@@ -40824,7 +40830,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:34:55.960547",
+    "last_updated": "2026-12-20T17:04:32.876138",
     "source_category_ids": [
       1907
     ],
@@ -40856,7 +40862,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:06.312219",
+    "last_updated": "2026-12-20T17:05:30.305068",
     "source_category_ids": [],
     "source_product_id": 41935,
     "source_catalog_missing": false
@@ -41830,7 +41836,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:03.821681",
+    "last_updated": "2026-12-20T17:05:15.982661",
     "source_category_ids": [
       1907
     ],
@@ -43332,7 +43338,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:51.414277",
+    "last_updated": "2026-12-20T17:02:30.204203",
     "source_category_ids": [
       2023
     ],
@@ -43638,7 +43644,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -43648,7 +43654,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:17.319812",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41901,
     "source_catalog_missing": false
@@ -43672,7 +43678,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -43682,7 +43688,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T07:52:29.558439",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41913,
     "source_catalog_missing": false
@@ -44270,7 +44276,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "נ\"ך מפורש",
+      "שיר השירים"
     ],
     "tags": [],
     "in_stock": true,
@@ -44280,7 +44287,8 @@
     "attribute_options": {},
     "last_updated": "2026-12-17T15:06:23.429793",
     "source_category_ids": [
-      1916
+      1916,
+      2237
     ],
     "source_product_id": 45756,
     "source_catalog_missing": false
@@ -44759,7 +44767,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -44769,7 +44777,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T07:52:31.421226",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41898,
     "source_catalog_missing": false
@@ -45344,7 +45352,7 @@
     "parent_category": "גמרא ומשנה",
     "child_category": "שוטנשטיין",
     "categories": [
-      "נ\"ך מפורש",
+      "מקראות גדולות נ\"ך",
       "שוטנשטיין"
     ],
     "tags": [],
@@ -45355,7 +45363,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T07:52:33.258574",
     "source_category_ids": [
-      1916,
+      2269,
       1973
     ],
     "source_product_id": 43500,
@@ -45668,7 +45676,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:45.410859",
+    "last_updated": "2026-12-20T17:06:06.304635",
     "source_category_ids": [
       1983
     ],
@@ -45912,7 +45920,8 @@
     "parent_category": "מעם לועז",
     "child_category": "",
     "categories": [
-      "מעם לועז"
+      "מעם לועז",
+      "נ\"ך מפורש"
     ],
     "tags": [],
     "in_stock": true,
@@ -45922,7 +45931,8 @@
     "attribute_options": {},
     "last_updated": "2026-12-20T04:00:02.756828",
     "source_category_ids": [
-      2082
+      2082,
+      1916
     ],
     "source_product_id": 45021,
     "source_catalog_missing": false
@@ -46343,7 +46353,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:38.084894",
+    "last_updated": "2026-12-20T17:03:18.477768",
     "source_category_ids": [
       1995
     ],
@@ -46377,7 +46387,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:16.021594",
+    "last_updated": "2026-12-20T17:06:20.593701",
     "source_category_ids": [
       2006
     ],
@@ -47589,7 +47599,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "נ\"ך מפורש",
+      "סוכות"
     ],
     "tags": [],
     "in_stock": true,
@@ -47599,7 +47610,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-25T14:04:03.142384",
     "source_category_ids": [
-      1916
+      1916,
+      1939
     ],
     "source_product_id": 42327,
     "source_catalog_missing": false
@@ -48114,7 +48126,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:45.247517",
+    "last_updated": "2026-12-20T17:05:19.400000",
     "source_category_ids": [
       1907
     ],
@@ -51660,7 +51672,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:19.351466",
+    "last_updated": "2026-12-20T17:02:58.617126",
     "source_category_ids": [
       1995
     ],
@@ -51962,7 +51974,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:54.347186",
+    "last_updated": "2026-12-20T17:04:28.182160",
     "source_category_ids": [
       1907
     ],
@@ -52546,7 +52558,7 @@
         "15 ס\"מ"
       ]
     },
-    "last_updated": "2026-12-09T13:55:02.844228",
+    "last_updated": "2026-12-20T17:03:59.997446",
     "source_category_ids": [
       2064
     ],
@@ -53238,7 +53250,7 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%A7%D7%A8%D7%90-%D7%9E%D7%A4%D7%95%D7%A8%D7%A9-%D7%9E%D7%92%D7%99%D7%9C%D7%AA-%D7%90%D7%A1%D7%AA%D7%A8-%D7%92%D7%93%D7%95%D7%9C-24-%D7%A1%D7%9E-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%AA%D7%99%D7%91%D7%AA%D7%90-%D7%A9%D7%99%D7%A0%D7%95%D7%9F-%D7%9B%D7%97%D7%95%D7%9C-%D7%99%D7%91%D7%9E%D7%95%D7%AA-%D7%90-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
     "product_id": "41658",
     "sku": "162225",
     "name": "מתיבתא שינון כחול יבמות א (ב-מ) / עוז והדר",
@@ -53248,15 +53260,19 @@
     "regular_our_price": 75,
     "description": "תלמוד בבלי מסכת יבמות חלק א' (דפים ב-מ) , מהדורת 'מתיבתא שינון' (הסדרה הכחולה) מבית \"עוז והדר\". כולל ביאור בהיר ומדור 'שינון התלמוד' לסיכום וחזרה.",
     "full_description": "תיאור לזכור את הלימוד בקלות – מתיבתא שינון יבמות א' העצימו את לימוד הגמרא שלכם והבטיחו שהלימוד יישאר חקוק בזיכרונכם עם מסכת יבמות חלק א' במהדורת 'מתיבתא שינון' (הסדרה הכחולה) מבית ממלכת התורה \"עוז והדר\" . מהדורה זו תוכננה במיוחד עבור לומדי הדף היומי ולומדי העיון המבקשים לחזור על תלמודם בצורה יעילה, מהירה וברורה. מעלות מהדורת מתיבתא שינון (כחול): ביאור מתיבתא: ביאור רהוט, קצר וקולע המשולב בדברי הגמרא, המאפשר הבנה מהירה של פשט הסוגיה. מדור 'שינון התלמוד': גולת הכותרת של המהדורה – סיכום תמציתי ומדויק של כל דף, המסודר לפי נושאים, שקלא וטריא, ומסקנות ההלכה. אידיאלי לחזרה מהירה לפני מבחנים. עימוד מאיר עיניים: צורת הדף המסורתית (וילנא) מוגהת ומתוקנת, לצד עמודי הביאור והשינון המעוצבים בבהירות מקסימלית. הכלי המושלם לזכירת הלימוד. הזמינו עכשיו!",
-    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_519904cfdf9a4d65971ad1f991b206f0mv2-600x600.png",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/12/AWP_1297-copy-600x600.png",
     "images": [
-      "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_519904cfdf9a4d65971ad1f991b206f0mv2.png"
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/12/AWP_1297-copy.png",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/12/AWP_1298-copy.png",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/12/AWP_1304-copy.png",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/12/AWP_1305-copy.png",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/12/AWP_1360-copy.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "גמרא כרכים בודדים",
+    "parent_category": "גמרא כרכים בודדים",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "גמרא כרכים בודדים"
     ],
     "tags": [],
     "in_stock": true,
@@ -53264,9 +53280,9 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:37:45.707604",
+    "last_updated": "2026-12-20T17:00:29.536717",
     "source_category_ids": [
-      1916
+      1955
     ],
     "source_product_id": 41658,
     "source_catalog_missing": false
@@ -54196,7 +54212,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:50.990831",
+    "last_updated": "2026-12-20T17:04:13.672383",
     "source_category_ids": [
       1907
     ],
@@ -54298,7 +54314,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:46.610787",
+    "last_updated": "2026-12-20T17:06:31.237877",
     "source_category_ids": [
       2197
     ],
@@ -54859,7 +54875,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -54869,7 +54885,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:45.729570",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41910,
     "source_catalog_missing": false
@@ -55038,7 +55054,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:33.176765",
+    "last_updated": "2026-12-20T17:03:09.468091",
     "source_category_ids": [
       2177
     ],
@@ -55394,7 +55410,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:13.805627",
+    "last_updated": "2026-12-20T17:01:53.594684",
     "source_category_ids": [
       1944
     ],
@@ -56093,7 +56109,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:37.591496",
+    "last_updated": "2026-12-20T17:03:14.049991",
     "source_category_ids": [
       1965
     ],
@@ -57920,8 +57936,8 @@
     "parent_category": "נ\"ך לתלמידים",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -57931,8 +57947,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:04:00.158324",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42142,
     "source_catalog_missing": false
@@ -58060,7 +58076,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -58070,7 +58086,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:04:21.424716",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41907,
     "source_catalog_missing": false
@@ -60087,7 +60103,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:34:30.994899",
+    "last_updated": "2026-12-20T17:04:24.275236",
     "source_category_ids": [
       1907
     ],
@@ -60218,7 +60234,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -60228,7 +60244,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:19.744876",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41902,
     "source_catalog_missing": false
@@ -60322,7 +60338,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -60332,7 +60348,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:43.100038",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41909,
     "source_catalog_missing": false
@@ -60536,7 +60552,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:14.782504",
+    "last_updated": "2026-12-20T17:02:54.034429",
     "source_category_ids": [
       1907
     ],
@@ -61709,8 +61725,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/035951f1-c0a4-4cb8-9ce5-697645ed51f9.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ספרי דקדוק לשון הקודש",
+    "parent_category": "ספרי דקדוק לשון הקודש",
     "child_category": "",
     "categories": [
       "ספרי דקדוק לשון הקודש"
@@ -61721,7 +61737,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:22.120675",
+    "last_updated": "2026-12-20T17:05:47.846890",
     "source_category_ids": [
       2089
     ],
@@ -61890,7 +61906,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:34:46.219644",
+    "last_updated": "2026-12-20T17:04:27.515627",
     "source_category_ids": [
       1907
     ],
@@ -62667,7 +62683,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:52.946951",
+    "last_updated": "2026-12-20T17:04:21.346639",
     "source_category_ids": [
       1907
     ],
@@ -62769,7 +62785,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:33:19.154610",
+    "last_updated": "2026-12-20T17:03:57.132849",
     "source_category_ids": [
       1993
     ],
@@ -62944,7 +62960,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:01.798491",
+    "last_updated": "2026-12-20T17:05:01.782956",
     "source_category_ids": [
       1907
     ],
@@ -62979,7 +62995,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:51.208188",
+    "last_updated": "2026-12-20T17:05:03.197195",
     "source_category_ids": [
       1907,
       1937
@@ -66791,7 +66807,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:51.414277",
+    "last_updated": "2026-12-20T17:02:30.204203",
     "source_category_ids": [
       2023
     ],
@@ -70054,8 +70070,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -70065,8 +70081,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:04:14.528415",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42143,
     "source_catalog_missing": false
@@ -70729,7 +70745,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:41.624624",
+    "last_updated": "2026-12-20T17:02:20.494940",
     "source_category_ids": [
       1924
     ],
@@ -70935,7 +70951,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:51.360900",
+    "last_updated": "2026-12-20T17:06:33.306390",
     "source_category_ids": [
       2197
     ],
@@ -71760,7 +71776,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:32.231636",
+    "last_updated": "2026-12-20T17:05:16.131208",
     "source_category_ids": [
       1907
     ],
@@ -71832,7 +71848,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:06.062231",
+    "last_updated": "2026-12-20T17:05:21.180721",
     "source_category_ids": [
       1907
     ],
@@ -71994,8 +72010,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
+      "מקראות גדולות נ\"ך",
       "נ\"ך לתלמידים",
-      "נ\"ך מפורש",
       "תהילים"
     ],
     "tags": [],
@@ -72006,8 +72022,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:04:16.829473",
     "source_category_ids": [
+      2269,
       1963,
-      1916,
       1924
     ],
     "source_product_id": 42153,
@@ -73592,7 +73608,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:23.514063",
+    "last_updated": "2026-12-20T17:03:04.582031",
     "source_category_ids": [
       2208
     ],
@@ -73661,7 +73677,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:33.176765",
+    "last_updated": "2026-12-20T17:03:09.468091",
     "source_category_ids": [
       2177
     ],
@@ -74514,7 +74530,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:38.283338",
+    "last_updated": "2026-12-20T17:05:26.015160",
     "source_category_ids": [
       2079
     ],
@@ -75286,7 +75302,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:04:37.510972",
+    "last_updated": "2026-12-20T17:01:20.540145",
     "source_category_ids": [
       1945
     ],
@@ -75771,7 +75787,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:21.244679",
+    "last_updated": "2026-12-20T17:04:42.149121",
     "source_category_ids": [
       1907
     ],
@@ -76140,8 +76156,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -76151,8 +76167,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:04:12.202419",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42151,
     "source_catalog_missing": false
@@ -76469,7 +76485,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:00.774908",
+    "last_updated": "2026-12-20T17:02:34.999549",
     "source_category_ids": [
       2023
     ],
@@ -77941,7 +77957,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:51.480426",
+    "last_updated": "2026-12-20T17:04:16.234963",
     "source_category_ids": [
       1907,
       1934
@@ -78250,7 +78266,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:11.454664",
+    "last_updated": "2026-12-20T17:06:18.977423",
     "source_category_ids": [
       1934
     ],
@@ -79194,7 +79210,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:30.844006",
+    "last_updated": "2026-12-20T17:04:44.609742",
     "source_category_ids": [
       1907
     ],
@@ -79529,8 +79545,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_69119ae065684ab3a728e3792582c073mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_2dd49d325c734734b38785f527bce93fmv2.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ספרי חסידות שונים",
+    "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
       "ספרי חסידות שונים"
@@ -79541,7 +79557,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:17.557224",
+    "last_updated": "2026-12-20T17:06:35.568639",
     "source_category_ids": [
       1922
     ],
@@ -79993,7 +80009,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:40.475165",
+    "last_updated": "2026-12-20T17:06:02.068022",
     "source_category_ids": [
       1940
     ],
@@ -80376,7 +80392,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:04:01.954406",
+    "last_updated": "2026-12-20T17:00:42.748794",
     "source_category_ids": [
       2060
     ],
@@ -82700,7 +82716,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:01.804112",
+    "last_updated": "2026-12-20T17:06:13.540937",
     "source_category_ids": [],
     "source_product_id": 48801,
     "source_catalog_missing": false
@@ -82767,7 +82783,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:19.674469",
+    "last_updated": "2026-12-20T17:02:54.570217",
     "source_category_ids": [
       2052
     ],
@@ -83559,7 +83575,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:37.951939",
+    "last_updated": "2026-12-20T17:03:18.041964",
     "source_category_ids": [
       1907
     ],
@@ -84260,7 +84276,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:52.588515",
+    "last_updated": "2026-12-20T17:04:19.504992",
     "source_category_ids": [
       1907
     ],
@@ -85553,8 +85569,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_6483752b2d3b400486db0786f21ef568mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_334e5a0a0c7b487092c1e12017ea00eemv2.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ספרי חסידות שונים",
+    "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
       "ספרי חסידות שונים"
@@ -85565,7 +85581,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:39.439500",
+    "last_updated": "2026-12-20T17:06:29.155568",
     "source_category_ids": [
       1922
     ],
@@ -86469,7 +86485,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:57.554830",
+    "last_updated": "2026-12-20T17:04:37.461783",
     "source_category_ids": [
       1907
     ],
@@ -87045,7 +87061,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -87055,7 +87071,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:07.308012",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 43714,
     "source_catalog_missing": false
@@ -87709,7 +87725,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:48.334573",
+    "last_updated": "2026-12-20T17:05:02.002903",
     "source_category_ids": [
       1907
     ],
@@ -88855,7 +88871,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:44.219336",
+    "last_updated": "2026-12-20T17:06:31.023900",
     "source_category_ids": [
       2197
     ],
@@ -89447,7 +89463,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:39:08.863921",
+    "last_updated": "2026-12-20T17:06:37.567119",
     "source_category_ids": [
       1934
     ],
@@ -89658,7 +89674,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:04:51.595511",
+    "last_updated": "2026-12-20T17:01:33.998011",
     "source_category_ids": [
       2277
     ],
@@ -90425,7 +90441,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -90435,7 +90451,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:02:55.330757",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41918,
     "source_catalog_missing": false
@@ -92428,7 +92444,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -92438,7 +92454,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T08:29:36.348187",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 40762,
     "source_catalog_missing": false
@@ -95642,7 +95658,7 @@
         "15 ס\"מ"
       ]
     },
-    "last_updated": "2026-11-24T19:33:26.961229",
+    "last_updated": "2026-12-20T17:03:58.638979",
     "source_category_ids": [
       2064
     ],
@@ -95918,7 +95934,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:34.072087",
+    "last_updated": "2026-12-20T17:03:13.766135",
     "source_category_ids": [
       1945
     ],
@@ -96846,7 +96862,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:33:51.221595",
+    "last_updated": "2026-12-20T17:04:09.267234",
     "source_category_ids": [
       1986,
       1934
@@ -96876,7 +96892,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -96886,7 +96902,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-07T02:04:48.795946",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 43723,
     "source_catalog_missing": false
@@ -98379,7 +98395,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:55:03.718261",
+    "last_updated": "2026-12-20T17:04:07.167049",
     "source_category_ids": [
       1965
     ],
@@ -100438,7 +100454,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:51.221145",
+    "last_updated": "2026-12-20T17:04:12.892106",
     "source_category_ids": [
       1907
     ],
@@ -102503,7 +102519,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:34.964788",
+    "last_updated": "2026-12-20T17:05:16.672780",
     "source_category_ids": [
       1907
     ],
@@ -103366,8 +103382,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -103377,8 +103393,8 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T07:52:34.782803",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42146,
     "source_catalog_missing": false
@@ -104438,7 +104454,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:59.067873",
+    "last_updated": "2026-12-20T17:06:34.888636",
     "source_category_ids": [
       2160
     ],
@@ -104506,7 +104522,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:21:21.340054",
+    "last_updated": "2026-12-20T17:06:19.928124",
     "source_category_ids": [
       1955
     ],
@@ -107542,7 +107558,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:08.782438",
+    "last_updated": "2026-12-20T17:06:17.932437",
     "source_category_ids": [
       2263,
       1983
@@ -108023,7 +108039,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -108033,7 +108049,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:02.653589",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41905,
     "source_catalog_missing": false
@@ -108196,7 +108212,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -108206,7 +108222,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:24.497986",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41899,
     "source_catalog_missing": false
@@ -108539,8 +108555,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -108550,8 +108566,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:04:07.361819",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42145,
     "source_catalog_missing": false
@@ -108791,7 +108807,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:36.171438",
+    "last_updated": "2026-12-20T17:04:46.210296",
     "source_category_ids": [
       1907
     ],
@@ -111859,7 +111875,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:13.769224",
+    "last_updated": "2026-12-20T17:01:53.243318",
     "source_category_ids": [
       1995
     ],
@@ -113294,7 +113310,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:49.985040",
+    "last_updated": "2026-12-20T17:06:09.025788",
     "source_category_ids": [
       1940
     ],
@@ -113328,7 +113344,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:13.805627",
+    "last_updated": "2026-12-20T17:01:53.594684",
     "source_category_ids": [
       1944
     ],
@@ -113498,7 +113514,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:01.206546",
+    "last_updated": "2026-12-20T17:05:04.994188",
     "source_category_ids": [
       1907
     ],
@@ -116622,7 +116638,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:16.682217",
+    "last_updated": "2026-12-20T17:06:33.510708",
     "source_category_ids": [
       2197
     ],
@@ -116792,7 +116808,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:03.945243",
+    "last_updated": "2026-12-20T17:06:15.174520",
     "source_category_ids": [
       1983
     ],
@@ -118410,7 +118426,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:22:05.023887",
+    "last_updated": "2026-12-20T17:05:11.762573",
     "source_category_ids": [
       1907,
       1934
@@ -120191,7 +120207,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:33:53.581351",
+    "last_updated": "2026-12-20T17:04:36.534216",
     "source_category_ids": [
       2202,
       1961,
@@ -120857,7 +120873,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:03:52.982449",
+    "last_updated": "2026-12-20T17:00:34.445067",
     "source_category_ids": [
       1945
     ],
@@ -121868,7 +121884,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "נ\"ך מפורש",
+      "ספרי הרב רונן חזיזה"
     ],
     "tags": [],
     "in_stock": true,
@@ -121878,7 +121895,8 @@
     "attribute_options": {},
     "last_updated": "2026-12-19T14:04:36.355100",
     "source_category_ids": [
-      1916
+      1916,
+      2013
     ],
     "source_product_id": 45041,
     "source_catalog_missing": false
@@ -124377,7 +124395,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:28.474866",
+    "last_updated": "2026-12-20T17:04:43.559942",
     "source_category_ids": [
       1907
     ],
@@ -124411,7 +124429,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:18.562957",
+    "last_updated": "2026-12-20T17:04:41.545781",
     "source_category_ids": [
       1907
     ],
@@ -124692,7 +124710,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:23.887706",
+    "last_updated": "2026-12-20T17:03:00.037223",
     "source_category_ids": [
       1924
     ],
@@ -125635,7 +125653,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:26.892417",
+    "last_updated": "2026-12-20T17:02:07.736398",
     "source_category_ids": [
       2260
     ],
@@ -125746,7 +125764,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:34:43.796797",
+    "last_updated": "2026-12-20T17:04:26.568916",
     "source_category_ids": [
       1907
     ],
@@ -126278,7 +126296,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:29.585123",
+    "last_updated": "2026-12-20T17:03:09.521177",
     "source_category_ids": [
       1949
     ],
@@ -126724,7 +126742,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:32.407141",
+    "last_updated": "2026-12-20T17:02:07.932073",
     "source_category_ids": [
       1995
     ],
@@ -128847,7 +128865,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:33:21.547913",
+    "last_updated": "2026-12-20T17:03:58.013787",
     "source_category_ids": [
       1955
     ],
@@ -128949,7 +128967,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:32.627790",
+    "last_updated": "2026-12-20T17:02:11.946440",
     "source_category_ids": [
       1995
     ],
@@ -129541,7 +129559,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:59.462748",
+    "last_updated": "2026-12-20T17:06:11.958672",
     "source_category_ids": [
       1937
     ],
@@ -129747,7 +129765,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:33.560359",
+    "last_updated": "2026-12-20T17:03:13.463567",
     "source_category_ids": [
       1923
     ],
@@ -129851,7 +129869,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:22:15.701292",
+    "last_updated": "2026-12-20T17:04:31.908112",
     "source_category_ids": [
       1907
     ],
@@ -131057,8 +131075,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_df5569eeba8c4c78a9796d08becaf3e2mv2.jpeg"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "מחזורים",
+    "parent_category": "מחזורים",
     "child_category": "",
     "categories": [
       "ימים נוראים",
@@ -131070,7 +131088,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:06.115000",
+    "last_updated": "2026-12-20T17:05:21.501188",
     "source_category_ids": [
       1958,
       1907
@@ -131843,12 +131861,12 @@
       "מחזורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:34:53.629694",
+    "last_updated": "2026-12-20T17:04:29.004810",
     "source_category_ids": [
       1907
     ],
@@ -133422,7 +133440,7 @@
     "child_category": "",
     "categories": [
       "מגילות",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -133433,7 +133451,7 @@
     "last_updated": "2026-12-10T07:52:33.445557",
     "source_category_ids": [
       1914,
-      1916
+      2269
     ],
     "source_product_id": 41914,
     "source_catalog_missing": false
@@ -133956,7 +133974,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:37.951939",
+    "last_updated": "2026-12-20T17:03:18.041964",
     "source_category_ids": [
       1907
     ],
@@ -134741,7 +134759,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:37.591496",
+    "last_updated": "2026-12-20T17:03:14.049991",
     "source_category_ids": [
       1965
     ],
@@ -135150,7 +135168,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:39:11.146415",
+    "last_updated": "2026-12-20T17:06:37.831276",
     "source_category_ids": [],
     "source_product_id": 45760,
     "source_catalog_missing": false
@@ -135882,7 +135900,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:08.397993",
+    "last_updated": "2026-12-20T17:05:32.117580",
     "source_category_ids": [
       1915
     ],
@@ -138245,8 +138263,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -138256,8 +138274,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:04:19.135239",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42148,
     "source_catalog_missing": false
@@ -138360,7 +138378,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:10.662287",
+    "last_updated": "2026-12-20T17:05:32.320356",
     "source_category_ids": [
       1915
     ],
@@ -139396,7 +139414,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:51.856346",
+    "last_updated": "2026-12-20T17:04:18.152636",
     "source_category_ids": [
       1907
     ],
@@ -141653,7 +141671,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:03.221989",
+    "last_updated": "2026-12-20T17:05:11.557000",
     "source_category_ids": [
       1907
     ],
@@ -141897,7 +141915,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:58.254521",
+    "last_updated": "2026-12-20T17:04:45.096224",
     "source_category_ids": [
       1907
     ],
@@ -142558,7 +142576,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:33:24.306466",
+    "last_updated": "2026-12-20T17:03:58.330399",
     "source_category_ids": [
       1987
     ],
@@ -142592,7 +142610,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:40.206674",
+    "last_updated": "2026-12-20T17:05:18.157885",
     "source_category_ids": [
       1907
     ],
@@ -143643,7 +143661,7 @@
         "15 ס\"מ"
       ]
     },
-    "last_updated": "2026-12-09T13:55:03.489106",
+    "last_updated": "2026-12-20T17:04:01.670430",
     "source_category_ids": [
       2064
     ],
@@ -143677,7 +143695,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:48.989306",
+    "last_updated": "2026-12-20T17:06:31.298974",
     "source_category_ids": [
       2197
     ],
@@ -145095,7 +145113,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:26.128108",
+    "last_updated": "2026-12-20T17:04:43.161017",
     "source_category_ids": [
       1907
     ],
@@ -146610,7 +146628,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:16.072479",
+    "last_updated": "2026-12-20T17:06:27.482103",
     "source_category_ids": [
       1991
     ],
@@ -147330,7 +147348,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:46.981818",
+    "last_updated": "2026-12-20T17:02:26.341411",
     "source_category_ids": [
       2225
     ],
@@ -147596,7 +147614,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -147606,7 +147624,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:48.311841",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41911,
     "source_catalog_missing": false
@@ -147987,7 +148005,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:53.295352",
+    "last_updated": "2026-12-20T17:04:22.098638",
     "source_category_ids": [
       1907
     ],
@@ -150535,7 +150553,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:26.424786",
+    "last_updated": "2026-12-20T17:02:02.533909",
     "source_category_ids": [
       2053
     ],
@@ -151616,7 +151634,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -151626,7 +151644,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T07:52:30.389246",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41894,
     "source_catalog_missing": false
@@ -152078,7 +152096,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:37.183038",
+    "last_updated": "2026-12-20T17:02:12.303961",
     "source_category_ids": [
       1945
     ],
@@ -152284,7 +152302,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:13.204397",
+    "last_updated": "2026-12-20T17:06:17.175635",
     "source_category_ids": [
       2234
     ],
@@ -152700,7 +152718,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:46.981818",
+    "last_updated": "2026-12-20T17:02:26.341411",
     "source_category_ids": [
       2225
     ],
@@ -152768,7 +152786,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:24.953326",
+    "last_updated": "2026-12-20T17:05:13.149963",
     "source_category_ids": [
       1907
     ],
@@ -153505,7 +153523,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:27.512528",
+    "last_updated": "2026-12-20T17:06:25.663596",
     "source_category_ids": [
       2005
     ],
@@ -154316,6 +154334,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
+      "מגילת אסתר",
       "נ\"ך מפורש"
     ],
     "tags": [],
@@ -154326,6 +154345,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T02:37:45.763194",
     "source_category_ids": [
+      2255,
       1916
     ],
     "source_product_id": 43112,
@@ -154658,6 +154678,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
+      "מגילת אסתר",
       "נ\"ך מפורש",
       "ספרי מוסר"
     ],
@@ -154669,6 +154690,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-17T20:30:30.756244",
     "source_category_ids": [
+      2255,
       1916,
       1940
     ],
@@ -154983,7 +155005,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:33.668099",
+    "last_updated": "2026-12-20T17:02:13.012689",
     "source_category_ids": [
       2023
     ],
@@ -155655,7 +155677,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:02.732123",
+    "last_updated": "2026-12-20T17:05:10.259408",
     "source_category_ids": [
       1907
     ],
@@ -155689,7 +155711,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:47.698366",
+    "last_updated": "2026-12-20T17:05:19.607406",
     "source_category_ids": [
       1907
     ],
@@ -156102,7 +156124,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:51.733683",
+    "last_updated": "2026-12-20T17:02:30.550143",
     "source_category_ids": [
       1945
     ],
@@ -156310,7 +156332,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:22.728189",
+    "last_updated": "2026-12-20T17:02:01.814186",
     "source_category_ids": [
       1907
     ],
@@ -157139,7 +157161,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:33:55.908644",
+    "last_updated": "2026-12-20T17:04:11.298041",
     "source_category_ids": [
       2202,
       1961,
@@ -157579,7 +157601,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -157589,7 +157611,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T07:52:33.750130",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41897,
     "source_catalog_missing": false
@@ -157621,7 +157643,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:04.844742",
+    "last_updated": "2026-12-20T17:01:43.225091",
     "source_category_ids": [
       2051
     ],
@@ -158209,7 +158231,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:16:31.478544",
+    "last_updated": "2026-12-20T17:04:30.120557",
     "source_category_ids": [
       1907
     ],
@@ -159140,7 +159162,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:56.615481",
+    "last_updated": "2026-12-20T17:02:35.054411",
     "source_category_ids": [
       1995
     ],
@@ -161072,7 +161094,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:06.095792",
+    "last_updated": "2026-12-20T17:05:30.364959",
     "source_category_ids": [
       1993
     ],
@@ -161140,7 +161162,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:51.733683",
+    "last_updated": "2026-12-20T17:02:30.550143",
     "source_category_ids": [
       1945
     ],
@@ -161586,7 +161608,7 @@
         "15 ס\"מ"
       ]
     },
-    "last_updated": "2026-11-24T19:33:38.991268",
+    "last_updated": "2026-12-20T17:04:05.575524",
     "source_category_ids": [
       2064
     ],
@@ -162035,7 +162057,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:55:04.748487",
+    "last_updated": "2026-12-20T17:04:11.770473",
     "source_category_ids": [
       1907
     ],
@@ -162752,8 +162774,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -162763,8 +162785,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:57.703144",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42154,
     "source_catalog_missing": false
@@ -162970,7 +162992,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:00.774908",
+    "last_updated": "2026-12-20T17:02:34.999549",
     "source_category_ids": [
       2023
     ],
@@ -163401,8 +163423,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1384.jpg"
     ],
-    "category": "סידורים מבוארים",
-    "parent_category": "סידורים מבוארים",
+    "category": "סידורים לבת ישראל",
+    "parent_category": "סידורים לבת ישראל",
     "child_category": "",
     "categories": [
       "סידורים לבת ישראל",
@@ -163414,7 +163436,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:29.362667",
+    "last_updated": "2026-12-20T17:03:04.924740",
     "source_category_ids": [
       1995,
       1945
@@ -164409,7 +164431,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:38.798660",
+    "last_updated": "2026-12-20T17:04:46.462067",
     "source_category_ids": [
       1907
     ],
@@ -164760,7 +164782,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:10.630714",
+    "last_updated": "2026-12-20T17:02:49.663947",
     "source_category_ids": [
       2092
     ],
@@ -166077,7 +166099,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:34:51.123526",
+    "last_updated": "2026-12-20T17:04:28.355200",
     "source_category_ids": [
       1907
     ],
@@ -166242,8 +166264,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -166253,8 +166275,8 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T07:52:34.277988",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42150,
     "source_catalog_missing": false
@@ -166286,7 +166308,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:16:44.408423",
+    "last_updated": "2026-12-20T17:05:46.000409",
     "source_category_ids": [
       2063
     ],
@@ -170869,7 +170891,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -170879,7 +170901,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:04.994433",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41906,
     "source_catalog_missing": false
@@ -171331,7 +171353,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:29.255290",
+    "last_updated": "2026-12-20T17:03:09.124424",
     "source_category_ids": [
       1907
     ],
@@ -172030,7 +172052,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:17.819426",
+    "last_updated": "2026-12-20T17:05:10.950654",
     "source_category_ids": [
       1907
     ],
@@ -172651,7 +172673,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:08.410216",
+    "last_updated": "2026-12-20T17:05:08.315147",
     "source_category_ids": [
       1907
     ],
@@ -172859,7 +172881,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:18.288168",
+    "last_updated": "2026-12-20T17:06:21.963883",
     "source_category_ids": [
       2006
     ],
@@ -174266,7 +174288,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:57.813608",
+    "last_updated": "2026-12-20T17:04:42.954652",
     "source_category_ids": [
       1907
     ],
@@ -177155,7 +177177,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -177165,7 +177187,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T07:52:33.648293",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41896,
     "source_catalog_missing": false
@@ -177197,7 +177219,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:37.392221",
+    "last_updated": "2026-12-20T17:05:17.786111",
     "source_category_ids": [
       1907
     ],
@@ -177646,7 +177668,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:52.673004",
+    "last_updated": "2026-12-20T17:04:20.094397",
     "source_category_ids": [
       1907
     ],
@@ -179425,7 +179447,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:10.630714",
+    "last_updated": "2026-12-20T17:02:49.663947",
     "source_category_ids": [
       2092
     ],
@@ -179804,7 +179826,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:01.914769",
+    "last_updated": "2026-12-20T17:05:03.403364",
     "source_category_ids": [
       1907,
       1937
@@ -179975,7 +179997,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:58.810695",
+    "last_updated": "2026-12-20T17:05:04.848293",
     "source_category_ids": [
       1907
     ],
@@ -180009,7 +180031,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:50.066664",
+    "last_updated": "2026-12-20T17:05:20.983654",
     "source_category_ids": [
       1907
     ],
@@ -180043,7 +180065,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:36:27.307116",
+    "last_updated": "2026-12-20T17:05:13.940148",
     "source_category_ids": [
       1907
     ],
@@ -180251,7 +180273,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:12.211446",
+    "last_updated": "2026-12-20T17:06:11.757175",
     "source_category_ids": [
       1949
     ],
@@ -182726,7 +182748,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:12.820776",
+    "last_updated": "2026-12-20T17:04:39.304511",
     "source_category_ids": [
       1907
     ],
@@ -183373,7 +183395,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -183383,7 +183405,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:09.971614",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41903,
     "source_catalog_missing": false
@@ -184232,7 +184254,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:14.245391",
+    "last_updated": "2026-12-20T17:06:23.494705",
     "source_category_ids": [],
     "source_product_id": 45146,
     "source_catalog_missing": false
@@ -184684,7 +184706,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:16.267374",
+    "last_updated": "2026-12-20T17:06:29.455145",
     "source_category_ids": [
       2255,
       1937
@@ -185550,7 +185572,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": false,
@@ -185560,7 +185582,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T07:52:33.153296",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41895,
     "source_catalog_missing": false
@@ -186168,7 +186190,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -186178,7 +186200,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:29.267502",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 41915,
     "source_catalog_missing": false
@@ -186746,6 +186768,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
+      "מגילת אסתר",
       "נ\"ך מפורש"
     ],
     "tags": [],
@@ -186756,6 +186779,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T02:37:45.651833",
     "source_category_ids": [
+      2255,
       1916
     ],
     "source_product_id": 41059,
@@ -190438,7 +190462,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:01.756700",
+    "last_updated": "2026-12-20T17:05:28.054411",
     "source_category_ids": [
       1970
     ],
@@ -190807,8 +190831,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -190818,8 +190842,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:03:50.727329",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42152,
     "source_catalog_missing": false
@@ -195146,7 +195170,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:05:32.407141",
+    "last_updated": "2026-12-20T17:02:07.932073",
     "source_category_ids": [
       1995
     ],
@@ -195383,7 +195407,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:56.388994",
+    "last_updated": "2026-12-20T17:06:33.624037",
     "source_category_ids": [
       1955
     ],
@@ -196966,8 +196990,8 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך לתלמידים",
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך",
+      "נ\"ך לתלמידים"
     ],
     "tags": [],
     "in_stock": true,
@@ -196977,8 +197001,8 @@
     "attribute_options": {},
     "last_updated": "2026-11-27T18:04:02.467449",
     "source_category_ids": [
-      1963,
-      1916
+      2269,
+      1963
     ],
     "source_product_id": 42147,
     "source_catalog_missing": false
@@ -197186,7 +197210,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:29.812065",
+    "last_updated": "2026-12-20T17:06:25.722860",
     "source_category_ids": [],
     "source_product_id": 45039,
     "source_catalog_missing": false
@@ -197460,7 +197484,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:29.585123",
+    "last_updated": "2026-12-20T17:03:09.521177",
     "source_category_ids": [
       1949
     ],
@@ -197803,7 +197827,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:03:52.946895",
+    "last_updated": "2026-12-20T17:00:34.094367",
     "source_category_ids": [
       1923
     ],
@@ -199474,7 +199498,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:33.560359",
+    "last_updated": "2026-12-20T17:03:13.463567",
     "source_category_ids": [
       1923
     ],
@@ -200946,7 +200970,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:33:58.228358",
+    "last_updated": "2026-12-20T17:04:11.565839",
     "source_category_ids": [
       1907
     ],
@@ -202052,7 +202076,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:20.571551",
+    "last_updated": "2026-12-20T17:06:21.870979",
     "source_category_ids": [
       2006
     ],
@@ -202854,7 +202878,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:35:16.208618",
+    "last_updated": "2026-12-20T17:04:41.337035",
     "source_category_ids": [
       1907
     ],
@@ -204937,7 +204961,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:37:52.323254",
+    "last_updated": "2026-12-20T17:06:10.360808",
     "source_category_ids": [],
     "source_product_id": 53727,
     "source_catalog_missing": false
@@ -205133,6 +205157,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
+      "מגילות",
       "נ\"ך מפורש"
     ],
     "tags": [],
@@ -205143,6 +205168,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-19T19:43:28.048481",
     "source_category_ids": [
+      1914,
       1916
     ],
     "source_product_id": 42719,
@@ -207705,7 +207731,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-24T19:38:22.855138",
+    "last_updated": "2026-12-20T17:06:22.172919",
     "source_category_ids": [
       2006
     ],
@@ -207739,7 +207765,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:06:14.465631",
+    "last_updated": "2026-12-20T17:02:50.014626",
     "source_category_ids": [
       1924
     ],
@@ -209155,7 +209181,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T10:04:37.510972",
+    "last_updated": "2026-12-20T17:01:20.540145",
     "source_category_ids": [
       1945
     ],
@@ -223421,6 +223447,7 @@
     "child_category": "",
     "categories": [
       "בין המצרים",
+      "מדרשי חז\"ל",
       "נ\"ך מפורש",
       "תשעה באב"
     ],
@@ -223433,6 +223460,7 @@
     "last_updated": "2026-12-20T10:09:16.246605",
     "source_category_ids": [
       2160,
+      1918,
       1916,
       2210
     ],
@@ -226719,7 +226747,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:52:33.873077",
+    "last_updated": "2026-12-20T17:03:20.771566",
     "source_category_ids": [
       2264
     ],
@@ -226753,7 +226781,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:52:36.327290",
+    "last_updated": "2026-12-20T17:03:20.884989",
     "source_category_ids": [
       2264
     ],
@@ -226787,7 +226815,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:54.291124",
+    "last_updated": "2026-12-20T17:03:22.734249",
     "source_category_ids": [
       2264
     ],
@@ -226821,7 +226849,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:52:40.584496",
+    "last_updated": "2026-12-20T17:03:22.933548",
     "source_category_ids": [
       2264
     ],
@@ -226855,7 +226883,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:52:43.062819",
+    "last_updated": "2026-12-20T17:03:22.991562",
     "source_category_ids": [
       2264
     ],
@@ -226889,7 +226917,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:52:45.546869",
+    "last_updated": "2026-12-20T17:03:24.773224",
     "source_category_ids": [
       2264
     ],
@@ -226923,7 +226951,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:52:47.831984",
+    "last_updated": "2026-12-20T17:03:24.982427",
     "source_category_ids": [
       2264
     ],
@@ -226957,7 +226985,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:54.763664",
+    "last_updated": "2026-12-20T17:03:25.674137",
     "source_category_ids": [
       2264
     ],
@@ -226991,7 +227019,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:52:52.110274",
+    "last_updated": "2026-12-20T17:03:26.683390",
     "source_category_ids": [
       2264
     ],
@@ -227025,7 +227053,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:52:54.234107",
+    "last_updated": "2026-12-20T17:03:27.401213",
     "source_category_ids": [
       2264
     ],
@@ -227059,7 +227087,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:52:56.318474",
+    "last_updated": "2026-12-20T17:03:27.458251",
     "source_category_ids": [
       2264
     ],
@@ -227093,7 +227121,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:56.692569",
+    "last_updated": "2026-12-20T17:03:29.327575",
     "source_category_ids": [
       2264
     ],
@@ -227127,7 +227155,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:57.033191",
+    "last_updated": "2026-12-20T17:03:30.144519",
     "source_category_ids": [
       2264
     ],
@@ -227161,7 +227189,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:57.302713",
+    "last_updated": "2026-12-20T17:03:30.350747",
     "source_category_ids": [
       2264
     ],
@@ -227195,7 +227223,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:05.088155",
+    "last_updated": "2026-12-20T17:03:30.984986",
     "source_category_ids": [
       2264
     ],
@@ -227229,7 +227257,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:07.286881",
+    "last_updated": "2026-12-20T17:03:31.809168",
     "source_category_ids": [
       2264
     ],
@@ -227263,7 +227291,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:57.166649",
+    "last_updated": "2026-12-20T17:03:32.058032",
     "source_category_ids": [
       2264
     ],
@@ -227297,7 +227325,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:11.807670",
+    "last_updated": "2026-12-20T17:03:33.019184",
     "source_category_ids": [
       2264
     ],
@@ -227331,7 +227359,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:13.970606",
+    "last_updated": "2026-12-20T17:03:33.483313",
     "source_category_ids": [
       2264
     ],
@@ -227365,7 +227393,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:15.994709",
+    "last_updated": "2026-12-20T17:03:33.776294",
     "source_category_ids": [
       2264
     ],
@@ -227399,7 +227427,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:18.059329",
+    "last_updated": "2026-12-20T17:03:34.655981",
     "source_category_ids": [
       2264
     ],
@@ -227433,7 +227461,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:57.437736",
+    "last_updated": "2026-12-20T17:03:35.332812",
     "source_category_ids": [
       2264
     ],
@@ -227467,7 +227495,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:22.455544",
+    "last_updated": "2026-12-20T17:03:35.554426",
     "source_category_ids": [
       2264
     ],
@@ -227501,7 +227529,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:24.509850",
+    "last_updated": "2026-12-20T17:03:37.818948",
     "source_category_ids": [
       2264
     ],
@@ -227535,7 +227563,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:26.715785",
+    "last_updated": "2026-12-20T17:03:38.074786",
     "source_category_ids": [
       2264
     ],
@@ -227569,7 +227597,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:28.771079",
+    "last_updated": "2026-12-20T17:03:38.131708",
     "source_category_ids": [
       2264
     ],
@@ -227603,7 +227631,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:57.998559",
+    "last_updated": "2026-12-20T17:03:39.896518",
     "source_category_ids": [
       2264
     ],
@@ -227637,7 +227665,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:33.005021",
+    "last_updated": "2026-12-20T17:03:40.097549",
     "source_category_ids": [
       2264
     ],
@@ -227671,7 +227699,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:58.578097",
+    "last_updated": "2026-12-20T17:03:40.155761",
     "source_category_ids": [
       2264
     ],
@@ -227705,7 +227733,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:37.104281",
+    "last_updated": "2026-12-20T17:03:41.984571",
     "source_category_ids": [
       2264
     ],
@@ -227739,7 +227767,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:39.209802",
+    "last_updated": "2026-12-20T17:03:41.925897",
     "source_category_ids": [
       2264
     ],
@@ -227773,7 +227801,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:58.872133",
+    "last_updated": "2026-12-20T17:03:42.138402",
     "source_category_ids": [
       2264
     ],
@@ -227807,7 +227835,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:43.546794",
+    "last_updated": "2026-12-20T17:03:44.081853",
     "source_category_ids": [
       2264
     ],
@@ -227816,7 +227844,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%AA-%D7%A9%D7%95%D7%98%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F-%D7%92%D7%95%D7%93%D7%9C-%D7%9E%D7%AA%D7%90%D7%99%D7%9D-%D7%9C%D7%A0%D7%A1%D7%99%D7%A2%D7%95%D7%AA-%D7%AA-17/",
-    "product_id": "",
+    "product_id": "101571",
     "sku": "AR-HTRSA3A",
     "name": "תלמוד בבלי שוטנשטיין גודל מתאים לנסיעות תלמוד [A49] – מסכת סנהדרין חלק א3'",
     "original_price": 47.0,
@@ -227841,7 +227869,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-22T10:53:45.956660",
+    "last_updated": "2026-12-20T17:03:44.137214",
     "source_category_ids": [
       2264
     ],
@@ -227909,7 +227937,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:21:51.207611",
+    "last_updated": "2026-12-20T17:03:20.508834",
     "source_category_ids": [
       2264
     ],
@@ -227943,7 +227971,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:21:53.444467",
+    "last_updated": "2026-12-20T17:03:44.261355",
     "source_category_ids": [
       2264
     ],
@@ -227977,7 +228005,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:21:55.667136",
+    "last_updated": "2026-12-20T17:03:45.902712",
     "source_category_ids": [
       2264
     ],
@@ -228011,7 +228039,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:21:57.910119",
+    "last_updated": "2026-12-20T17:03:46.647787",
     "source_category_ids": [
       2264
     ],
@@ -228045,7 +228073,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:59.716314",
+    "last_updated": "2026-12-20T17:03:46.845497",
     "source_category_ids": [
       2264
     ],
@@ -228079,7 +228107,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:22:02.300840",
+    "last_updated": "2026-12-20T17:03:47.366936",
     "source_category_ids": [
       2264
     ],
@@ -228113,7 +228141,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:22:04.509471",
+    "last_updated": "2026-12-20T17:03:48.912780",
     "source_category_ids": [
       2264
     ],
@@ -228147,7 +228175,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:22:06.697580",
+    "last_updated": "2026-12-20T17:03:49.172117",
     "source_category_ids": [
       2264
     ],
@@ -228181,7 +228209,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:22:08.838657",
+    "last_updated": "2026-12-20T17:03:49.386652",
     "source_category_ids": [
       2264
     ],
@@ -228215,7 +228243,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:54:59.997283",
+    "last_updated": "2026-12-20T17:03:50.933188",
     "source_category_ids": [
       2264
     ],
@@ -228249,7 +228277,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:55:01.841007",
+    "last_updated": "2026-12-20T17:03:50.993188",
     "source_category_ids": [
       2264
     ],
@@ -228283,7 +228311,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:55:02.148258",
+    "last_updated": "2026-12-20T17:03:51.628067",
     "source_category_ids": [
       2264
     ],
@@ -228317,7 +228345,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:55:02.313206",
+    "last_updated": "2026-12-20T17:03:52.996426",
     "source_category_ids": [
       2264
     ],
@@ -228353,7 +228381,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:55:02.014627",
+    "last_updated": "2026-12-20T17:03:53.302429",
     "source_category_ids": [
       1970,
       1960,
@@ -228398,7 +228426,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:22:22.794978",
+    "last_updated": "2026-12-20T17:03:55.320949",
     "source_category_ids": [
       1970,
       1960,
@@ -228436,7 +228464,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:22:25.196328",
+    "last_updated": "2026-12-20T17:03:55.577677",
     "source_category_ids": [
       1970,
       1960,
@@ -228474,7 +228502,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-23T06:22:27.568730",
+    "last_updated": "2026-12-20T17:03:56.020806",
     "source_category_ids": [
       1970,
       1960,
@@ -228518,7 +228546,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:55:02.461464",
+    "last_updated": "2026-12-20T17:03:56.928184",
     "source_category_ids": [
       1970,
       1960,
@@ -228556,7 +228584,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:51.491439",
+    "last_updated": "2026-12-20T17:04:17.747605",
     "source_category_ids": [
       2202,
       1961,
@@ -228599,7 +228627,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:51.317704",
+    "last_updated": "2026-12-20T17:04:17.675866",
     "source_category_ids": [
       2202,
       1961,
@@ -228635,7 +228663,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:55.125284",
+    "last_updated": "2026-12-20T17:04:29.846258",
     "source_category_ids": [
       2204
     ],
@@ -228669,7 +228697,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T12:49:18.007364",
+    "last_updated": "2026-12-20T17:04:32.112305",
     "source_category_ids": [
       1907
     ],
@@ -228703,7 +228731,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T12:49:20.233113",
+    "last_updated": "2026-12-20T17:04:44.800041",
     "source_category_ids": [
       1907
     ],
@@ -228742,7 +228770,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T12:49:22.320498",
+    "last_updated": "2026-12-20T17:04:47.368594",
     "source_category_ids": [
       1907
     ],
@@ -228781,7 +228809,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:58.837234",
+    "last_updated": "2026-12-20T17:04:49.431663",
     "source_category_ids": [
       1907
     ],
@@ -228815,7 +228843,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T12:49:27.126695",
+    "last_updated": "2026-12-20T17:04:49.727391",
     "source_category_ids": [
       1907
     ],
@@ -228849,7 +228877,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T12:49:29.383648",
+    "last_updated": "2026-12-20T17:04:49.931016",
     "source_category_ids": [
       1907
     ],
@@ -228883,7 +228911,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T12:49:31.635496",
+    "last_updated": "2026-12-20T17:04:51.043688",
     "source_category_ids": [
       1907
     ],
@@ -228917,7 +228945,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:59.707022",
+    "last_updated": "2026-12-20T17:04:51.819007",
     "source_category_ids": [
       1907
     ],
@@ -228951,7 +228979,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T12:49:36.243482",
+    "last_updated": "2026-12-20T17:04:52.028902",
     "source_category_ids": [
       1907
     ],
@@ -228985,7 +229013,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T12:49:38.518323",
+    "last_updated": "2026-12-20T17:04:52.495403",
     "source_category_ids": [
       1907
     ],
@@ -229019,7 +229047,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T12:49:40.811735",
+    "last_updated": "2026-12-20T17:04:53.927856",
     "source_category_ids": [
       1907
     ],
@@ -229053,7 +229081,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:20:46.634044",
+    "last_updated": "2026-12-20T17:04:54.092801",
     "source_category_ids": [
       1907
     ],
@@ -229087,7 +229115,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:59.758894",
+    "last_updated": "2026-12-20T17:04:54.304226",
     "source_category_ids": [
       1907
     ],
@@ -229194,7 +229222,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:02.249539",
+    "last_updated": "2026-12-20T17:05:07.510871",
     "source_category_ids": [
       2202,
       1961,
@@ -229230,7 +229258,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:07.718187",
+    "last_updated": "2026-12-20T17:05:46.540176",
     "source_category_ids": [
       2063
     ],
@@ -229264,7 +229292,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:09.650545",
+    "last_updated": "2026-12-20T17:06:03.820587",
     "source_category_ids": [
       1960
     ],
@@ -229298,7 +229326,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:11.703114",
+    "last_updated": "2026-12-20T17:06:08.508162",
     "source_category_ids": [
       1922
     ],
@@ -229332,7 +229360,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:32:26.411858",
+    "last_updated": "2026-12-20T17:06:17.377403",
     "source_category_ids": [
       2234
     ],
@@ -229355,8 +229383,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/09/exec-5329c360-17c1-47cd-af1f-deccbbfc852d.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-01-at-21.49.47-1.jpeg"
     ],
-    "category": "חסידות",
-    "parent_category": "חסידות",
+    "category": "מפרשי התורה",
+    "parent_category": "מפרשי התורה",
     "child_category": "",
     "categories": [
       "חסידות",
@@ -229368,7 +229396,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:32:26.682482",
+    "last_updated": "2026-12-20T17:06:37.134253",
     "source_category_ids": [
       2185,
       1983
@@ -230831,7 +230859,8 @@
     "parent_category": "מגילת אסתר",
     "child_category": "",
     "categories": [
-      "מגילת אסתר"
+      "מגילת אסתר",
+      "נ\"ך מפורש"
     ],
     "tags": [],
     "in_stock": true,
@@ -230841,7 +230870,8 @@
     "attribute_options": {},
     "last_updated": "2026-12-09T13:32:47.586562",
     "source_category_ids": [
-      2255
+      2255,
+      1916
     ],
     "source_product_id": 114515,
     "source_catalog_missing": false
@@ -282122,7 +282152,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:17.710520",
+    "last_updated": "2026-12-20T17:05:30.151344",
     "source_category_ids": [
       1991,
       2118
@@ -282716,7 +282746,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:32:24.287954",
+    "last_updated": "2026-12-20T17:06:02.441765",
     "source_category_ids": [
       2000
     ],
@@ -282750,7 +282780,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:32:26.050213",
+    "last_updated": "2026-12-20T17:06:10.157759",
     "source_category_ids": [
       1940
     ],
@@ -282784,7 +282814,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:32:26.355689",
+    "last_updated": "2026-12-20T17:06:13.150811",
     "source_category_ids": [
       1922
     ],
@@ -287846,7 +287876,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:46:20.525323",
+    "last_updated": "2026-12-20T17:05:19.960349",
     "source_category_ids": [
       1907
     ],
@@ -287880,7 +287910,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:11.651416",
+    "last_updated": "2026-12-20T17:06:05.437851",
     "source_category_ids": [
       1940
     ],
@@ -287914,7 +287944,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:16.217264",
+    "last_updated": "2026-12-20T17:06:27.379091",
     "source_category_ids": [
       1922
     ],
@@ -288893,7 +288923,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
-      "נ\"ך מפורש"
+      "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
@@ -288903,7 +288933,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-09T13:46:34.764458",
     "source_category_ids": [
-      1916
+      2269
     ],
     "source_product_id": 73426,
     "source_catalog_missing": false
@@ -318693,7 +318723,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:11.507179",
+    "last_updated": "2026-12-20T17:06:04.062543",
     "source_category_ids": [
       1960
     ],
@@ -318725,7 +318755,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:03.279740",
+    "last_updated": "2026-12-20T17:06:25.450604",
     "source_category_ids": [],
     "source_product_id": 101614,
     "source_catalog_missing": false
@@ -320859,7 +320889,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:07:37.702199",
+    "last_updated": "2026-12-20T17:05:43.664899",
     "source_category_ids": [
       2063
     ],
@@ -320893,7 +320923,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:07:37.847207",
+    "last_updated": "2026-12-20T17:06:06.243055",
     "source_category_ids": [
       1922
     ],
@@ -342434,7 +342464,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:13:13.139675",
+    "last_updated": "2026-12-20T17:06:13.337605",
     "source_category_ids": [
       2263
     ],
@@ -342504,7 +342534,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:06.469148",
+    "last_updated": "2026-12-20T17:05:59.914045",
     "source_category_ids": [
       2263
     ],
@@ -342538,7 +342568,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:06.821154",
+    "last_updated": "2026-12-20T17:06:18.820549",
     "source_category_ids": [
       1940
     ],
@@ -356406,7 +356436,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:37:07.718313",
+    "last_updated": "2026-12-20T17:06:01.947465",
     "source_category_ids": [
       1940
     ],
@@ -392627,6 +392657,74 @@
       1993
     ],
     "source_product_id": 117344,
+    "source_catalog_missing": false
+  },
+  {
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%A2%D7%91%D7%95%D7%93%D7%AA-%D7%94%D7%A9%D7%9D-%D7%9B%D7%AA%D7%A8-%D7%92%D7%93%D7%95%D7%9C-22x14-%D7%A1%D7%B4%D7%9E-%D7%A9%D7%97%D7%95%D7%A8-%D7%90/",
+    "product_id": "117799",
+    "sku": "ללא",
+    "name": "סידור עבודת השם כתר גדול 22×14 ס״מ – שחור או לבן",
+    "original_price": 30.0,
+    "regular_price": 35.0,
+    "price": 35,
+    "regular_our_price": 41,
+    "description": "סידור עבודת השם כתר בכריכה קשה עם הטבעת כסף, בגודל 22×14 ס״מ. המחיר לסידור אחד, בצבע שחור או לבן לבחירתכם.",
+    "full_description": "תיאור סידור עבודת השם בדגם כתר, בגובה 22 ס״מ וברוחב 14 ס״מ. הסידור מתאים לתפילה בבית ובבית הכנסת ולמתנה לרגל בר מצווה. במרכז הכריכה מוטבע כתר כסוף מעל שם הסידור. קווים כסופים מקיפים את מסגרת הקשת שבחזית וממשיכים על שדרת הספר. ניתן לבחור בכריכה שחורה או לבנה. המחיר הוא לסידור אחד בצבע הנבחר.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/12/siddur-pair-600x600.png",
+    "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2026/12/siddur-pair.png"
+    ],
+    "category": "סידורים",
+    "parent_category": "סידורים",
+    "child_category": "",
+    "categories": [
+      "סידורים"
+    ],
+    "tags": [],
+    "in_stock": true,
+    "stock_text": "",
+    "variations": [
+      {
+        "variation_id": 117804,
+        "sku": "7904647",
+        "attributes": {
+          "attribute_%d7%a6%d7%91%d7%a2": "שחור"
+        },
+        "original_price": 30.0,
+        "regular_price": 35.0,
+        "price": 35,
+        "regular_our_price": 41,
+        "in_stock": true,
+        "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/12/black-transparent-600x750.png"
+      },
+      {
+        "variation_id": 117805,
+        "sku": "7905632",
+        "attributes": {
+          "attribute_%d7%a6%d7%91%d7%a2": "לבן"
+        },
+        "original_price": 30.0,
+        "regular_price": 35.0,
+        "price": 35,
+        "regular_our_price": 41,
+        "in_stock": true,
+        "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/12/white-transparent-600x750.png"
+      }
+    ],
+    "attribute_labels": {
+      "attribute_%d7%a6%d7%91%d7%a2": "צבע"
+    },
+    "attribute_options": {
+      "attribute_%d7%a6%d7%91%d7%a2": [
+        "שחור",
+        "לבן"
+      ]
+    },
+    "last_updated": "2026-12-20T17:00:29.753350",
+    "source_category_ids": [
+      1923
+    ],
+    "source_product_id": 117799,
     "source_catalog_missing": false
   }
 ]
