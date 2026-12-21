@@ -555,14 +555,14 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%93%d7%a8-%d7%94%d7%a4%d7%a8%d7%a9%d7%aa-%d7%97%d7%9c%d7%94-%d7%93%d7%92%d7%9d-%d7%a2%d7%99%d7%92%d7%95%d7%9c9/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%93%D7%A8-%D7%94%D7%A4%D7%A8%D7%A9%D7%AA-%D7%97%D7%9C%D7%94-%D7%93%D7%92%D7%9D-%D7%A2%D7%99%D7%92%D7%95%D7%9C9/",
     "product_id": "40686",
     "sku": "C2121",
     "name": "סדר הפרשת חלה דגם עיגול",
     "original_price": 4.5,
-    "regular_price": 5,
+    "regular_price": 5.0,
     "price": 6.5,
-    "regular_our_price": 7,
+    "regular_our_price": 7.0,
     "description": "",
     "full_description": "תיאור סדר הפרשת חלה מפואר, עם הטבעה מזהב, עיצוב ייחודי ובלעדי. גודל: 11/16",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_22a80e029aab40eab3eb19c26ab15522mv2-600x600.jpg",
@@ -585,7 +585,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-24T09:29:03.838443",
+    "last_updated": "2026-12-21T17:49:28.561757",
     "source_category_ids": [
       2091
     ],
@@ -2903,7 +2903,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:05.076893",
+    "last_updated": "2026-12-21T17:46:10.564161",
     "source_category_ids": [
       1945
     ],
@@ -4074,7 +4074,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:19:24.162777",
+    "last_updated": "2026-12-21T17:44:33.560191",
     "source_category_ids": [
       1945
     ],
@@ -4347,7 +4347,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:19:24.524643",
+    "last_updated": "2026-12-21T17:44:33.665870",
     "source_category_ids": [
       1923
     ],
@@ -5424,7 +5424,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:38.414593",
+    "last_updated": "2026-12-21T17:46:42.621631",
     "source_category_ids": [
       2074
     ],
@@ -5493,7 +5493,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:55.732308",
+    "last_updated": "2026-12-21T17:46:01.346407",
     "source_category_ids": [
       2053
     ],
@@ -7314,7 +7314,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:58.104055",
+    "last_updated": "2026-12-21T17:47:00.677229",
     "source_category_ids": [
       2208
     ],
@@ -8626,7 +8626,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-29T06:15:32.433250",
+    "last_updated": "2026-12-21T17:51:07.045153",
     "source_category_ids": [
       1958
     ],
@@ -8660,7 +8660,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T22:47:38.743445",
+    "last_updated": "2026-12-21T17:50:19.988024",
     "source_category_ids": [
       2051
     ],
@@ -9065,8 +9065,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -9077,7 +9077,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:26.389313",
+    "last_updated": "2026-12-21T17:47:40.894172",
     "source_category_ids": [
       2269
     ],
@@ -9589,7 +9589,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:46.755814",
+    "last_updated": "2026-12-21T17:46:50.615505",
     "source_category_ids": [
       1907
     ],
@@ -10137,8 +10137,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -10149,7 +10149,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:02:57.628794",
+    "last_updated": "2026-12-21T17:47:14.922561",
     "source_category_ids": [
       2269
     ],
@@ -12812,7 +12812,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T02:55:16.356720",
+    "last_updated": "2026-12-21T17:49:54.607245",
     "source_category_ids": [
       1969
     ],
@@ -13233,7 +13233,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:31.378508",
+    "last_updated": "2026-12-21T17:51:00.724332",
     "source_category_ids": [],
     "source_product_id": 43460,
     "source_catalog_missing": false
@@ -13760,7 +13760,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:03.277609",
+    "last_updated": "2026-12-21T17:48:26.671622",
     "source_category_ids": [
       1991
     ],
@@ -15224,7 +15224,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:31.449962",
+    "last_updated": "2026-12-21T17:51:01.932045",
     "source_category_ids": [
       1955
     ],
@@ -16193,7 +16193,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:35.008883",
+    "last_updated": "2026-12-21T17:45:42.109794",
     "source_category_ids": [
       2051
     ],
@@ -16669,8 +16669,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_709cca249d1a4b2cb97423d6d18fde79mv2.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ספרי קידוש",
+    "parent_category": "ספרי קידוש",
     "child_category": "",
     "categories": [
       "ספרי קידוש"
@@ -16681,7 +16681,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T22:47:34.140260",
+    "last_updated": "2026-12-21T17:50:18.237031",
     "source_category_ids": [
       2018
     ],
@@ -17423,8 +17423,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -17435,7 +17435,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:14.907576",
+    "last_updated": "2026-12-21T17:47:19.372141",
     "source_category_ids": [
       2269
     ],
@@ -17506,7 +17506,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:08:14.769545",
+    "last_updated": "2026-12-21T17:49:35.780365",
     "source_category_ids": [
       2091
     ],
@@ -18206,7 +18206,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-29T06:15:23.001601",
+    "last_updated": "2026-12-21T17:51:03.433586",
     "source_category_ids": [
       1970
     ],
@@ -19625,7 +19625,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:02.780789",
+    "last_updated": "2026-12-21T17:47:04.514267",
     "source_category_ids": [
       1907
     ],
@@ -20167,7 +20167,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:38.414593",
+    "last_updated": "2026-12-21T17:46:42.621631",
     "source_category_ids": [
       2074
     ],
@@ -20382,7 +20382,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:23.692385",
+    "last_updated": "2026-12-21T17:48:37.722249",
     "source_category_ids": [
       2068
     ],
@@ -21610,8 +21610,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -21622,7 +21622,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:26.880529",
+    "last_updated": "2026-12-21T17:47:23.449841",
     "source_category_ids": [
       2269
     ],
@@ -22858,8 +22858,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_92d48b4eb4cf4993816c34a924fd2520mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_b983ca8b3b8040a994b1bd7f39f6f524mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "נ\"ך לתלמידים",
+    "parent_category": "נ\"ך לתלמידים",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -22871,7 +22871,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:53.081547",
+    "last_updated": "2026-12-21T17:47:31.793956",
     "source_category_ids": [
       2269,
       1963
@@ -23250,7 +23250,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:08:00.644695",
+    "last_updated": "2026-12-21T17:49:29.897857",
     "source_category_ids": [
       2177
     ],
@@ -25120,7 +25120,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-30T02:02:01.699680",
+    "last_updated": "2026-12-21T17:51:09.108347",
     "source_category_ids": [
       1949
     ],
@@ -25646,7 +25646,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-30T02:02:05.500132",
+    "last_updated": "2026-12-21T17:51:10.249528",
     "source_category_ids": [
       1949
     ],
@@ -25815,7 +25815,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:40.413442",
+    "last_updated": "2026-12-21T17:48:45.794901",
     "source_category_ids": [
       2068
     ],
@@ -26437,7 +26437,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:36.973619",
+    "last_updated": "2026-12-21T17:45:44.327766",
     "source_category_ids": [
       1992
     ],
@@ -26878,8 +26878,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_0b9c1a6bd7e148bbb093530054b8e34dmv2.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "סדר הנחת תפילין",
+    "parent_category": "סדר הנחת תפילין",
     "child_category": "",
     "categories": [
       "סדר הנחת תפילין"
@@ -26890,7 +26890,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:07:50.608900",
+    "last_updated": "2026-12-21T17:49:24.618950",
     "source_category_ids": [
       2074
     ],
@@ -27926,7 +27926,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:08:28.807469",
+    "last_updated": "2026-12-21T17:49:44.712272",
     "source_category_ids": [
       2091
     ],
@@ -29695,7 +29695,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:08:48.082314",
+    "last_updated": "2026-12-21T17:49:54.240909",
     "source_category_ids": [
       2018
     ],
@@ -31324,7 +31324,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:57.120193",
+    "last_updated": "2026-12-21T17:47:54.105865",
     "source_category_ids": [
       2050
     ],
@@ -31702,7 +31702,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:19.385173",
+    "last_updated": "2026-12-21T17:46:24.427692",
     "source_category_ids": [
       1907
     ],
@@ -31983,7 +31983,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T22:48:09.617730",
+    "last_updated": "2026-12-21T17:50:37.982358",
     "source_category_ids": [
       2052
     ],
@@ -32081,7 +32081,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:08.070615",
+    "last_updated": "2026-12-21T17:45:14.249540",
     "source_category_ids": [
       2021
     ],
@@ -32468,7 +32468,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:52.385200",
+    "last_updated": "2026-12-21T17:48:49.435113",
     "source_category_ids": [
       2068
     ],
@@ -32630,8 +32630,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/6f3116_965aab3d7be9459daf0eb988ab09b0b4mv2.jpeg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/6f3116_2185d42999d3454d9e9d446b349c0b11mv2.jpeg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ט\"ו בשבט",
+    "parent_category": "ט\"ו בשבט",
     "child_category": "",
     "categories": [
       "ט\"ו בשבט"
@@ -32642,7 +32642,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:22.603339",
+    "last_updated": "2026-12-21T17:50:02.060325",
     "source_category_ids": [
       1969
     ],
@@ -33882,7 +33882,8 @@
     "parent_category": "כללי",
     "child_category": "",
     "categories": [
-      "כוסות קידוש"
+      "כוסות קידוש",
+      "מתנות"
     ],
     "tags": [],
     "in_stock": true,
@@ -33892,7 +33893,8 @@
     "attribute_options": {},
     "last_updated": "2026-12-20T04:01:33.625437",
     "source_category_ids": [
-      2245
+      2245,
+      2230
     ],
     "source_product_id": 52756,
     "source_catalog_missing": false
@@ -34295,8 +34297,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a2757f5f5ba54147a8009b83f335102fmv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_f817937d704e42138c4751d03c804c62mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "נ\"ך לתלמידים",
+    "parent_category": "נ\"ך לתלמידים",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -34308,7 +34310,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:35.159560",
+    "last_updated": "2026-12-21T17:47:36.275025",
     "source_category_ids": [
       2269,
       1963
@@ -34591,7 +34593,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T22:47:52.793047",
+    "last_updated": "2026-12-21T17:50:28.978077",
     "source_category_ids": [
       1958
     ],
@@ -35067,7 +35069,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:14.639671",
+    "last_updated": "2026-12-21T17:49:13.719528",
     "source_category_ids": [
       2020
     ],
@@ -35334,7 +35336,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:14.088118",
+    "last_updated": "2026-12-21T17:49:07.931505",
     "source_category_ids": [
       2020
     ],
@@ -37758,7 +37760,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:42.936735",
+    "last_updated": "2026-12-21T17:46:46.956989",
     "source_category_ids": [
       1924
     ],
@@ -38073,7 +38075,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:18.589814",
+    "last_updated": "2026-12-21T17:49:35.505173",
     "source_category_ids": [
       2091
     ],
@@ -38676,8 +38678,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -38688,7 +38690,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:30.484923",
+    "last_updated": "2026-12-21T17:47:18.524220",
     "source_category_ids": [
       2269
     ],
@@ -38996,7 +38998,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:55.574846",
+    "last_updated": "2026-12-21T17:46:01.051755",
     "source_category_ids": [
       1907
     ],
@@ -41030,7 +41032,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-29T06:15:08.347588",
+    "last_updated": "2026-12-21T17:50:59.771408",
     "source_category_ids": [
       1934
     ],
@@ -42183,7 +42185,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:01.012845",
+    "last_updated": "2026-12-21T17:48:25.083262",
     "source_category_ids": [
       1991
     ],
@@ -43338,7 +43340,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:23.255019",
+    "last_updated": "2026-12-21T17:46:28.383084",
     "source_category_ids": [
       2023
     ],
@@ -43441,7 +43443,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:05.859241",
+    "last_updated": "2026-12-21T17:48:14.690237",
     "source_category_ids": [
       1960
     ],
@@ -43640,8 +43642,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -43652,7 +43654,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:17.319812",
+    "last_updated": "2026-12-21T17:47:20.153230",
     "source_category_ids": [
       2269
     ],
@@ -44763,8 +44765,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_54d2b9160a5343288f23034de91e62eamv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -44775,7 +44777,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:31.421226",
+    "last_updated": "2026-12-21T17:47:21.234432",
     "source_category_ids": [
       2269
     ],
@@ -45361,7 +45363,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:33.258574",
+    "last_updated": "2026-12-21T17:47:25.419901",
     "source_category_ids": [
       2269,
       1973
@@ -46353,7 +46355,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:11.941684",
+    "last_updated": "2026-12-21T17:47:13.051586",
     "source_category_ids": [
       1995
     ],
@@ -46775,7 +46777,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:07:06.734200",
+    "last_updated": "2026-12-21T17:49:01.562062",
     "source_category_ids": [
       1991
     ],
@@ -47082,7 +47084,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:38.506028",
+    "last_updated": "2026-12-21T17:47:46.101383",
     "source_category_ids": [
       1934
     ],
@@ -47816,7 +47818,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:32.176662",
+    "last_updated": "2026-12-21T17:51:08.898696",
     "source_category_ids": [
       1949
     ],
@@ -51672,7 +51674,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:52.218971",
+    "last_updated": "2026-12-21T17:46:54.757167",
     "source_category_ids": [
       1995
     ],
@@ -54871,8 +54873,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -54883,7 +54885,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:45.729570",
+    "last_updated": "2026-12-21T17:47:29.346772",
     "source_category_ids": [
       2269
     ],
@@ -55054,7 +55056,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:03.048660",
+    "last_updated": "2026-12-21T17:47:05.122504",
     "source_category_ids": [
       2177
     ],
@@ -55410,7 +55412,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:46.533971",
+    "last_updated": "2026-12-21T17:45:52.905325",
     "source_category_ids": [
       1944
     ],
@@ -55653,7 +55655,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:05:20.795127",
+    "last_updated": "2026-12-21T17:48:06.016634",
     "source_category_ids": [
       2050
     ],
@@ -56109,7 +56111,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:08.150073",
+    "last_updated": "2026-12-21T17:47:09.276022",
     "source_category_ids": [
       1965
     ],
@@ -57841,7 +57843,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:28.638492",
+    "last_updated": "2026-12-21T17:47:42.681708",
     "source_category_ids": [
       1958
     ],
@@ -57945,7 +57947,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:00.158324",
+    "last_updated": "2026-12-21T17:47:33.549374",
     "source_category_ids": [
       2269,
       1963
@@ -58072,8 +58074,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -58084,7 +58086,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:21.424716",
+    "last_updated": "2026-12-21T17:47:40.186243",
     "source_category_ids": [
       2269
     ],
@@ -58110,6 +58112,7 @@
     "parent_category": "פמוטים לשבת",
     "child_category": "",
     "categories": [
+      "מתנות",
       "פמוטים לשבת"
     ],
     "tags": [],
@@ -58120,6 +58123,7 @@
     "attribute_options": {},
     "last_updated": "2026-11-17T21:41:30.779889",
     "source_category_ids": [
+      2230,
       2071
     ],
     "source_product_id": 53045,
@@ -58771,8 +58775,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/6f3116_8b43ac803bc246e78652a115addbd200mv2.webp",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/6f3116_d61448f55dea4a87b843fac2a401855cmv2.webp"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ט\"ו בשבט",
+    "parent_category": "ט\"ו בשבט",
     "child_category": "",
     "categories": [
       "ט\"ו בשבט"
@@ -58783,7 +58787,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T13:08:46.425901",
+    "last_updated": "2026-12-21T17:49:56.644345",
     "source_category_ids": [
       1969
     ],
@@ -59823,7 +59827,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T22:47:55.118063",
+    "last_updated": "2026-12-21T17:50:29.408753",
     "source_category_ids": [
       1958
     ],
@@ -60230,8 +60234,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -60242,7 +60246,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:19.744876",
+    "last_updated": "2026-12-21T17:47:20.486601",
     "source_category_ids": [
       2269
     ],
@@ -60334,8 +60338,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -60346,7 +60350,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:43.100038",
+    "last_updated": "2026-12-21T17:47:28.011347",
     "source_category_ids": [
       2269
     ],
@@ -60509,6 +60513,7 @@
     "child_category": "",
     "categories": [
       "בטון",
+      "מתנות",
       "פמוטים לשבת"
     ],
     "tags": [],
@@ -60520,6 +60525,7 @@
     "last_updated": "2026-12-19T19:41:46.869974",
     "source_category_ids": [
       2168,
+      2230,
       2071
     ],
     "source_product_id": 52704,
@@ -60552,7 +60558,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:46.755814",
+    "last_updated": "2026-12-21T17:46:50.615505",
     "source_category_ids": [
       1907
     ],
@@ -61281,7 +61287,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:19:46.273539",
+    "last_updated": "2026-12-21T17:51:10.829007",
     "source_category_ids": [
       1917
     ],
@@ -65657,7 +65663,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:35.769779",
+    "last_updated": "2026-12-21T17:47:40.315383",
     "source_category_ids": [
       1916
     ],
@@ -66807,7 +66813,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:23.255019",
+    "last_updated": "2026-12-21T17:46:28.383084",
     "source_category_ids": [
       2023
     ],
@@ -67051,7 +67057,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:07:21.116891",
+    "last_updated": "2026-12-21T17:49:12.182990",
     "source_category_ids": [
       2020
     ],
@@ -67396,7 +67402,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-29T06:14:56.489600",
+    "last_updated": "2026-12-21T17:50:55.193840",
     "source_category_ids": [
       1970
     ],
@@ -69115,7 +69121,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:05:01.665355",
+    "last_updated": "2026-12-21T17:47:56.169253",
     "source_category_ids": [
       2050
     ],
@@ -69601,7 +69607,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-29T06:15:30.194662",
+    "last_updated": "2026-12-21T17:51:06.714411",
     "source_category_ids": [],
     "source_product_id": 47350,
     "source_catalog_missing": false
@@ -70066,8 +70072,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_9545e51584194b2eb35cc745d1459e68mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_eae2582cc78f4e1cb6be047c258a1271mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "נ\"ך לתלמידים",
+    "parent_category": "נ\"ך לתלמידים",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -70079,7 +70085,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:14.528415",
+    "last_updated": "2026-12-21T17:47:37.188204",
     "source_category_ids": [
       2269,
       1963
@@ -70539,7 +70545,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:16.547309",
+    "last_updated": "2026-12-21T17:49:16.618336",
     "source_category_ids": [
       2091
     ],
@@ -70740,12 +70746,12 @@
       "תהילים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:14.032902",
+    "last_updated": "2026-12-21T17:46:17.431613",
     "source_category_ids": [
       1924
     ],
@@ -72006,8 +72012,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_63ac76a1098b494ebbfed00342c2263amv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_e1b116033dec48029e2d6e2a09d3124cmv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "תהילים",
+    "parent_category": "תהילים",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -72020,7 +72026,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:16.829473",
+    "last_updated": "2026-12-21T17:47:38.350142",
     "source_category_ids": [
       2269,
       1963,
@@ -72412,7 +72418,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:11.055572",
+    "last_updated": "2026-12-21T17:48:42.387597",
     "source_category_ids": [
       2068
     ],
@@ -73574,7 +73580,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:07:13.849363",
+    "last_updated": "2026-12-21T17:49:09.313881",
     "source_category_ids": [
       2020
     ],
@@ -73608,7 +73614,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:58.104055",
+    "last_updated": "2026-12-21T17:47:00.677229",
     "source_category_ids": [
       2208
     ],
@@ -73677,7 +73683,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:03.048660",
+    "last_updated": "2026-12-21T17:47:05.122504",
     "source_category_ids": [
       2177
     ],
@@ -73713,7 +73719,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:05:23.074774",
+    "last_updated": "2026-12-21T17:48:06.464954",
     "source_category_ids": [
       2050
     ],
@@ -74428,7 +74434,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:03:01.153009",
+    "last_updated": "2026-12-21T17:50:16.139469",
     "source_category_ids": [
       2058
     ],
@@ -74530,7 +74536,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-20T17:05:26.015160",
+    "last_updated": "2026-12-21T17:47:50.673299",
     "source_category_ids": [
       2079
     ],
@@ -75302,7 +75308,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:12.141255",
+    "last_updated": "2026-12-21T17:45:18.392210",
     "source_category_ids": [
       1945
     ],
@@ -76152,8 +76158,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_c92fbf1707124a8eb69fa15501e2707dmv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_b24aefbd437b45a2b77c29de90a5bebcmv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -76165,7 +76171,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:12.202419",
+    "last_updated": "2026-12-21T17:47:36.597593",
     "source_category_ids": [
       2269,
       1963
@@ -76485,7 +76491,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:28.234412",
+    "last_updated": "2026-12-21T17:46:33.114196",
     "source_category_ids": [
       2023
     ],
@@ -80392,7 +80398,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:19:33.861619",
+    "last_updated": "2026-12-21T17:44:42.315576",
     "source_category_ids": [
       2060
     ],
@@ -81289,7 +81295,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T22:47:57.716486",
+    "last_updated": "2026-12-21T17:50:30.758676",
     "source_category_ids": [
       2052
     ],
@@ -81531,7 +81537,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:11.616261",
+    "last_updated": "2026-12-21T17:48:47.221692",
     "source_category_ids": [
       2068
     ],
@@ -82783,7 +82789,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:48.822271",
+    "last_updated": "2026-12-21T17:46:51.539839",
     "source_category_ids": [
       2052
     ],
@@ -82959,7 +82965,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:20:42.038838",
+    "last_updated": "2026-12-21T17:50:31.388750",
     "source_category_ids": [
       2052
     ],
@@ -83575,7 +83581,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:11.615157",
+    "last_updated": "2026-12-21T17:47:12.606019",
     "source_category_ids": [
       1907
     ],
@@ -83680,7 +83686,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:08:24.337528",
+    "last_updated": "2026-12-21T17:49:39.905789",
     "source_category_ids": [
       2091
     ],
@@ -84030,7 +84036,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:08:52.322788",
+    "last_updated": "2026-12-21T17:48:22.740336",
     "source_category_ids": [
       2058
     ],
@@ -85615,7 +85621,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:14.502236",
+    "last_updated": "2026-12-21T17:48:35.403470",
     "source_category_ids": [
       2020
     ],
@@ -87057,8 +87063,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_4968b99bec7e4cdcb3248e92870dab11mv2.webp"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -87069,7 +87075,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:07.308012",
+    "last_updated": "2026-12-21T17:47:17.275972",
     "source_category_ids": [
       2269
     ],
@@ -87973,7 +87979,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-11T00:37:43.622114",
+    "last_updated": "2026-12-21T17:48:59.143882",
     "source_category_ids": [
       2068
     ],
@@ -89674,7 +89680,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:25.790021",
+    "last_updated": "2026-12-21T17:45:33.293471",
     "source_category_ids": [
       2277
     ],
@@ -90437,8 +90443,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_54d2b9160a5343288f23034de91e62eamv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -90449,7 +90455,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:02:55.330757",
+    "last_updated": "2026-12-21T17:47:14.860624",
     "source_category_ids": [
       2269
     ],
@@ -91048,7 +91054,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:05:11.180208",
+    "last_updated": "2026-12-21T17:48:00.773905",
     "source_category_ids": [
       2050
     ],
@@ -91955,7 +91961,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:05.511566",
+    "last_updated": "2026-12-21T17:48:12.583404",
     "source_category_ids": [
       1960
     ],
@@ -93418,7 +93424,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:07:09.188223",
+    "last_updated": "2026-12-21T17:49:03.498636",
     "source_category_ids": [
       2020
     ],
@@ -93830,7 +93836,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T22:47:45.672220",
+    "last_updated": "2026-12-21T17:50:24.442561",
     "source_category_ids": [
       2051
     ],
@@ -95788,6 +95794,7 @@
     "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
+      "מתנות",
       "נ\"ך מפורש"
     ],
     "tags": [],
@@ -95798,6 +95805,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T23:21:09.981753",
     "source_category_ids": [
+      2230,
       1916
     ],
     "source_product_id": 40943,
@@ -95934,7 +95942,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:07.727951",
+    "last_updated": "2026-12-21T17:47:09.231481",
     "source_category_ids": [
       1945
     ],
@@ -96071,7 +96079,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:07:38.814094",
+    "last_updated": "2026-12-21T17:49:18.843860",
     "source_category_ids": [
       2074
     ],
@@ -96520,7 +96528,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:08.063071",
+    "last_updated": "2026-12-21T17:48:28.649432",
     "source_category_ids": [
       1992
     ],
@@ -97333,19 +97341,19 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/6f3116_7ce57d84da9542e1bedb2a7324e8bee1mv2.jpeg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/6f3116_7c03638c3a454ab88ee0f4e6d85d7de4mv2.jpeg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ט\"ו בשבט",
+    "parent_category": "ט\"ו בשבט",
     "child_category": "",
     "categories": [
       "ט\"ו בשבט"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T13:08:53.727992",
+    "last_updated": "2026-12-21T17:50:01.648934",
     "source_category_ids": [
       1969
     ],
@@ -97693,7 +97701,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:19.019834",
+    "last_updated": "2026-12-21T17:48:35.620477",
     "source_category_ids": [
       2068
     ],
@@ -99181,7 +99189,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:07.631287",
+    "last_updated": "2026-12-21T17:48:24.854506",
     "source_category_ids": [
       1991
     ],
@@ -99993,7 +100001,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:36:41.998711",
+    "last_updated": "2026-12-21T17:50:10.517988",
     "source_category_ids": [
       1958,
       1944
@@ -101379,7 +101387,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:11.247949",
+    "last_updated": "2026-12-21T17:48:43.669066",
     "source_category_ids": [
       2023
     ],
@@ -102105,7 +102113,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:05:50.962340",
+    "last_updated": "2026-12-21T17:48:18.452689",
     "source_category_ids": [
       1965
     ],
@@ -103042,7 +103050,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:31.858803",
+    "last_updated": "2026-12-21T17:51:02.616627",
     "source_category_ids": [
       1955
     ],
@@ -103378,8 +103386,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_fa5debcb59514930b974bc9c76d7d2c1mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_4c2933ea79174ae68949b175439582e9mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "נ\"ך לתלמידים",
+    "parent_category": "נ\"ך לתלמידים",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -103391,7 +103399,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:34.782803",
+    "last_updated": "2026-12-21T17:47:34.481974",
     "source_category_ids": [
       2269,
       1963
@@ -103762,7 +103770,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:21.611569",
+    "last_updated": "2026-12-21T17:49:52.500975",
     "source_category_ids": [
       2018
     ],
@@ -108035,8 +108043,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_92bf9de98446462b9c9b7c06eba70f7fmv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -108047,7 +108055,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:02.653589",
+    "last_updated": "2026-12-21T17:47:16.660435",
     "source_category_ids": [
       2269
     ],
@@ -108208,8 +108216,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_f58bec9d94054e51878a326b1412b5c7mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -108220,7 +108228,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:24.497986",
+    "last_updated": "2026-12-21T17:47:23.347046",
     "source_category_ids": [
       2269
     ],
@@ -108551,8 +108559,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_2cd61c79955c4bd9ab6bf791a24a27a4mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_687b8d93b217450dbaf8fbcdcc1a62d3mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "נ\"ך לתלמידים",
+    "parent_category": "נ\"ך לתלמידים",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -108564,7 +108572,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:07.361819",
+    "last_updated": "2026-12-21T17:47:35.715269",
     "source_category_ids": [
       2269,
       1963
@@ -109524,8 +109532,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/6f3116_8b43ac803bc246e78652a115addbd200mv2.webp",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/6f3116_d61448f55dea4a87b843fac2a401855cmv2.webp"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ט\"ו בשבט",
+    "parent_category": "ט\"ו בשבט",
     "child_category": "",
     "categories": [
       "ט\"ו בשבט"
@@ -109536,7 +109544,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T13:08:48.847035",
+    "last_updated": "2026-12-21T17:49:57.615534",
     "source_category_ids": [
       1969
     ],
@@ -110157,7 +110165,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:05.429890",
+    "last_updated": "2026-12-21T17:48:12.230977",
     "source_category_ids": [
       1960
     ],
@@ -111875,7 +111883,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:46.106916",
+    "last_updated": "2026-12-21T17:45:52.751129",
     "source_category_ids": [
       1995
     ],
@@ -112362,7 +112370,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:32.686509",
+    "last_updated": "2026-12-21T17:51:11.992465",
     "source_category_ids": [
       1983,
       1922
@@ -113344,7 +113352,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:46.533971",
+    "last_updated": "2026-12-21T17:45:52.905325",
     "source_category_ids": [
       1944
     ],
@@ -113580,7 +113588,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:29.259834",
+    "last_updated": "2026-12-21T17:51:00.150224",
     "source_category_ids": [],
     "source_product_id": 43461,
     "source_catalog_missing": false
@@ -114834,7 +114842,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:11.906344",
+    "last_updated": "2026-12-21T17:48:52.498511",
     "source_category_ids": [
       2068
     ],
@@ -115467,7 +115475,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:05.641662",
+    "last_updated": "2026-12-21T17:48:14.056035",
     "source_category_ids": [
       1960
     ],
@@ -115638,7 +115646,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T22:47:48.244951",
+    "last_updated": "2026-12-21T17:50:23.703384",
     "source_category_ids": [
       2051
     ],
@@ -120873,7 +120881,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:19:24.162777",
+    "last_updated": "2026-12-21T17:44:33.560191",
     "source_category_ids": [
       1945
     ],
@@ -121110,7 +121118,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:05:48.314809",
+    "last_updated": "2026-12-21T17:48:17.953772",
     "source_category_ids": [
       1934
     ],
@@ -121760,7 +121768,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T02:55:18.913029",
+    "last_updated": "2026-12-21T17:49:56.012589",
     "source_category_ids": [
       2020
     ],
@@ -123768,7 +123776,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:19.546137",
+    "last_updated": "2026-12-21T17:49:45.358937",
     "source_category_ids": [
       2091
     ],
@@ -124710,7 +124718,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:53.600001",
+    "last_updated": "2026-12-21T17:46:55.890809",
     "source_category_ids": [
       1924
     ],
@@ -125653,7 +125661,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:00.506789",
+    "last_updated": "2026-12-21T17:46:05.945596",
     "source_category_ids": [
       2260
     ],
@@ -126014,7 +126022,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:07:16.492224",
+    "last_updated": "2026-12-21T17:49:11.592108",
     "source_category_ids": [
       2020
     ],
@@ -126296,7 +126304,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:03.078013",
+    "last_updated": "2026-12-21T17:47:04.760623",
     "source_category_ids": [
       1949
     ],
@@ -126364,7 +126372,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:05.781403",
+    "last_updated": "2026-12-21T17:48:14.356242",
     "source_category_ids": [
       1960
     ],
@@ -126742,7 +126750,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:00.622333",
+    "last_updated": "2026-12-21T17:46:06.134414",
     "source_category_ids": [
       1995
     ],
@@ -127302,7 +127310,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:06.051396",
+    "last_updated": "2026-12-21T17:48:15.713885",
     "source_category_ids": [
       1960
     ],
@@ -128967,7 +128975,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:04.724663",
+    "last_updated": "2026-12-21T17:46:09.737494",
     "source_category_ids": [
       1995
     ],
@@ -129663,7 +129671,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-30T02:01:55.218546",
+    "last_updated": "2026-12-21T17:51:08.512349",
     "source_category_ids": [
       1949
     ],
@@ -129765,7 +129773,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:07.426215",
+    "last_updated": "2026-12-21T17:47:08.684074",
     "source_category_ids": [
       1923
     ],
@@ -133435,8 +133443,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "מגילות",
-    "parent_category": "מגילות",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מגילות",
@@ -133448,7 +133456,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:33.445557",
+    "last_updated": "2026-12-21T17:47:25.780544",
     "source_category_ids": [
       1914,
       2269
@@ -133974,7 +133982,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:11.615157",
+    "last_updated": "2026-12-21T17:47:12.606019",
     "source_category_ids": [
       1907
     ],
@@ -134759,7 +134767,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:08.150073",
+    "last_updated": "2026-12-21T17:47:09.276022",
     "source_category_ids": [
       1965
     ],
@@ -136211,7 +136219,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:22:32.342070",
+    "last_updated": "2026-12-21T17:48:16.185495",
     "source_category_ids": [
       1983
     ],
@@ -137336,7 +137344,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:25:56.963085",
+    "last_updated": "2026-12-21T17:48:22.678601",
     "source_category_ids": [
       1995
     ],
@@ -138259,8 +138267,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_92d48b4eb4cf4993816c34a924fd2520mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_b983ca8b3b8040a994b1bd7f39f6f524mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "נ\"ך לתלמידים",
+    "parent_category": "נ\"ך לתלמידים",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -138272,7 +138280,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:19.135239",
+    "last_updated": "2026-12-21T17:47:38.410289",
     "source_category_ids": [
       2269,
       1963
@@ -139065,7 +139073,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:21.292739",
+    "last_updated": "2026-12-21T17:48:37.620705",
     "source_category_ids": [
       2068
     ],
@@ -144111,7 +144119,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:24.102539",
+    "last_updated": "2026-12-21T17:50:20.932577",
     "source_category_ids": [
       2051
     ],
@@ -144977,7 +144985,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:36:37.657716",
+    "last_updated": "2026-12-21T17:48:26.757803",
     "source_category_ids": [
       1995
     ],
@@ -147108,7 +147116,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:05:46.024444",
+    "last_updated": "2026-12-21T17:48:17.525589",
     "source_category_ids": [],
     "source_product_id": 45164,
     "source_catalog_missing": false
@@ -147348,7 +147356,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:19.496257",
+    "last_updated": "2026-12-21T17:46:24.351618",
     "source_category_ids": [
       2225
     ],
@@ -147610,8 +147618,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -147622,7 +147630,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:48.311841",
+    "last_updated": "2026-12-21T17:47:29.631499",
     "source_category_ids": [
       2269
     ],
@@ -148845,7 +148853,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:32.052536",
+    "last_updated": "2026-12-21T17:51:04.632921",
     "source_category_ids": [
       1939
     ],
@@ -149234,7 +149242,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-19T14:04:42.487370",
+    "last_updated": "2026-12-21T17:49:33.184752",
     "source_category_ids": [
       2091
     ],
@@ -149440,7 +149448,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:28.698472",
+    "last_updated": "2026-12-21T17:50:56.145263",
     "source_category_ids": [
       1965
     ],
@@ -150349,7 +150357,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:07:23.191727",
+    "last_updated": "2026-12-21T17:49:13.360968",
     "source_category_ids": [
       2020
     ],
@@ -150553,7 +150561,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:55.732308",
+    "last_updated": "2026-12-21T17:46:01.346407",
     "source_category_ids": [
       2053
     ],
@@ -151630,8 +151638,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_54d2b9160a5343288f23034de91e62eamv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -151642,7 +151650,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:30.389246",
+    "last_updated": "2026-12-21T17:47:15.191804",
     "source_category_ids": [
       2269
     ],
@@ -152096,7 +152104,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:05.076893",
+    "last_updated": "2026-12-21T17:46:10.564161",
     "source_category_ids": [
       1945
     ],
@@ -152718,7 +152726,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:19.496257",
+    "last_updated": "2026-12-21T17:46:24.351618",
     "source_category_ids": [
       2225
     ],
@@ -155005,7 +155013,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:05.412630",
+    "last_updated": "2026-12-21T17:46:11.313592",
     "source_category_ids": [
       2023
     ],
@@ -155779,7 +155787,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:46.566946",
+    "last_updated": "2026-12-21T17:47:50.635263",
     "source_category_ids": [
       2081
     ],
@@ -156124,7 +156132,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:23.607520",
+    "last_updated": "2026-12-21T17:46:28.410775",
     "source_category_ids": [
       1945
     ],
@@ -156332,7 +156340,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:55.574846",
+    "last_updated": "2026-12-21T17:46:01.051755",
     "source_category_ids": [
       1907
     ],
@@ -156779,7 +156787,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-29T06:14:58.896551",
+    "last_updated": "2026-12-21T17:50:55.879543",
     "source_category_ids": [
       1934
     ],
@@ -157268,7 +157276,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-29T06:15:25.378068",
+    "last_updated": "2026-12-21T17:51:03.819549",
     "source_category_ids": [
       1939
     ],
@@ -157597,8 +157605,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -157609,7 +157617,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:33.750130",
+    "last_updated": "2026-12-21T17:47:27.700370",
     "source_category_ids": [
       2269
     ],
@@ -157643,7 +157651,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:35.008883",
+    "last_updated": "2026-12-21T17:45:42.109794",
     "source_category_ids": [
       2051
     ],
@@ -159162,7 +159170,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:28.126360",
+    "last_updated": "2026-12-21T17:46:33.060904",
     "source_category_ids": [
       1995
     ],
@@ -159868,7 +159876,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:26.883153",
+    "last_updated": "2026-12-21T17:50:37.434700",
     "source_category_ids": [
       2052
     ],
@@ -160392,7 +160400,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T22:47:50.533821",
+    "last_updated": "2026-12-21T17:50:24.988551",
     "source_category_ids": [
       1958,
       2180
@@ -160427,7 +160435,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:11.128670",
+    "last_updated": "2026-12-21T17:48:42.386956",
     "source_category_ids": [
       2068
     ],
@@ -160916,7 +160924,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-30T02:02:08.253166",
+    "last_updated": "2026-12-21T17:51:11.267916",
     "source_category_ids": [
       1983
     ],
@@ -161162,7 +161170,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:23.607520",
+    "last_updated": "2026-12-21T17:46:28.410775",
     "source_category_ids": [
       1945
     ],
@@ -162770,8 +162778,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_85a817829ecb4dd2af7474f1c758a04fmv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_d62b8f6984ae49b28a02c6d6690eda10mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "נ\"ך לתלמידים",
+    "parent_category": "נ\"ך לתלמידים",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -162783,7 +162791,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:57.703144",
+    "last_updated": "2026-12-21T17:47:32.617255",
     "source_category_ids": [
       2269,
       1963
@@ -162992,7 +163000,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:28.234412",
+    "last_updated": "2026-12-21T17:46:33.114196",
     "source_category_ids": [
       2023
     ],
@@ -163129,7 +163137,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:08:04.870808",
+    "last_updated": "2026-12-21T17:49:31.751429",
     "source_category_ids": [
       2091
     ],
@@ -163423,8 +163431,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/uc1384.jpg"
     ],
-    "category": "סידורים לבת ישראל",
-    "parent_category": "סידורים לבת ישראל",
+    "category": "סידורים מבוארים",
+    "parent_category": "סידורים מבוארים",
     "child_category": "",
     "categories": [
       "סידורים לבת ישראל",
@@ -163436,7 +163444,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:58.388357",
+    "last_updated": "2026-12-21T17:47:00.847782",
     "source_category_ids": [
       1995,
       1945
@@ -164748,7 +164756,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:12.732888",
+    "last_updated": "2026-12-21T17:48:54.245219",
     "source_category_ids": [
       2068
     ],
@@ -164782,7 +164790,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:42.970585",
+    "last_updated": "2026-12-21T17:46:46.725059",
     "source_category_ids": [
       2092
     ],
@@ -166260,8 +166268,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_92d48b4eb4cf4993816c34a924fd2520mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_b983ca8b3b8040a994b1bd7f39f6f524mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "נ\"ך לתלמידים",
+    "parent_category": "נ\"ך לתלמידים",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -166273,7 +166281,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:34.277988",
+    "last_updated": "2026-12-21T17:47:32.492685",
     "source_category_ids": [
       2269,
       1963
@@ -167397,7 +167405,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:08:10.050513",
+    "last_updated": "2026-12-21T17:49:35.015493",
     "source_category_ids": [
       2091
     ],
@@ -170272,7 +170280,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:05:18.514064",
+    "last_updated": "2026-12-21T17:48:05.050206",
     "source_category_ids": [
       2050
     ],
@@ -170887,8 +170895,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -170899,7 +170907,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:04.994433",
+    "last_updated": "2026-12-21T17:47:16.969769",
     "source_category_ids": [
       2269
     ],
@@ -171075,7 +171083,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:54.469592",
+    "last_updated": "2026-12-21T17:47:53.070270",
     "source_category_ids": [
       1987,
       1934
@@ -171281,7 +171289,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:08:45.666949",
+    "last_updated": "2026-12-21T17:49:52.944321",
     "source_category_ids": [
       2018
     ],
@@ -171353,7 +171361,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:02.780789",
+    "last_updated": "2026-12-21T17:47:04.514267",
     "source_category_ids": [
       1907
     ],
@@ -171490,7 +171498,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T22:48:04.957292",
+    "last_updated": "2026-12-21T17:50:37.021952",
     "source_category_ids": [
       2052
     ],
@@ -172259,7 +172267,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:05.927810",
+    "last_updated": "2026-12-21T17:48:16.841845",
     "source_category_ids": [
       1958
     ],
@@ -177173,8 +177181,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_6b6b0f57196a45dd86016196e8bb27ecmv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_54d2b9160a5343288f23034de91e62eamv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -177185,7 +177193,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:33.648293",
+    "last_updated": "2026-12-21T17:47:27.513465",
     "source_category_ids": [
       2269
     ],
@@ -179447,7 +179455,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:42.970585",
+    "last_updated": "2026-12-21T17:46:46.725059",
     "source_category_ids": [
       2092
     ],
@@ -182437,7 +182445,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:18.110059",
+    "last_updated": "2026-12-21T17:49:29.661503",
     "source_category_ids": [
       2091
     ],
@@ -183391,8 +183399,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1740bd4e6e44d39bce5ec67d60a6373mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -183403,7 +183411,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:09.971614",
+    "last_updated": "2026-12-21T17:47:18.387256",
     "source_category_ids": [
       2269
     ],
@@ -184529,7 +184537,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:31.162683",
+    "last_updated": "2026-12-21T17:51:01.661030",
     "source_category_ids": [
       1919
     ],
@@ -185568,8 +185576,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_44c32d0595eb4cef98816f0f16e83e14mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_171dc29e2c884562808830b82e3bde4fmv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -185580,7 +185588,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:33.153296",
+    "last_updated": "2026-12-21T17:47:25.537078",
     "source_category_ids": [
       2269
     ],
@@ -186186,8 +186194,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_d2286d5ee9194e70b8a5dc90d727ab96mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_54d2b9160a5343288f23034de91e62eamv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -186198,7 +186206,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:29.267502",
+    "last_updated": "2026-12-21T17:47:23.791211",
     "source_category_ids": [
       2269
     ],
@@ -186667,6 +186675,7 @@
     "parent_category": "נטלות",
     "child_category": "",
     "categories": [
+      "מתנות",
       "נטלות"
     ],
     "tags": [],
@@ -186677,6 +186686,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-21T04:25:12.137076",
     "source_category_ids": [
+      2230,
       2017
     ],
     "source_product_id": 52914,
@@ -190108,7 +190118,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:26.307505",
+    "last_updated": "2026-12-21T17:48:35.773332",
     "source_category_ids": [
       2068
     ],
@@ -190142,7 +190152,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:40.434935",
+    "last_updated": "2026-12-21T17:48:06.789004",
     "source_category_ids": [
       2050
     ],
@@ -190253,7 +190263,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:38.972250",
+    "last_updated": "2026-12-21T17:47:58.363871",
     "source_category_ids": [
       2050
     ],
@@ -190827,8 +190837,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_6dfe4f5e71a846a18b2e5e223eefdd07mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "נ\"ך לתלמידים",
+    "parent_category": "נ\"ך לתלמידים",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -190840,7 +190850,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:03:50.727329",
+    "last_updated": "2026-12-21T17:47:30.011500",
     "source_category_ids": [
       2269,
       1963
@@ -191494,7 +191504,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:09.793902",
+    "last_updated": "2026-12-21T17:48:30.530046",
     "source_category_ids": [
       2069
     ],
@@ -192528,7 +192538,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-28T22:48:14.096747",
+    "last_updated": "2026-12-21T17:50:08.631602",
     "source_category_ids": [
       2052
     ],
@@ -193597,6 +193607,7 @@
     "parent_category": "פמוטים לשבת",
     "child_category": "",
     "categories": [
+      "מתנות",
       "פמוטים לשבת"
     ],
     "tags": [],
@@ -193607,6 +193618,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-20T23:15:43.151559",
     "source_category_ids": [
+      2230,
       2071
     ],
     "source_product_id": 52884,
@@ -193709,7 +193721,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:07:11.491226",
+    "last_updated": "2026-12-21T17:49:07.513546",
     "source_category_ids": [
       2020
     ],
@@ -195106,7 +195118,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:47.689615",
+    "last_updated": "2026-12-21T17:48:47.285300",
     "source_category_ids": [
       2068
     ],
@@ -195170,7 +195182,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:00.622333",
+    "last_updated": "2026-12-21T17:46:06.134414",
     "source_category_ids": [
       1995
     ],
@@ -195647,7 +195659,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:07:53.294817",
+    "last_updated": "2026-12-21T17:49:26.844061",
     "source_category_ids": [
       1958
     ],
@@ -196588,7 +196600,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:05:29.702749",
+    "last_updated": "2026-12-21T17:48:12.372330",
     "source_category_ids": [
       2050
     ],
@@ -196986,8 +196998,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_e1d32192947c466a82762210638724d4mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_b996c4596d184d92971a0e275fd1661bmv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "נ\"ך לתלמידים",
+    "parent_category": "נ\"ך לתלמידים",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך",
@@ -196999,7 +197011,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:02.467449",
+    "last_updated": "2026-12-21T17:47:34.633621",
     "source_category_ids": [
       2269,
       1963
@@ -197484,7 +197496,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:03.078013",
+    "last_updated": "2026-12-21T17:47:04.760623",
     "source_category_ids": [
       1949
     ],
@@ -197827,7 +197839,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:19:24.524643",
+    "last_updated": "2026-12-21T17:44:33.665870",
     "source_category_ids": [
       1923
     ],
@@ -198283,7 +198295,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:06:59.459332",
+    "last_updated": "2026-12-21T17:48:41.992239",
     "source_category_ids": [
       2068
     ],
@@ -199498,7 +199510,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:22:07.426215",
+    "last_updated": "2026-12-21T17:47:08.684074",
     "source_category_ids": [
       1923
     ],
@@ -200621,7 +200633,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:39.790522",
+    "last_updated": "2026-12-21T17:48:01.090048",
     "source_category_ids": [
       2050
     ],
@@ -202673,7 +202685,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:08:07.463072",
+    "last_updated": "2026-12-21T17:49:32.074383",
     "source_category_ids": [
       2091
     ],
@@ -203124,7 +203136,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:05:15.892342",
+    "last_updated": "2026-12-21T17:48:02.475428",
     "source_category_ids": [
       2050
     ],
@@ -205235,7 +205247,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:05:06.076206",
+    "last_updated": "2026-12-21T17:47:58.684624",
     "source_category_ids": [
       2050
     ],
@@ -206964,7 +206976,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:31.257898",
+    "last_updated": "2026-12-21T17:47:44.285029",
     "source_category_ids": [
       2190,
       1934
@@ -207765,7 +207777,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:21:42.936735",
+    "last_updated": "2026-12-21T17:46:46.956989",
     "source_category_ids": [
       1924
     ],
@@ -207967,7 +207979,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-27T18:04:35.890836",
+    "last_updated": "2026-12-21T17:47:46.027413",
     "source_category_ids": [],
     "source_product_id": 51220,
     "source_catalog_missing": false
@@ -209181,7 +209193,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T04:20:12.141255",
+    "last_updated": "2026-12-21T17:45:18.392210",
     "source_category_ids": [
       1945
     ],
@@ -230855,8 +230867,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/11/מגילת_אסתר_מקרא_מפורש_כריכה_קשה.png"
     ],
-    "category": "מגילת אסתר",
-    "parent_category": "מגילת אסתר",
+    "category": "נ\"ך מפורש",
+    "parent_category": "נ\"ך מפורש",
     "child_category": "",
     "categories": [
       "מגילת אסתר",
@@ -230868,7 +230880,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:32:47.586562",
+    "last_updated": "2026-12-21T17:47:41.912044",
     "source_category_ids": [
       2255,
       1916
@@ -230939,7 +230951,7 @@
         "זהב"
       ]
     },
-    "last_updated": "2026-12-09T13:21:11.037263",
+    "last_updated": "2026-12-21T17:48:04.254042",
     "source_category_ids": [
       2050
     ],
@@ -230973,7 +230985,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:32:48.561193",
+    "last_updated": "2026-12-21T17:48:28.449027",
     "source_category_ids": [
       1951
     ],
@@ -231008,7 +231020,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:13.116116",
+    "last_updated": "2026-12-21T17:49:03.372358",
     "source_category_ids": [
       2020
     ],
@@ -231044,7 +231056,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:13.171675",
+    "last_updated": "2026-12-21T17:49:05.429500",
     "source_category_ids": [
       2020
     ],
@@ -231067,8 +231079,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/11/f0d9ea020b7d50c88ad487096b1b8ac4.jpeg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/11/3a1d9d7da8dcd75eab5a3d34f126e406.jpeg"
     ],
-    "category": "מבצעים לוהטים",
-    "parent_category": "מבצעים לוהטים",
+    "category": "סדר הדלקת נרות חנוכה",
+    "parent_category": "סדר הדלקת נרות חנוכה",
     "child_category": "",
     "categories": [
       "סדר הדלקת נרות חנוכה"
@@ -231079,7 +231091,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:32:49.236526",
+    "last_updated": "2026-12-21T17:49:05.830938",
     "source_category_ids": [
       2020
     ],
@@ -231113,7 +231125,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:13.381936",
+    "last_updated": "2026-12-21T17:49:09.860606",
     "source_category_ids": [
       2170
     ],
@@ -231147,7 +231159,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:25.983233",
+    "last_updated": "2026-12-21T17:50:26.166890",
     "source_category_ids": [
       2180
     ],
@@ -283608,7 +283620,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:32:47.641451",
+    "last_updated": "2026-12-21T17:47:42.535304",
     "source_category_ids": [],
     "source_product_id": 102048,
     "source_catalog_missing": false
@@ -283640,7 +283652,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:52:36.370281",
+    "last_updated": "2026-12-21T17:47:43.767917",
     "source_category_ids": [
       1960
     ],
@@ -283710,7 +283722,7 @@
         "זהב"
       ]
     },
-    "last_updated": "2026-12-09T13:32:47.928198",
+    "last_updated": "2026-12-21T17:48:03.146828",
     "source_category_ids": [
       2050
     ],
@@ -283744,7 +283756,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:32:50.138215",
+    "last_updated": "2026-12-21T17:50:18.883021",
     "source_category_ids": [
       2051
     ],
@@ -283778,7 +283790,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:32:50.313093",
+    "last_updated": "2026-12-21T17:50:58.023799",
     "source_category_ids": [
       1987
     ],
@@ -288616,7 +288628,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:11.323000",
+    "last_updated": "2026-12-21T17:48:45.375176",
     "source_category_ids": [
       2068
     ],
@@ -288640,8 +288652,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/08/bea6a9f0c6ad65b763b71cbfd6938b08.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/08/6d291c6eaa61c9f02f1de31c76df67af.jpg"
     ],
-    "category": "סדר ראש השנה",
-    "parent_category": "סדר ראש השנה",
+    "category": "ימים נוראים",
+    "parent_category": "ימים נוראים",
     "child_category": "",
     "categories": [
       "ימים נוראים",
@@ -288653,7 +288665,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:14.585833",
+    "last_updated": "2026-12-21T17:50:06.124022",
     "source_category_ids": [
       1958,
       2180
@@ -290148,6 +290160,7 @@
     "parent_category": "תהילים",
     "child_category": "",
     "categories": [
+      "מתנות",
       "תהילים"
     ],
     "tags": [],
@@ -290158,6 +290171,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T22:32:39.462850",
     "source_category_ids": [
+      2230,
       1924
     ],
     "source_product_id": 74373,
@@ -319110,7 +319124,7 @@
         "זהב"
       ]
     },
-    "last_updated": "2026-12-10T07:52:40.341141",
+    "last_updated": "2026-12-21T17:48:04.719392",
     "source_category_ids": [
       2050
     ],
@@ -319146,7 +319160,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:12.705860",
+    "last_updated": "2026-12-21T17:49:01.684015",
     "source_category_ids": [
       2020
     ],
@@ -319181,7 +319195,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:13.687449",
+    "last_updated": "2026-12-21T17:49:07.577819",
     "source_category_ids": [
       2020
     ],
@@ -319215,7 +319229,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:25.729323",
+    "last_updated": "2026-12-21T17:50:25.405339",
     "source_category_ids": [
       2180
     ],
@@ -341300,7 +341314,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:06.738688",
+    "last_updated": "2026-12-21T17:47:45.475135",
     "source_category_ids": [
       1987
     ],
@@ -341325,8 +341339,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-01-at-14.50.03-2.jpeg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-01-at-14.50.03.jpeg"
     ],
-    "category": "ספרי קבלה",
-    "parent_category": "ספרי קבלה",
+    "category": "ספרי חסידות שונים",
+    "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
       "מבוא לתורת הקבלה",
@@ -341339,7 +341353,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:07.226339",
+    "last_updated": "2026-12-21T17:51:06.779825",
     "source_category_ids": [
       2009,
       1922,
@@ -342674,7 +342688,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:08.418378",
+    "last_updated": "2026-12-21T17:48:26.982511",
     "source_category_ids": [
       1991
     ],
@@ -356950,6 +356964,7 @@
     "parent_category": "תהילים מעוצבים",
     "child_category": "",
     "categories": [
+      "מתנות",
       "תהילים מעוצבים"
     ],
     "tags": [],
@@ -356960,6 +356975,7 @@
     "attribute_options": {},
     "last_updated": "2026-12-10T22:33:54.459201",
     "source_category_ids": [
+      2230,
       2260
     ],
     "source_product_id": 114650,
@@ -374694,7 +374710,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:06:26.070449",
+    "last_updated": "2026-12-21T17:50:26.876194",
     "source_category_ids": [
       2180
     ],
