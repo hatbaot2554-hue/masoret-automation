@@ -299,14 +299,14 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%9e%d7%a9%d7%a0%d7%99%d7%95%d7%aa-%d7%a9%d7%95%d7%98%d7%a0%d7%a9%d7%98%d7%99%d7%99%d7%9f-%d7%a8%d7%99%d7%99%d7%96%d7%9e%d7%9f-%d7%9e%d7%94%d7%93%d7%95%d7%a8%d7%aa-%d7%9b%d7%99%d7%a1/",
-    "product_id": "",
-    "sku": "70034",
-    "name": "סט משניות שוטנשטיין (רייזמן) מהדורת כיס 63 חוברות – כריכה רכה",
-    "original_price": 1119,
-    "regular_price": 1325,
-    "price": 1287,
-    "regular_our_price": 1524,
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%9E%D7%A9%D7%A0%D7%99%D7%95%D7%AA-%D7%A9%D7%95%D7%98%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F-%D7%A8%D7%99%D7%99%D7%96%D7%9E%D7%9F-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%AA-%D7%9B%D7%99%D7%A1/",
+    "product_id": "43499",
+    "sku": "AR-PHMSET",
+    "name": "סט משניות שוטנשטיין (רייזמן) מהדורת כיס 63 חוברות – כריכה רכה – כולל משלוח",
+    "original_price": 1120.0,
+    "regular_price": 1300.0,
+    "price": 1288,
+    "regular_our_price": 1495,
     "description": "סט משניות שוטנשטיין (רייזמן) המלא – מהדורת כיס (63 חוברות) . כריכה רכה. כולל פירוש הברטנורא וביאור שוטנשטיין הבהיר והמפורסם בלשון ימינו.",
     "full_description": "תיאור משניות בכל מקום ובכל זמן – סט שוטנשטיין מהדורת כיס המהפכה בלימוד המשנה מגיעה לכיס שלכם! סט משניות שוטנשטיין (מהדורת רייזמן) מבית ארטסקרול, מוגש כעת בפורמט כיס נוח וקליל הכולל 63 חוברות בכריכה רכה. הסט מאפשר לכם לנצל כל רגע פנוי בנסיעה, בהמתנה או בהפסקה, ולצלול ללימוד משנה בהיר, מובן ומרתק, עם הביאור שהפך לנכס צאן ברזל בעולם התורה. למה לבחור במהדורה זו? ביאור שוטנשטיין המפורסם: ביאור נפלא, רהוט ושווה לכל נפש בלשון ימינו, המשלב בתוכו את דברי המשנה עצמה להבנה רציפה. פירוש קלאסי: כולל את פירושו היסודי של רבנו עובדיה מברטנורא. העשרה והעמקה: מלווה בסיכומי הלכות, ביאורים נוספים, עיונים ותיקונים לרווחת המעיינים. נוחות מקסימלית: 63 חוברות דקות וקלות משקל, אידיאליות לנשיאה יומיומית. הפכו את לימוד המשנה לחלק בלתי נפרד מסדר יומכם. הזמינו את הסט השלם!",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_b9127583eb3f4c689fb1c0699bed3f51mv2-600x601.webp",
@@ -323,12 +323,12 @@
       "שוטנשטיין"
     ],
     "tags": [],
-    "in_stock": false,
-    "stock_text": "המלאי אזל",
+    "in_stock": true,
+    "stock_text": "",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-24T00:05:20.281792",
+    "last_updated": "2026-12-22T18:59:12.194734",
     "source_category_ids": [
       1950,
       2266,
@@ -738,12 +738,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%a9%d7%a1-%d7%9e%d7%a9%d7%a0%d7%99%d7%95%d7%aa-%d7%a4%d7%95%d7%9e%d7%91%d7%93%d7%99%d7%aa%d7%90-%d7%9b%d7%a8%d7%99%d7%9b%d7%94-%d7%a8%d7%9b%d7%94-63-%d7%97%d7%95%d7%91%d7%a8%d7%95/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A9%D7%A1-%D7%9E%D7%A9%D7%A0%D7%99%D7%95%D7%AA-%D7%A4%D7%95%D7%9E%D7%91%D7%93%D7%99%D7%AA%D7%90-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A8%D7%9B%D7%94-63-%D7%97%D7%95%D7%91%D7%A8%D7%95/",
     "product_id": "43736",
     "sku": "P103",
     "name": "סט ש\"ס משניות פומבדיתא כריכה רכה 63 חוברות",
-    "original_price": 489,
-    "regular_price": 550,
+    "original_price": 489.0,
+    "regular_price": 550.0,
     "price": 563,
     "regular_our_price": 633,
     "description": "סט ש\"ס משניות \"פומבדיתא\" מחולק ל-63 חוברות (כריכה רכה). הביאור הבהיר והאהוב בפורמט מושלם לחלוקה לעילוי נשמה או ללימוד מסכתות בודדות בדרכים.",
@@ -764,7 +764,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-24T10:04:56.288622",
+    "last_updated": "2026-12-22T19:01:37.351647",
     "source_category_ids": [
       1950
     ],
@@ -840,25 +840,25 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%a8%d7%9e%d7%91%d7%9d-%d7%a4%d7%a8%d7%a0%d7%a7%d7%9c-%d7%9e%d7%94%d7%93%d7%95%d7%a8%d7%aa-%d7%99%d7%93-%d7%a9%d7%91%d7%aa%d7%99-%d7%a9%d7%95%d7%9c%d7%97%d7%a0%d7%99-4-%d7%9b%d7%a8/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A8%D7%9E%D7%91%D7%9D-%D7%A4%D7%A8%D7%A0%D7%A7%D7%9C-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%AA-%D7%99%D7%93-%D7%A9%D7%91%D7%AA%D7%99-%D7%A9%D7%95%D7%9C%D7%97%D7%A0%D7%99-4-%D7%9B%D7%A8/",
     "product_id": "40876",
     "sku": "69694",
     "name": "סט רמב\"ם פרנקל מהדורת יד שבתי שולחני (4 כרכים)",
-    "original_price": 315,
-    "regular_price": 345,
+    "original_price": 315.0,
+    "regular_price": 345.0,
     "price": 363,
     "regular_our_price": 397,
-    "description": "",
-    "full_description": "תיאור רמב\"ם בהוצאה המפוארת והנלמדת ביותר – מהדורת שבתי פרנקל במהדורה שולחנית בת 4 כרכים. במהדורת הרמב\"ם של ההוצאה הוגהו לשון הרמב\"ם ונושאי כליו על פי כתבי יד רבים ודפוסים ישנים, כולל תיקון שיבושים של הצנזורה הנוצרית. למהדורה צורפו לראשונה מכתבי יד פירושו של רבינו מנוח, הגהות רבי משה הכהן מלוניל, פירושו של מהר\"י קורקוס והגהות מרבי עקיבא איגר. לוקטו דברי הגר\"א הקשורים לדברי הרמב\"ם. למהדורת הרמב\"ם נוספו כמה מדורים חדשים: מקורות וציונים – ציוני מקורותיו של הרמב\"ם מספרות חז\"ל והגאונים, ציונים לראשונים שדנו בדברי הרמב\"ם, השוואה תמציתית בין שיטות ראשונים אחרים לשיטת הרמב\"ם, וציונים להלכות שהובאו בשולחן ערוך ובפוסקים נוספים; ילקוט שינויי נוסחאות – בדברי הרמב\"ם והראב\"ד מכתבי יד ודפוסים קדומים; ספר הליקוטים – ליקוט מפרשים על הרמב\"ם, בהם כמה מכתבי יד הנדפסים לראשונה. הכרך הראשון יצא לאור בשנת ה'תשל\"ה בירושלים על ספר זמנים, ובראשו נדפסו הסכמותיהם של רבי יעקב ישראל קניבסקי, רבי משה פיינשטיין ורבי שמואל הלוי וואזנר. בשנת ה'תשל\"ז יצא לאור ספר נשים ובו הסכמת רבני הבד\"ץ של העדה החרדית. בשנת ה'תשס\"ה יצא בבני ברק הכרך האחרון בסדרה, ספר אהבה. מהדורה זו היא ללא ספק המהדורה המבוקשת ביותר בהיכלי בתי הכנסת, הישיבות והכוללים. רמבם רמבם רמבם",
-    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_c0a1227f493e431abbdcd4b898950679mv2.png",
+    "description": "רמב״ם פרנקל, מהדורת יד שבתי שולחנית – סט 4 כרכים בכריכה קשה. משנה תורה עם נושאי כליו בנוסח מוגה, ללימוד ולעיון.",
+    "full_description": "תיאור רמב״ם פרנקל – מהדורת יד שבתי שולחנית | 4 כרכים משנה תורה לרמב״ם במהדורת שבתי פרנקל , עם נושאי כליו, בסט שולחני בן ארבעה כרכים . מהדורה ללימוד קבוע, לעיון ולחזרה, המתאימה לספרייה הביתית ולבית המדרש. נוסח מוגה על פי כתבי יד לשון הרמב״ם ומפרשיו הוגהה על פי כתבי יד ודפוסים קדומים , תוך תיקון שיבושי נוסח. עבודת ההדרה זו מסייעת ללומד לעיין בדברי הרמב״ם ובביאורי נושאי כליו מתוך נוסח מתוקן. מהדורה שולחנית נוחה לשימוש הסט מרכז את החיבור בארבעה כרכים בכריכה קשה, בפורמט המתאים להחזקה על שולחן הלימוד ולעיון במהלך לימוד הסוגיות. הוצאה לאור: שבתי פרנקל.",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/0000184-600x601.jpg",
     "images": [
-      "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_c0a1227f493e431abbdcd4b898950679mv2.png",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/0000184.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_2e636b6c1020443296a98709cec1b946mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_cb4fb6fa4a46497b87b5386a8b07c7eemv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_2a54749d8fde4143a826ba74337490d6mv2.jpg"
     ],
-    "category": "רמב\"ם פרנקל",
-    "parent_category": "רמב\"ם פרנקל",
+    "category": "משנה תורה להרמב\"ם",
+    "parent_category": "משנה תורה להרמב\"ם",
     "child_category": "",
     "categories": [
       "משנה תורה להרמב\"ם",
@@ -870,7 +870,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-24T14:51:03.098057",
+    "last_updated": "2026-12-22T19:01:00.339212",
     "source_category_ids": [
       1927,
       1926
@@ -1033,8 +1033,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_cef0af1fc2084409b0c95be7aa9e82ecmv2.jpeg"
     ],
-    "category": "ספרי קבלה",
-    "parent_category": "ספרי קבלה",
+    "category": "ספרי האר\"י",
+    "parent_category": "ספרי האר\"י",
     "child_category": "",
     "categories": [
       "ספרי האר\"י",
@@ -1047,7 +1047,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:17.174824",
+    "last_updated": "2026-12-22T19:00:19.326884",
     "source_category_ids": [
       1957,
       1986,
@@ -1164,18 +1164,19 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%9e%d7%a9%d7%a0%d7%99%d7%95%d7%aa-%d7%a7%d7%94%d7%aa%d7%99-%d7%92%d7%93%d7%95%d7%9c-13-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d-%d7%a2%d7%9d-%d7%91%d7%a8%d7%98%d7%a0%d7%95%d7%a8%d7%909/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%9E%D7%A9%D7%A0%D7%99%D7%95%D7%AA-%D7%A7%D7%94%D7%AA%D7%99-%D7%92%D7%93%D7%95%D7%9C-13-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%A2%D7%9D-%D7%91%D7%A8%D7%98%D7%A0%D7%95%D7%A8%D7%909/",
     "product_id": "42406",
     "sku": "393901",
-    "name": "סט משניות קהתי גדול (13 כרכים) עם ברטנורא",
-    "original_price": 480,
-    "regular_price": 520,
-    "price": 552,
+    "name": "סט משניות קהתי עם ברטנורא – 13 כרכים בפורמט גדול",
+    "original_price": 479.0,
+    "regular_price": 520.0,
+    "price": 551,
     "regular_our_price": 598,
     "description": "",
     "full_description": "תיאור סט משניות קהתי המבואר – י\"ג כרכים בכריכה קשה עם פירוש רבי עובדיה מברטנורא סט משניות קהתי נחשב, ובצדק, לפירוש המומלץ והנפוץ ביותר על שישה סדרי משנה. ייחודו של הפירוש טמון ביכולתו להנגיש את עומק דברי חז\"ל לכל לומד ולומדת, החל מתלמידי חכמים מובהקים ועד לאלו העושים את צעדיהם הראשונים בעולם התורה והמסורת. אודות הפירוש: חיבורו המונומנטלי של הרב פנחס קהתי זצ\"ל, אשר יצא לאור לראשונה כחוברות שבועיות בין השנים תשט\"ו-תשכ\"ד, מציע ביאור בהיר וקל להבנה. הפירוש נכתב בשפה עכשווית, צחה וברורה, המאפשרת הבנה מעמיקה גם למי שאינו מורגל בלשון המקרא והמשנה. כל משנה זוכה לרקע מלא ומקיף על הנושא הנידון, כולל הרחבות מן המקורות התורניים, אך עם זאת, הפירוש שומר על תמציתיות המאפשרת לימוד רציף ושוטף. הביאור נסמך על עמודי התווך של פרשנות המשנה המסורתית, ובראשם פירושי הרמב\"ם ורבינו עובדיה מברטנורא. יכולתו הנדירה של הרב קהתי לשלב בין התמצאות רחבה במקורות לבין כושר הסברה יוצא דופן, הולידה את אחד מחיבורי הפרשנות המצליחים והנמכרים ביותר בכל הזמנים. לצד פירוש קהתי, המהדורה כוללת את פירושו הקלאסי של רבי עובדיה מברטנורא, המודפס בכתב רש\"י. הסכמות וגדולי ישראל: סדרת הספרים זכתה להסכמתו החמה של הרב הראשי לישראל דאז, הרב איסר יהודה אונטרמן זצ\"ל. בספר \"סידנא בבא סאלי\" (חלק א', עמודים רי\"ד-רט\"ו) מסופר כי גם המקובל האלוקי, הבבא סאלי זיע\"א, קבע את לימודו בסט משניות זה. על המחבר, הרב פנחס קהתי זצ\"ל: הרב פנחס קהתי (במקור גכטמן) נולד בפולין. לאחר ששרד את השואה, בה נספו הוריו והורי רעייתו רחל, עלה לארץ ישראל ושינה את שם משפחתו ל'קהתי' לזכר אביו, קהת בן שאול. לפרנסתו עבד כפקיד בנק ואף פעל כרכז נוער, אך ייעודו היה הפצת תורה ברבים. מתוך זיהוי הצורך בפירוש למשנה שיהיה בהיר ונגיש לכלל הציבור, נטל על עצמו את המשימה הכבירה לחבר ביאור מקיף לשישה סדרי משנה. הרב קהתי נפטר בליל ראש חודש טבת, נר שישי של חנוכה, בשנת ה'תשל\"ז (21 בדצמבר 1976). מפרט טכני: הסט כולל: 13 כרכים מהודרים. כריכה: קשה ועמידה. מידות: 23.5×15.5 ס\"מ. משקל כולל: 9.9 ק\"ג.",
-    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_85aad28b15054248988fd456e37de373mv2.png",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/3210396-4-600x400.jpg",
     "images": [
+      "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/3210396-4.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_85aad28b15054248988fd456e37de373mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_5b23b7ec813a4ad99381aeb2fa4ae7a4mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_07d8da20e50546e8960844bc039c9b70mv2-rotated.jpg",
@@ -1193,7 +1194,8 @@
     "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-05-11T06:39:24.382139",
+    "attribute_options": {},
+    "last_updated": "2026-12-22T18:59:10.280240",
     "source_category_ids": [
       1950,
       1954
@@ -1657,7 +1659,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:43.275597",
+    "last_updated": "2026-12-22T19:00:04.279494",
     "source_category_ids": [
       1940
     ],
@@ -1679,8 +1681,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_8e25d5e758df435785021853a954d2e5mv2.jpeg"
     ],
-    "category": "משניות מבוארות",
-    "parent_category": "משניות מבוארות",
+    "category": "ש\"ס משניות",
+    "parent_category": "ש\"ס משניות",
     "child_category": "",
     "categories": [
       "משניות מבוארות",
@@ -1692,7 +1694,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:33.631967",
+    "last_updated": "2026-12-22T19:01:37.066879",
     "source_category_ids": [
       1950,
       1954
@@ -1888,8 +1890,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_c0edc33a59e24f5f9334e3e2cba6aa55mv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -1900,7 +1902,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:36.225914",
+    "last_updated": "2026-12-22T18:59:25.017877",
     "source_category_ids": [
       2269
     ],
@@ -1908,12 +1910,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%a2%d7%99%d7%9f-%d7%99%d7%a2%d7%a7%d7%91-%d7%94%d7%9e%d7%90%d7%95%d7%a8-10-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A2%D7%99%D7%9F-%D7%99%D7%A2%D7%A7%D7%91-%D7%94%D7%9E%D7%90%D7%95%D7%A8-10-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D/",
     "product_id": "43732",
     "sku": "7900269",
-    "name": "סט עין יעקב המאור 10 כרכים",
-    "original_price": 689,
-    "regular_price": 720,
+    "name": "סט עין יעקב  10 כרכים / הוצאת המאור",
+    "original_price": 689.0,
+    "regular_price": 720.0,
     "price": 793,
     "regular_our_price": 828,
     "description": "סט \"עין יעקב\" השלם ב-10 כרכים מבית הוצאת \"המאור\". אוצר אגדות הש\"ס במהדורה חדשה, מפוארת ובאותיות מאירות עיניים.",
@@ -1933,7 +1935,8 @@
     "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T14:30:23.468179",
+    "attribute_options": {},
+    "last_updated": "2026-12-22T19:00:13.657130",
     "source_category_ids": [
       1979
     ],
@@ -2084,12 +2087,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%9e%d7%a9%d7%a0%d7%99%d7%95%d7%aa-%d7%a7%d7%94%d7%aa%d7%99-%d7%9e%d7%94%d7%93%d7%95%d7%a8%d7%aa-%d7%9b%d7%99%d7%a1-48-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d-%d7%a2%d7%9d-%d7%91%d7%a8%d7%98/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%9E%D7%A9%D7%A0%D7%99%D7%95%D7%AA-%D7%A7%D7%94%D7%AA%D7%99-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%AA-%D7%9B%D7%99%D7%A1-48-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%A2%D7%9D-%D7%91%D7%A8%D7%98/",
     "product_id": "41162",
     "sku": "393902",
     "name": "סט משניות קהתי מהדורת כיס (48 כרכים) עם ברטנורא",
-    "original_price": 389,
-    "regular_price": 395,
+    "original_price": 389.0,
+    "regular_price": 395.0,
     "price": 448,
     "regular_our_price": 455,
     "description": "",
@@ -2114,7 +2117,8 @@
     "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T14:50:52.019670",
+    "attribute_options": {},
+    "last_updated": "2026-12-22T18:59:10.829568",
     "source_category_ids": [
       1950,
       1954
@@ -2333,7 +2337,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:26.539260",
+    "last_updated": "2026-12-22T19:01:00.397339",
     "source_category_ids": [
       1927,
       1926
@@ -2376,12 +2380,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%a8%d7%9e%d7%91%d7%9d-%d7%a4%d7%a8%d7%a0%d7%a7%d7%9c-%d7%a7%d7%98%d7%9f-25-%d7%a1%d7%9e-16-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A8%D7%9E%D7%91%D7%9D-%D7%A4%D7%A8%D7%A0%D7%A7%D7%9C-%D7%A7%D7%98%D7%9F-25-%D7%A1%D7%9E-16-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D/",
     "product_id": "40930",
     "sku": "201",
     "name": "סט רמב\"ם פרנקל פנינים 25 ס\"מ (16 כרכים)",
-    "original_price": 1280,
-    "regular_price": 1375,
+    "original_price": 1280.0,
+    "regular_price": 1375.0,
     "price": 1472,
     "regular_our_price": 1582,
     "description": "רמב\"ם פרנקל פנינים – השילוב המושלם בין עומק תורני לנוחות לימוד. כל המדורים: כולל ספר המפתח, הליקוטים ומקורות וציונים. פורמט קומפקטי: גודל נוח לנשיאה ולעיון מבלי לוותר על בהירות הטקסט. דיוק חסר פשרות: המהדורה המוגהת ביותר של הרמב\"ם ונושאי כליו. המהדורה הפופולרית ביותר בבתי המדרש ובישיבות.",
@@ -2408,7 +2412,8 @@
     "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-05-20T06:48:35.703732",
+    "attribute_options": {},
+    "last_updated": "2026-12-22T19:01:00.680727",
     "source_category_ids": [
       1927,
       1926
@@ -2417,12 +2422,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%a0%d7%9a-%d7%9e%d7%a7%d7%a8%d7%90%d7%95%d7%aa-%d7%92%d7%93%d7%95%d7%9c%d7%95%d7%aa-13-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d-%d7%94%d7%99%d7%9b%d7%9c%d7%95%d7%aa/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A0%D7%9A-%D7%9E%D7%A7%D7%A8%D7%90%D7%95%D7%AA-%D7%92%D7%93%D7%95%D7%9C%D7%95%D7%AA-13-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%94%D7%99%D7%9B%D7%9C%D7%95%D7%AA/",
     "product_id": "40932",
     "sku": "870001",
     "name": "סט נ\"ך מקראות גדולות 13 כרכים / היכלות",
-    "original_price": 360,
-    "regular_price": 399,
+    "original_price": 360.0,
+    "regular_price": 399.0,
     "price": 414,
     "regular_our_price": 459,
     "description": "",
@@ -2431,8 +2436,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_bc1971dab68545768aadcfa06b9613fdmv2.jpg"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -2443,7 +2448,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-20T17:46:45.636748",
+    "last_updated": "2026-12-22T18:59:25.218258",
     "source_category_ids": [
       2269
     ],
@@ -2517,7 +2522,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:32.517076",
+    "last_updated": "2026-12-22T18:59:12.924504",
     "source_category_ids": [
       2147,
       1950,
@@ -2566,12 +2571,12 @@
     "needs_revalidation": true
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a1%d7%98-%d7%a2%d7%99%d7%9f-%d7%99%d7%a2%d7%a7%d7%91-%d7%94%d7%95%d7%a6%d7%90%d7%aa-%d7%94%d7%99%d7%9b%d7%9c%d7%95%d7%aa-8-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A2%D7%99%D7%9F-%D7%99%D7%A2%D7%A7%D7%91-%D7%94%D7%95%D7%A6%D7%90%D7%AA-%D7%94%D7%99%D7%9B%D7%9C%D7%95%D7%AA-8-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D/",
     "product_id": "43442",
     "sku": "70000",
     "name": "סט עין יעקב הוצאת היכלות 8 כרכים",
-    "original_price": 360,
-    "regular_price": 400,
+    "original_price": 360.0,
+    "regular_price": 400.0,
     "price": 414,
     "regular_our_price": 460,
     "description": "סט \"עין יעקב\" (8 כרכים) בהוצאת היכלות. המהדורה החדשה והמפוארת של החיבור הקלאסי המאגד את אגדות התלמוד הבבלי והירושלמי. כולל אותיות מאירות עיניים, ניקוד מלא והוספות רבות.",
@@ -2598,7 +2603,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-21T14:37:18.892072",
+    "last_updated": "2026-12-22T19:00:13.118514",
     "source_category_ids": [
       1979
     ],
@@ -2909,7 +2914,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:54.025555",
+    "last_updated": "2026-12-22T18:57:54.010124",
     "source_category_ids": [
       1945
     ],
@@ -4080,7 +4085,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:08:16.571897",
+    "last_updated": "2026-12-22T18:56:12.428833",
     "source_category_ids": [
       1945
     ],
@@ -4249,7 +4254,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-08T05:13:52.467896",
+    "last_updated": "2026-12-22T18:59:20.639536",
     "source_category_ids": [
       1955
     ],
@@ -4353,7 +4358,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:08:16.905665",
+    "last_updated": "2026-12-22T18:56:12.380280",
     "source_category_ids": [
       1923
     ],
@@ -4934,8 +4939,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_aeb697f6d7ef474097642293ff4e6769mv2.webp"
     ],
-    "category": "חומשים לתלמידים",
-    "parent_category": "חומשים לתלמידים",
+    "category": "חומשים",
+    "parent_category": "חומשים",
     "child_category": "",
     "categories": [
       "חומשים",
@@ -4948,7 +4953,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:35:57.484731",
+    "last_updated": "2026-12-22T19:00:43.266525",
     "source_category_ids": [
       1909,
       1930,
@@ -5188,7 +5193,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:36:17.235814",
+    "last_updated": "2026-12-22T18:59:33.588522",
     "source_category_ids": [
       1922
     ],
@@ -5430,7 +5435,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:24.708310",
+    "last_updated": "2026-12-22T18:58:30.595342",
     "source_category_ids": [
       2074
     ],
@@ -5499,7 +5504,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:44.859001",
+    "last_updated": "2026-12-22T18:57:44.815909",
     "source_category_ids": [
       2053
     ],
@@ -7320,7 +7325,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:43.533218",
+    "last_updated": "2026-12-22T18:58:50.549153",
     "source_category_ids": [
       2208
     ],
@@ -7804,7 +7809,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:39:45.078751",
+    "last_updated": "2026-12-22T19:01:58.501413",
     "source_category_ids": [
       2185
     ],
@@ -8079,7 +8084,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:40:09.187414",
+    "last_updated": "2026-12-22T19:01:37.153985",
     "source_category_ids": [
       1954
     ],
@@ -8702,7 +8707,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:40:56.393364",
+    "last_updated": "2026-12-22T19:00:20.983320",
     "source_category_ids": [
       1983
     ],
@@ -9595,7 +9600,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:32.418272",
+    "last_updated": "2026-12-22T18:58:39.031759",
     "source_category_ids": [
       1907
     ],
@@ -10279,8 +10284,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_2ba11c3e2db34275bcabcef2554eb834mv2.png"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ספרי חסידות שונים",
+    "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
       "ספרי חסידות שונים"
@@ -10291,7 +10296,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:38.767430",
+    "last_updated": "2026-12-22T19:01:57.197072",
     "source_category_ids": [
       1922
     ],
@@ -11039,12 +11044,12 @@
       "מפרשי התורה"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:44:04.960250",
+    "last_updated": "2026-12-22T19:01:56.645066",
     "source_category_ids": [
       1983
     ],
@@ -12099,7 +12104,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A8%D7%91%D7%A0%D7%95-%D7%A0%D7%97%D7%9E%D7%9F-%D7%A2%D7%9C-%D7%94%D7%AA%D7%95%D7%A8%D7%94-5-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D/",
-    "product_id": "",
+    "product_id": "44079",
     "sku": "N7002",
     "name": "סט רבנו נחמן על התורה 5 כרכים",
     "original_price": 215.0,
@@ -12112,8 +12117,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_c726d9d38b1e4fb0b627785739fee01dmv2.jpeg"
     ],
-    "category": "ברסלב",
-    "parent_category": "ברסלב",
+    "category": "חומשים",
+    "parent_category": "חומשים",
     "child_category": "",
     "categories": [
       "ברסלב",
@@ -12126,7 +12131,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:45:34.915353",
+    "last_updated": "2026-12-22T19:00:57.142923",
     "source_category_ids": [
       1966,
       1909,
@@ -12263,7 +12268,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:16.157267",
+    "last_updated": "2026-12-22T19:00:10.920719",
     "source_category_ids": [
       1983
     ],
@@ -12589,9 +12594,9 @@
     "sku": "522100",
     "name": "סט קדושת לוי המבואר (3 כרכים) / עוז והדר",
     "original_price": 176.0,
-    "regular_price": 189.0,
+    "regular_price": 195.0,
     "price": 203,
-    "regular_our_price": 218,
+    "regular_our_price": 225,
     "description": "סט \"קדושת לוי המבואר\" (3 כרכים) מבית עוז והדר. תורתו הבוערת של סניגורן של ישראל, רבי לוי יצחק מברדיצ'ב, מוגשת עם ביאור משולב ובהיר.",
     "full_description": "תיאור תורת סניגורן של ישראל באור חדש ספר \"קדושת לוי\" מאת רבי לוי יצחק מברדיצ'ב זיע\"א, הוא מנכסי צאן הברזל של תורת החסידות. הספר, המלא באהבת ישראל ובהתלהבות דקדושה, מוגש כעת על ידי \"עוז והדר\" במהדורה מבוארת (3 כרכים) המנגישה את עומק הדברים לכל דורש. היתרונות של המהדורה המבוארת: הבנה מושלמת: ביאור משולב המסביר את המושגים החסידיים והקבליים בשפה פשוטה וברורה. מקיף ושלם: כולל את הפירושים על התורה, המועדים, חנוכה ופורים, וכן את הליקוטים והאגרות. עימוד מאיר עיניים: חלוקה לפסקאות, כותרות משנה, ומפתחות מפורטים המקלים על מציאת כל נושא. הכניסו את אש החסידות ואהבת ישראל לביתכם. הוסיפו את הסט המבואר לסל הקניות!",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_f732f58939cc4ccca07ff0cdb086a708mv2-600x600.png",
@@ -12612,7 +12617,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:46:16.032996",
+    "last_updated": "2026-12-22T19:00:45.486182",
     "source_category_ids": [
       1922
     ],
@@ -13418,7 +13423,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:41.877960",
+    "last_updated": "2026-12-22T18:59:55.123964",
     "source_category_ids": [
       2208,
       1923
@@ -14388,7 +14393,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:48:26.358387",
+    "last_updated": "2026-12-22T19:01:02.228961",
     "source_category_ids": [
       1983
     ],
@@ -14548,8 +14553,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_eaedb41118344de1869a1fa77ea8fe35mv2.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ספרי חסידות שונים",
+    "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
       "ספרי חסידות שונים"
@@ -14560,7 +14565,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:48:40.750697",
+    "last_updated": "2026-12-22T19:00:22.800307",
     "source_category_ids": [
       1922
     ],
@@ -16199,7 +16204,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:26.990422",
+    "last_updated": "2026-12-22T18:57:24.096110",
     "source_category_ids": [
       2051
     ],
@@ -18941,7 +18946,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:53:41.774688",
+    "last_updated": "2026-12-22T19:02:02.790795",
     "source_category_ids": [
       2185
     ],
@@ -19631,7 +19636,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:46.892585",
+    "last_updated": "2026-12-22T18:58:54.893453",
     "source_category_ids": [
       1907
     ],
@@ -20039,9 +20044,9 @@
     "product_id": "47787",
     "sku": "552600",
     "name": "סט משנה תורה להרמב\"ם המבואר 94 כרכים / עוז והדר",
-    "original_price": 6999.0,
+    "original_price": 5999.0,
     "regular_price": 7500.0,
-    "price": 8049,
+    "price": 6899,
     "regular_our_price": 8625,
     "description": "",
     "full_description": "תיאור סט רמב\"ם המבואר (94 כרכים) – מהדורת הפאר של 'עוז והדר' תמיד חלמתם לצלול לעומק דברי הרמב\"ם, אבל הרגשתם שהדרך מורכבת מדי? הגיע הזמן להפוך את החלום למציאות. עם סט 'רמב\"ם המבואר' המפואר של 'עוז והדר', אתם יוצאים למסע לימוד מרתק, בהיר ונגיש מאי פעם, ומגלים את החוכמה הנצחית של \"משנה תורה\" בצורה שלא הכרתם. הסט הזה הוא הרבה יותר מאוסף ספרים – הוא חווית לימוד שלמה שנועדה להעניק לכם הבנה עמוקה וצלולה. מה הופך את המהדורה הזו ליצירת מופת? ביאור משולב שווה לכל נפש: לצד הטקסט המקורי, תמצאו ביאור ייחודי הכתוב בשפה ברורה ומאירת עיניים. הביאור מלוקט מכל גדולי מפרשי הרמב\"ם ומגיש לכם את כל הידע במקום אחד, בלי צורך לדלג בין ספרים. טקסט מדויק ונגיש: כל דברי הרמב\"ם מופיעים בצורתם המקורית, מנוקדים במלואם וערוכים בדקדוק רב על פי כתבי יד ודפוסים ראשונים. לא תצטרכו יותר לנחש את המילה הנכונה. הקשר רחב ועשיר: כל נושא נפתח במבוא נרחב ומפורט שנותן לכם תמונה מלאה, ובסוף כל כרך תמצאו 'ילקוט ביאורים' המרחיב את היריעה עם דיונים של ראשונים ואחרונים. כל המפרשים הקלאסיים לצדכם: על אותו עמוד, תלמדו עם נושאי הכלים המרכזיים: מגיד משנה, כסף משנה, משנה למלך, הגהות מיימוניות ועוד, לחוויית לימוד מסורתית ועשירה. חיבור להלכה ולמקורות: עם מקורות וציונים נרחבים לגמרא ולפוסקים, ופסקי השולחן ערוך, תוכלו לקשר בקלות בין דברי הרמב\"ם למקורות ההלכה ולפסיקה בימינו. סט 'רמב\"ם המבואר' הוא שער לעולמו של הנשר הגדול, חווית לימוד מפוארת בעיצוב מהודר שתעשיר את ספרייתכם ואת עולמכם הרוחני. זו ההזדמנות שלכם להבין את 'משנה תורה' לעומק, בצורה שלא חשבתם שאפשרית.",
@@ -20066,7 +20071,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:55:07.514740",
+    "last_updated": "2026-12-22T19:00:57.688873",
     "source_category_ids": [
       2147,
       1927
@@ -20173,7 +20178,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:24.708310",
+    "last_updated": "2026-12-22T18:58:30.595342",
     "source_category_ids": [
       2074
     ],
@@ -21181,7 +21186,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:31.435460",
+    "last_updated": "2026-12-22T19:01:21.323634",
     "source_category_ids": [
       1955
     ],
@@ -21971,7 +21976,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:57:23.560643",
+    "last_updated": "2026-12-22T19:00:51.964933",
     "source_category_ids": [
       1990
     ],
@@ -22108,7 +22113,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:57:32.934594",
+    "last_updated": "2026-12-22T19:01:38.874628",
     "source_category_ids": [
       1913
     ],
@@ -22599,7 +22604,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T09:35:33.137778",
+    "last_updated": "2026-12-22T19:01:02.598541",
     "source_category_ids": [
       2190
     ],
@@ -23977,7 +23982,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:59:39.185618",
+    "last_updated": "2026-12-22T19:01:34.189002",
     "source_category_ids": [
       1987
     ],
@@ -25297,7 +25302,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:01:13.439565",
+    "last_updated": "2026-12-22T18:59:57.063211",
     "source_category_ids": [
       2208,
       1923
@@ -25992,7 +25997,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-08T05:13:45.259434",
+    "last_updated": "2026-12-22T18:59:18.624153",
     "source_category_ids": [
       1955
     ],
@@ -26443,7 +26448,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:27.832751",
+    "last_updated": "2026-12-22T18:57:26.237342",
     "source_category_ids": [
       1992
     ],
@@ -27021,8 +27026,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_0063e8d59f9b40328276013f4d1c6c16mv2.jpg"
     ],
-    "category": "סידורים",
-    "parent_category": "סידורים",
+    "category": "סט סידורים",
+    "parent_category": "סט סידורים",
     "child_category": "",
     "categories": [
       "סט סידורים",
@@ -27034,7 +27039,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:41.439590",
+    "last_updated": "2026-12-22T18:59:51.884157",
     "source_category_ids": [
       2208,
       1923
@@ -29011,7 +29016,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:05:33.984133",
+    "last_updated": "2026-12-22T19:01:49.241722",
     "source_category_ids": [
       2185
     ],
@@ -31708,7 +31713,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:07.743401",
+    "last_updated": "2026-12-22T18:58:11.784514",
     "source_category_ids": [
       1907
     ],
@@ -32087,7 +32092,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:08:56.884330",
+    "last_updated": "2026-12-22T18:56:54.667179",
     "source_category_ids": [
       2021
     ],
@@ -33277,7 +33282,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:11:09.115183",
+    "last_updated": "2026-12-22T18:59:39.419676",
     "source_category_ids": [
       2208,
       1923
@@ -34070,7 +34075,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:12:05.018633",
+    "last_updated": "2026-12-22T19:00:39.871861",
     "source_category_ids": [
       1996
     ],
@@ -34806,7 +34811,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:18:35.559854",
+    "last_updated": "2026-12-22T19:01:23.155802",
     "source_category_ids": [
       1955
     ],
@@ -35308,7 +35313,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:13:34.456900",
+    "last_updated": "2026-12-22T19:00:17.294460",
     "source_category_ids": [],
     "source_product_id": 43264,
     "source_catalog_missing": false
@@ -36103,7 +36108,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:14:30.180290",
+    "last_updated": "2026-12-22T19:00:49.095955",
     "source_category_ids": [
       1983
     ],
@@ -36241,7 +36246,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:14:39.869005",
+    "last_updated": "2026-12-22T19:01:39.267208",
     "source_category_ids": [
       1913
     ],
@@ -37385,7 +37390,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:16:03.684596",
+    "last_updated": "2026-12-22T19:01:17.541688",
     "source_category_ids": [
       1932
     ],
@@ -37766,7 +37771,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:28.886930",
+    "last_updated": "2026-12-22T18:58:35.421999",
     "source_category_ids": [
       1924
     ],
@@ -39004,7 +39009,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:44.637430",
+    "last_updated": "2026-12-22T18:57:43.955862",
     "source_category_ids": [
       1907
     ],
@@ -39934,7 +39939,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:19:15.958354",
+    "last_updated": "2026-12-22T19:01:04.913018",
     "source_category_ids": [],
     "source_product_id": 40768,
     "source_catalog_missing": false
@@ -40427,7 +40432,7 @@
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%97%D7%95%D7%9C-%D7%A9%D7%91%D7%AA-%D7%95%D7%AA%D7%94%D7%9C%D7%99%D7%9D%D7%90%D7%91%D7%99%D7%A8-%D7%99%D7%A2%D7%A7%D7%91-%D7%9E%D7%94%D7%93%D7%95/",
     "product_id": "43114",
     "sku": "715124",
-    "name": "סט סידור חול שבת ותהילים\r\nאביר יעקב, מהדורת פרידמן\r\nדמוי עור | ע\"מ",
+    "name": "סט סידור חול שבת ותהילים\nאביר יעקב, מהדורת פרידמן\nדמוי עור | ע\"מ",
     "original_price": 75.0,
     "regular_price": 95.0,
     "price": 87,
@@ -40444,8 +40449,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_e9440784edcc46529ef041f4cbb18737mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_3c95fdfae1654a9f9f9ec6b3334d9af8mv2.jpg"
     ],
-    "category": "סידורים",
-    "parent_category": "סידורים",
+    "category": "סט סידורים",
+    "parent_category": "סט סידורים",
     "child_category": "",
     "categories": [
       "סט סידורים",
@@ -40457,7 +40462,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:19:54.101466",
+    "last_updated": "2026-12-22T18:59:45.346091",
     "source_category_ids": [
       2208,
       1923
@@ -40772,7 +40777,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:20:15.984287",
+    "last_updated": "2026-12-22T19:01:10.722226",
     "source_category_ids": [
       1935
     ],
@@ -41060,8 +41065,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/06/aec9a9fc-697e-4f89-afe6-54e602ad4741.jpeg"
     ],
-    "category": "ספרי קבלה",
-    "parent_category": "ספרי קבלה",
+    "category": "ספרי חסידות שונים",
+    "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
       "ספרי חסידות שונים",
@@ -41074,7 +41079,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:16.851473",
+    "last_updated": "2026-12-22T19:00:17.837600",
     "source_category_ids": [
       1922,
       1987,
@@ -41360,7 +41365,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:20:56.893923",
+    "last_updated": "2026-12-22T18:59:57.428122",
     "source_category_ids": [
       2208,
       1923
@@ -42073,8 +42078,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_2ba11c3e2db34275bcabcef2554eb834mv2.png"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ספרי חסידות שונים",
+    "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
       "ספרי חסידות שונים"
@@ -42085,7 +42090,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:21:50.185868",
+    "last_updated": "2026-12-22T19:01:57.960860",
     "source_category_ids": [
       1922
     ],
@@ -42405,7 +42410,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:18:48.203711",
+    "last_updated": "2026-12-22T19:01:13.206675",
     "source_category_ids": [
       2226
     ],
@@ -42780,7 +42785,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:37.341857",
+    "last_updated": "2026-12-22T18:59:34.298459",
     "source_category_ids": [
       1907,
       2208,
@@ -43172,7 +43177,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:31.321779",
+    "last_updated": "2026-12-22T19:01:18.919401",
     "source_category_ids": [
       1932
     ],
@@ -43346,7 +43351,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:10.813290",
+    "last_updated": "2026-12-22T18:58:14.808447",
     "source_category_ids": [
       2023
     ],
@@ -43730,7 +43735,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:37.177672",
+    "last_updated": "2026-12-22T19:01:43.138942",
     "source_category_ids": [
       1940
     ],
@@ -44005,7 +44010,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:36.718763",
+    "last_updated": "2026-12-22T19:01:45.079217",
     "source_category_ids": [
       1922
     ],
@@ -45790,7 +45795,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:18:58.306133",
+    "last_updated": "2026-12-22T19:01:14.310856",
     "source_category_ids": [
       1917,
       1932
@@ -46361,7 +46366,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:55.450257",
+    "last_updated": "2026-12-22T18:59:04.493928",
     "source_category_ids": [
       1995
     ],
@@ -46638,7 +46643,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:41.118684",
+    "last_updated": "2026-12-22T18:59:51.395242",
     "source_category_ids": [
       2208,
       1923
@@ -47439,7 +47444,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:27.176287",
+    "last_updated": "2026-12-22T19:01:06.561791",
     "source_category_ids": [
       1940
     ],
@@ -48451,7 +48456,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-08T05:13:50.268421",
+    "last_updated": "2026-12-22T18:59:20.569852",
     "source_category_ids": [
       1955
     ],
@@ -49113,7 +49118,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:30:33.161623",
+    "last_updated": "2026-12-22T19:01:56.141636",
     "source_category_ids": [
       1983
     ],
@@ -50743,7 +50748,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:19.107248",
+    "last_updated": "2026-12-22T19:00:28.275847",
     "source_category_ids": [
       2208
     ],
@@ -50918,7 +50923,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:32:49.171739",
+    "last_updated": "2026-12-22T19:00:08.517427",
     "source_category_ids": [
       1940
     ],
@@ -51680,7 +51685,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:37.052352",
+    "last_updated": "2026-12-22T18:58:44.129402",
     "source_category_ids": [
       1995
     ],
@@ -55062,7 +55067,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:47.875952",
+    "last_updated": "2026-12-22T18:58:56.375029",
     "source_category_ids": [
       2177
     ],
@@ -55418,7 +55423,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:36.873947",
+    "last_updated": "2026-12-22T18:57:35.834003",
     "source_category_ids": [
       1944
     ],
@@ -56047,7 +56052,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:38:58.907648",
+    "last_updated": "2026-12-22T19:01:32.070402",
     "source_category_ids": [
       1987
     ],
@@ -56117,7 +56122,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:52.755986",
+    "last_updated": "2026-12-22T18:59:00.306258",
     "source_category_ids": [
       1965
     ],
@@ -56303,7 +56308,7 @@
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A9%D7%A1-%D7%9E%D7%A9%D7%A0%D7%94-%D7%9B%D7%A4%D7%A9%D7%95%D7%98%D7%94-%D7%94%D7%95%D7%A6%D7%90%D7%AA-%D7%9C%D7%A9%D7%9D-63-%D7%97%D7%95%D7%91%D7%A8%D7%95%D7%AA/",
     "product_id": "43722",
     "sku": "7900229",
-    "name": "סט ש\"ס משנה כפשוטה הוצאת לשם 63 חוברות",
+    "name": "משנה כפשוטה הוצאת לשם – סט 63 חוברות",
     "original_price": 390.0,
     "regular_price": 400.0,
     "price": 449,
@@ -56331,7 +56336,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:39:19.047829",
+    "last_updated": "2026-12-22T19:01:34.895136",
     "source_category_ids": [
       1950,
       1954
@@ -58659,7 +58664,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:42:06.715761",
+    "last_updated": "2026-12-22T19:00:14.517518",
     "source_category_ids": [
       1979
     ],
@@ -59023,8 +59028,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_429a2a977e1a4f44bd4c00603431fcaamv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_0eefdc2378a84c45add9bd91097f89efmv2.png"
     ],
-    "category": "סידורים",
-    "parent_category": "סידורים",
+    "category": "סט סידורים",
+    "parent_category": "סט סידורים",
     "child_category": "",
     "categories": [
       "סט סידורים",
@@ -59036,7 +59041,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:38.470324",
+    "last_updated": "2026-12-22T18:59:40.774579",
     "source_category_ids": [
       2208,
       1923
@@ -59328,9 +59333,9 @@
     "regular_our_price": 460,
     "description": "שו\"ת \"אור לציון\" (5 כרכים) מאת מרן הגאון חכם בן ציון אבא שאול זצוק\"ל. אוצר של פסקי הלכה וחקרי דינים בארבעת חלקי השולחן ערוך, יסוד ופאר לפסיקה הספרדית.",
     "full_description": "תיאור סט שו\"ת אור לציון (5 כרכים) – חכם בן ציון אבא שאול פאר הפסיקה הספרדית אצלכם בארון הספרים! סט שאלות ותשובות \"אור לציון\" (5 כרכים) מאת מרן הגאון רבנו בן ציון אבא שאול זצוק\"ל, מגדולי ראשי ישיבת פורת יוסף ועמודי ההוראה בדורנו. על הסט: פסיקה מקיפה: שאלות, תשובות וחקרי הלכה מעמיקים על ארבעת חלקי השולחן ערוך. יסוד ההוראה: פסקיו של חכם בן ציון מהווים אבן יסוד בפסיקת ההלכה לבני עדות המזרח בפרט ולכלל ישראל בכלל. בהירות ועיון: תשובות מנומקות, בהירות ומבוססות, המדריכות את הלומד בנבכי ההלכה למעשה. נכס לכל בית: חובה לכל תלמיד חכם, רב קהילה, וכל יהודי החפץ לדעת את המעשה אשר יעשון. העשירו את ספרייתכם באוצר ההלכתי החשוב. הזמינו עכשיו את סט \"אור לציון\"!",
-    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_ace46bffd6064539a7dae56bd4eb0053mv2.jpg",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/אור_לציון.jpeg",
     "images": [
-      "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_ace46bffd6064539a7dae56bd4eb0053mv2.jpg",
+      "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/אור_לציון.jpeg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_81b637fd8c084d0b88b2032ddf5fdce6mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_83ef363168f848cbb50734227980bd7amv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_c9510229850a4e48884cb60e2416776fmv2.jpg"
@@ -59347,7 +59352,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:43:17.858620",
+    "last_updated": "2026-12-22T19:01:04.390828",
     "source_category_ids": [
       1932
     ],
@@ -60564,7 +60569,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:32.418272",
+    "last_updated": "2026-12-22T18:58:39.031759",
     "source_category_ids": [
       1907
     ],
@@ -61962,7 +61967,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A0%D7%AA%D7%99%D7%91-%D7%9E%D7%A6%D7%95%D7%95%D7%AA%D7%99%D7%9A-2-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%A8%D7%91%D7%99-%D7%99%D7%A6%D7%97%D7%A7-%D7%90%D7%99%D7%99%D7%96%D7%99%D7%A7/",
-    "product_id": "",
+    "product_id": "57605",
     "sku": "K37897",
     "name": "סט נתיב מצוותיך 2 כרכים / רבי יצחק אייזיק סאפרין מקאמרנא",
     "original_price": 175.0,
@@ -61987,7 +61992,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:46:25.853850",
+    "last_updated": "2026-12-22T18:59:31.552737",
     "source_category_ids": [
       2185
     ],
@@ -62126,7 +62131,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:46:35.910331",
+    "last_updated": "2026-12-22T19:00:22.032490",
     "source_category_ids": [
       1983
     ],
@@ -62833,7 +62838,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:47:26.380106",
+    "last_updated": "2026-12-22T19:00:45.142337",
     "source_category_ids": [
       1914,
       1983
@@ -63272,8 +63277,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_e00cb9ba0c73412b9a78a09a3b56a391mv2.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "מפרשי הש\"ס",
+    "parent_category": "מפרשי הש\"ס",
     "child_category": "",
     "categories": [
       "מפרשי הש\"ס"
@@ -63284,7 +63289,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:48:13.984718",
+    "last_updated": "2026-12-22T19:00:23.925688",
     "source_category_ids": [
       1990
     ],
@@ -63702,7 +63707,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A1%D7%A4%D7%95%D7%A8%D7%A0%D7%95-%D7%94%D7%9E%D7%91%D7%95%D7%90%D7%A8-2-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "40911",
     "sku": "322600",
     "name": "סט ספורנו המבואר (2 כרכים) / עוז והדר",
     "original_price": 100.0,
@@ -63723,12 +63728,12 @@
       "מפרשי התורה"
     ],
     "tags": [],
-    "in_stock": false,
-    "stock_text": "המלאי אזל",
+    "in_stock": true,
+    "stock_text": "",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:48:46.992885",
+    "last_updated": "2026-12-22T19:00:02.129442",
     "source_category_ids": [
       1983
     ],
@@ -64010,7 +64015,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:19:51.086293",
+    "last_updated": "2026-12-22T19:01:35.034049",
     "source_category_ids": [
       1987
     ],
@@ -64183,7 +64188,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:49:19.473011",
+    "last_updated": "2026-12-22T18:59:46.635573",
     "source_category_ids": [
       2208,
       1923
@@ -65009,7 +65014,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:31.613528",
+    "last_updated": "2026-12-22T19:01:21.599005",
     "source_category_ids": [
       1955
     ],
@@ -65077,7 +65082,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:33.173156",
+    "last_updated": "2026-12-22T18:59:16.446279",
     "source_category_ids": [
       1955
     ],
@@ -66819,7 +66824,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:10.813290",
+    "last_updated": "2026-12-22T18:58:14.808447",
     "source_category_ids": [
       2023
     ],
@@ -67886,7 +67891,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:54:32.193774",
+    "last_updated": "2026-12-22T19:00:52.210885",
     "source_category_ids": [
       1990
     ],
@@ -68392,8 +68397,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_e250e56b0aef48a087a0cb422abd2eaamv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_6a6e208d55434f12a0f746d3824fa733mv2.png"
     ],
-    "category": "משניות כרכים בודדים",
-    "parent_category": "משניות כרכים בודדים",
+    "category": "משניות מבוארות",
+    "parent_category": "משניות מבוארות",
     "child_category": "",
     "categories": [
       "משניות כרכים בודדים",
@@ -68405,7 +68410,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:32.371840",
+    "last_updated": "2026-12-22T18:59:09.048631",
     "source_category_ids": [
       1947,
       1950
@@ -68543,7 +68548,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:55:25.079298",
+    "last_updated": "2026-12-22T19:00:35.187706",
     "source_category_ids": [
       1990
     ],
@@ -68804,8 +68809,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_ec95d607fa154039aaf08f9f50c535cdmv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_69d45dca41784bbfbed4281c1c654a6amv2.png"
     ],
-    "category": "משניות מבוארות",
-    "parent_category": "משניות מבוארות",
+    "category": "ש\"ס משניות",
+    "parent_category": "ש\"ס משניות",
     "child_category": "",
     "categories": [
       "מבצעים לוהטים",
@@ -68814,11 +68819,11 @@
     ],
     "tags": [],
     "in_stock": true,
-    "stock_text": "4 במלאי",
+    "stock_text": "1 במלאי",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-07T15:09:04.041575",
+    "last_updated": "2026-12-22T18:59:10.979813",
     "source_category_ids": [
       2147,
       1950,
@@ -69518,7 +69523,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A9%D7%A2%D7%A8-%D7%90%D7%A4%D7%A8%D7%99%D7%9D-2-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%A8-%D7%90%D7%A4%D7%A8%D7%99%D7%99%D7%9E%D7%9C-%D7%9E%D7%A4%D7%A9%D7%A2%D7%A8%D7%91%D7%95%D7%96/",
-    "product_id": "",
+    "product_id": "43997",
     "sku": "M103",
     "name": "סט שער אפרים 2 כרכים / ר' אפריימ'ל מפשערבוז'",
     "original_price": 149.0,
@@ -69544,7 +69549,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:56:40.218337",
+    "last_updated": "2026-12-22T19:01:40.722882",
     "source_category_ids": [
       1966,
       1988
@@ -70018,7 +70023,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:57:16.667483",
+    "last_updated": "2026-12-22T19:01:27.323481",
     "source_category_ids": [
       2190
     ],
@@ -70757,7 +70762,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:02.194294",
+    "last_updated": "2026-12-22T18:58:02.068662",
     "source_category_ids": [
       1924
     ],
@@ -72202,8 +72207,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_dec801f3535243ad8cceb0b54711974cmv2.png"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "סידורים",
+    "parent_category": "סידורים",
     "child_category": "",
     "categories": [
       "סט סידורים",
@@ -72216,7 +72221,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:38.623204",
+    "last_updated": "2026-12-22T18:59:44.540069",
     "source_category_ids": [
       2208,
       1923,
@@ -72631,7 +72636,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:21.082727",
+    "last_updated": "2026-12-22T19:00:31.910171",
     "source_category_ids": [
       1922
     ],
@@ -73620,7 +73625,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:43.533218",
+    "last_updated": "2026-12-22T18:58:50.549153",
     "source_category_ids": [
       2208
     ],
@@ -73689,7 +73694,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:47.875952",
+    "last_updated": "2026-12-22T18:58:56.375029",
     "source_category_ids": [
       2177
     ],
@@ -74022,7 +74027,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:02:31.174910",
+    "last_updated": "2026-12-22T19:01:04.210817",
     "source_category_ids": [
       2189
     ],
@@ -75209,7 +75214,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:39.326940",
+    "last_updated": "2026-12-22T19:02:02.417753",
     "source_category_ids": [
       1965
     ],
@@ -75314,7 +75319,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:00.643433",
+    "last_updated": "2026-12-22T18:56:59.132369",
     "source_category_ids": [
       1945
     ],
@@ -75765,7 +75770,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:04:38.536719",
+    "last_updated": "2026-12-22T19:01:06.447032",
     "source_category_ids": [
       1983
     ],
@@ -76306,8 +76311,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_7ae2cb5fe3874106b81c8550295d4550mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_9a5541034c3743cbb96938b53957cd50mv2.png"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "סט סידורים",
+    "parent_category": "סט סידורים",
     "child_category": "",
     "categories": [
       "סט סידורים",
@@ -76320,7 +76325,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:05:20.171269",
+    "last_updated": "2026-12-22T18:59:48.753885",
     "source_category_ids": [
       2208,
       1923,
@@ -76497,7 +76502,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:15.790996",
+    "last_updated": "2026-12-22T18:58:20.025121",
     "source_category_ids": [
       2023
     ],
@@ -76571,7 +76576,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:05:39.893346",
+    "last_updated": "2026-12-22T19:00:29.736737",
     "source_category_ids": [
       1983
     ],
@@ -77649,8 +77654,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/06/2112657.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/06/877cccb5-3a76-4d7f-8c9d-f5b2080d2ec6.jpg"
     ],
-    "category": "פרשת השבוע",
-    "parent_category": "פרשת השבוע",
+    "category": "פרשת השבוע לילדים",
+    "parent_category": "פרשת השבוע לילדים",
     "child_category": "",
     "categories": [
       "פרשת השבוע",
@@ -77662,7 +77667,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:06:57.814947",
+    "last_updated": "2026-12-22T19:01:11.329690",
     "source_category_ids": [
       1960,
       1998
@@ -77863,7 +77868,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:07:12.289656",
+    "last_updated": "2026-12-22T19:00:38.155841",
     "source_category_ids": [
       1983
     ],
@@ -78422,7 +78427,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A1%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D-%D7%9C%D7%92%D7%91%D7%A8-%D7%9C%D7%9B%D7%9C-%D7%94%D7%A9%D7%A0%D7%94-%D7%A7%D7%95%D7%9C-%D7%A8%D7%99%D7%A0%D7%94-%D7%95%D7%99%D7%A9%D7%95%D7%A2/",
-    "product_id": "",
+    "product_id": "43694",
     "sku": "7900121",
     "name": "סט סידורים לגבר לכל השנה קול רינה וישועה 4 חלקים/ הרב ישראל אברג'ל",
     "original_price": 95.0,
@@ -78449,7 +78454,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:07:58.342354",
+    "last_updated": "2026-12-22T18:59:35.775529",
     "source_category_ids": [
       1907,
       2208,
@@ -79015,7 +79020,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:16.318258",
+    "last_updated": "2026-12-22T19:00:12.806352",
     "source_category_ids": [
       2160
     ],
@@ -80126,7 +80131,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:10:09.870019",
+    "last_updated": "2026-12-22T18:59:55.687115",
     "source_category_ids": [
       2208
     ],
@@ -80404,7 +80409,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:08:25.817788",
+    "last_updated": "2026-12-22T18:56:21.182031",
     "source_category_ids": [
       2060
     ],
@@ -81335,7 +81340,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-07T15:08:56.431827",
+    "last_updated": "2026-12-22T18:59:08.562980",
     "source_category_ids": [
       1954
     ],
@@ -82795,7 +82800,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:34.119241",
+    "last_updated": "2026-12-22T18:58:40.646066",
     "source_category_ids": [
       2052
     ],
@@ -83181,7 +83186,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:14:17.233041",
+    "last_updated": "2026-12-22T19:02:00.711714",
     "source_category_ids": [
       1983
     ],
@@ -83317,7 +83322,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-08T05:13:42.845957",
+    "last_updated": "2026-12-22T18:59:18.406102",
     "source_category_ids": [
       1955
     ],
@@ -83587,7 +83592,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:55.022684",
+    "last_updated": "2026-12-22T18:59:03.636307",
     "source_category_ids": [
       1907
     ],
@@ -85504,8 +85509,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/09/D7A1D798-D7A0D7AAD799D791D795D7AA-D793D7A2D7AA-D79ED795D7A2D793D799D79D-525210.png"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "מועדים",
+    "parent_category": "מועדים",
     "child_category": "",
     "categories": [
       "מועדים"
@@ -85516,7 +85521,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:17:03.980731",
+    "last_updated": "2026-12-22T18:59:28.706094",
     "source_category_ids": [
       2261
     ],
@@ -86840,7 +86845,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-08T05:13:59.886067",
+    "last_updated": "2026-12-22T18:59:22.788066",
     "source_category_ids": [],
     "source_product_id": 70567,
     "source_catalog_missing": false
@@ -87390,7 +87395,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:42.904336",
+    "last_updated": "2026-12-22T19:00:01.602263",
     "source_category_ids": [
       1960
     ],
@@ -89155,7 +89160,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:22:08.297114",
+    "last_updated": "2026-12-22T19:00:47.802255",
     "source_category_ids": [],
     "source_product_id": 43892,
     "source_catalog_missing": false
@@ -89686,7 +89691,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:17.955375",
+    "last_updated": "2026-12-22T18:57:13.884734",
     "source_category_ids": [
       2277
     ],
@@ -89964,7 +89969,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:23:14.717568",
+    "last_updated": "2026-12-22T19:01:53.820600",
     "source_category_ids": [
       1983
     ],
@@ -90072,7 +90077,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:23:23.496035",
+    "last_updated": "2026-12-22T19:00:30.570030",
     "source_category_ids": [
       1983
     ],
@@ -90175,7 +90180,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:23:32.486385",
+    "last_updated": "2026-12-22T19:00:45.912999",
     "source_category_ids": [
       1922
     ],
@@ -90812,7 +90817,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:24:20.547966",
+    "last_updated": "2026-12-22T19:02:00.517116",
     "source_category_ids": [
       2185
     ],
@@ -91615,7 +91620,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:24.074650",
+    "last_updated": "2026-12-22T19:00:54.638783",
     "source_category_ids": [
       1940
     ],
@@ -91787,7 +91792,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:43.859565",
+    "last_updated": "2026-12-22T19:00:08.247648",
     "source_category_ids": [
       1922
     ],
@@ -92452,19 +92457,19 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_04817bcfcbc34c0fbf7c28fa466a7bb6mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_341c6625dfd942279dbf406026aef4afmv2.png"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
     ],
     "tags": [],
     "in_stock": true,
-    "stock_text": "8 במלאי",
+    "stock_text": "5 במלאי",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:36.348187",
+    "last_updated": "2026-12-22T18:59:26.672691",
     "source_category_ids": [
       2269
     ],
@@ -93669,7 +93674,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:26.331869",
+    "last_updated": "2026-12-22T19:00:55.880384",
     "source_category_ids": [
       1983
     ],
@@ -93989,7 +93994,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:28:36.903447",
+    "last_updated": "2026-12-22T18:59:59.682672",
     "source_category_ids": [
       2208
     ],
@@ -95500,7 +95505,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:31.214837",
+    "last_updated": "2026-12-22T19:01:17.720422",
     "source_category_ids": [
       1932
     ],
@@ -95948,7 +95953,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:51.627291",
+    "last_updated": "2026-12-22T18:58:59.672448",
     "source_category_ids": [
       1945
     ],
@@ -96500,7 +96505,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:33.796481",
+    "last_updated": "2026-12-22T18:59:19.638340",
     "source_category_ids": [
       1955
     ],
@@ -97253,7 +97258,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:32:55.851652",
+    "last_updated": "2026-12-22T19:00:32.351393",
     "source_category_ids": [
       2003,
       1960
@@ -98341,7 +98346,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:15.495632",
+    "last_updated": "2026-12-22T19:00:08.871267",
     "source_category_ids": [
       1922
     ],
@@ -99127,7 +99132,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:21:15.732822",
+    "last_updated": "2026-12-22T18:59:31.502871",
     "source_category_ids": [
       1945
     ],
@@ -99230,7 +99235,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:36.919629",
+    "last_updated": "2026-12-22T19:01:43.472217",
     "source_category_ids": [
       1986,
       1934
@@ -100044,7 +100049,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-07T15:08:58.854238",
+    "last_updated": "2026-12-22T18:59:08.623885",
     "source_category_ids": [
       1947,
       1950
@@ -100326,7 +100331,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:21.399768",
+    "last_updated": "2026-12-22T19:00:34.785468",
     "source_category_ids": [
       1988
     ],
@@ -100434,7 +100439,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:37:32.366614",
+    "last_updated": "2026-12-22T19:01:27.937274",
     "source_category_ids": [
       1912
     ],
@@ -100847,7 +100852,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:23.797688",
+    "last_updated": "2026-12-22T19:00:47.683245",
     "source_category_ids": [],
     "source_product_id": 45139,
     "source_catalog_missing": false
@@ -101117,7 +101122,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:38:22.928528",
+    "last_updated": "2026-12-22T18:59:42.616569",
     "source_category_ids": [
       2208,
       1923
@@ -101636,7 +101641,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:38:58.957921",
+    "last_updated": "2026-12-22T19:01:17.048192",
     "source_category_ids": [
       1932
     ],
@@ -101670,7 +101675,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:39:04.270342",
+    "last_updated": "2026-12-22T19:00:28.338542",
     "source_category_ids": [
       2208
     ],
@@ -102479,7 +102484,7 @@
     "price": 482,
     "regular_our_price": 541,
     "description": "",
-    "full_description": "תיאור הסט כולל את החלק הרביעי ובכך משלים ל-7 כרכים. פסקי תשובות היא סדרה נפוצה של ספרי הלכה, בהם אסופת פסקים מעשיים מספרי הפוסקים וספרי שו\"ת, בעיקר אלה המכונים 'פוסקי זמננו'. הסדרה נכתבה על ידי הרב שמחה בן ציון אייזיק רבינוביץ. הסדרה מונה שבעה כרכים, מקבילים לחלקי הספר משנה ברורה של רבי ישראל מאיר הכהן, על חלק אורח חיים של השולחן ערוך, על החלק השלישי העוסק בהלכות שבת יצאו שני חלקים האחד מסימן רמ\"ב עד סימן ש' והשני מסימן ש\"א עד סימן שמ\"ד. בתחילת שנת ה'תשפ\"ד יצא הכרך האחרון בסדרה, על חלק ד' במשנה ברורה. הספר, על אף שנכתב על סדר ה'משנה ברורה', לא נועד לבאר רק את דעתו, אלא אף את דעתם של פוסקים נוספים, כמו בעל התניא, אשר קהלים רבים פוסקים על פיהם. כחסיד, מדגיש המחבר גם את מנהגי החסידות והוא מביא למנהגים אלה מקורות בספרות ההלכה או הקבלה. הסדרה עוסקת גם בעמדת ההלכה בשאלות טכנולוגיות שנתחדשו בעשרות השנים האחרונות. הסדרה קיבלה הסכמות מהרבנים רבי משה אריה פריינד, רבי שמואל הלוי וואזנר, רבי משה הלברשטאם, רבי נסים קרליץ, הרב יצחק טוביה וייס ועוד. (קרדיט: ויקיפדיה)",
+    "full_description": "תיאור פסקי תשובות היא סדרה נפוצה של ספרי הלכה, בהם אסופת פסקים מעשיים מספרי הפוסקים וספרי שו\"ת, בעיקר אלה המכונים 'פוסקי זמננו'. הסדרה נכתבה על ידי הרב שמחה בן ציון אייזיק רבינוביץ. הסדרה מונה שבעה כרכים, מקבילים לחלקי הספר משנה ברורה של רבי ישראל מאיר הכהן, על חלק אורח חיים של השולחן ערוך, על החלק השלישי העוסק בהלכות שבת יצאו שני חלקים האחד מסימן רמ\"ב עד סימן ש' והשני מסימן ש\"א עד סימן שמ\"ד. בתחילת שנת ה'תשפ\"ד יצא הכרך האחרון בסדרה, על חלק ד' במשנה ברורה. הספר, על אף שנכתב על סדר ה'משנה ברורה', לא נועד לבאר רק את דעתו, אלא אף את דעתם של פוסקים נוספים, כמו בעל התניא, אשר קהלים רבים פוסקים על פיהם. כחסיד, מדגיש המחבר גם את מנהגי החסידות והוא מביא למנהגים אלה מקורות בספרות ההלכה או הקבלה. הסדרה עוסקת גם בעמדת ההלכה בשאלות טכנולוגיות שנתחדשו בעשרות השנים האחרונות. הסדרה קיבלה הסכמות מהרבנים רבי משה אריה פריינד, רבי שמואל הלוי וואזנר, רבי משה הלברשטאם, רבי נסים קרליץ, הרב יצחק טוביה וייס ועוד. (קרדיט: ויקיפדיה)",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/3212007-1-1-600x600.jpg",
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/3212007-1-1.jpg",
@@ -102499,7 +102504,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:21.731915",
+    "last_updated": "2026-12-22T19:00:36.706134",
     "source_category_ids": [
       1993
     ],
@@ -103369,7 +103374,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:15.736956",
+    "last_updated": "2026-12-22T19:00:10.072231",
     "source_category_ids": [
       1922
     ],
@@ -106010,7 +106015,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-07T15:08:51.111001",
+    "last_updated": "2026-12-22T18:59:06.772233",
     "source_category_ids": [
       1948,
       1954
@@ -107582,7 +107587,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A1%D7%A4%D7%A8%D7%99-%D7%90%D7%91%D7%99%D7%A8-%D7%99%D7%A2%D7%A7%D7%91-25-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "40725",
     "sku": "531100",
     "name": "סט ספרי אביר יעקב 25 כרכים / עוז והדר",
     "original_price": 1100.0,
@@ -107609,7 +107614,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:46:26.992461",
+    "last_updated": "2026-12-22T19:00:03.433873",
     "source_category_ids": [],
     "source_product_id": 40725,
     "source_catalog_missing": false
@@ -109033,7 +109038,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-08T05:13:55.007713",
+    "last_updated": "2026-12-22T18:59:21.574500",
     "source_category_ids": [
       1922
     ],
@@ -109618,7 +109623,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:48:57.564066",
+    "last_updated": "2026-12-22T19:01:31.318635",
     "source_category_ids": [
       1912
     ],
@@ -109928,7 +109933,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:22.367170",
+    "last_updated": "2026-12-22T19:00:43.599166",
     "source_category_ids": [
       1983
     ],
@@ -111142,7 +111147,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:21.196591",
+    "last_updated": "2026-12-22T19:00:32.404306",
     "source_category_ids": [
       1922
     ],
@@ -111889,7 +111894,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:36.104547",
+    "last_updated": "2026-12-22T18:57:34.773476",
     "source_category_ids": [
       1995
     ],
@@ -113358,7 +113363,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:36.873947",
+    "last_updated": "2026-12-22T18:57:35.834003",
     "source_category_ids": [
       1944
     ],
@@ -114232,7 +114237,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A4%D7%A0%D7%99%D7%9D-%D7%9E%D7%90%D7%99%D7%A8%D7%95%D7%AA-2-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "40899",
     "sku": "524500",
     "name": "סט פנים מאירות (2 כרכים) / עוז והדר",
     "original_price": 117.0,
@@ -114257,7 +114262,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:55:30.900738",
+    "last_updated": "2026-12-22T19:00:30.100626",
     "source_category_ids": [
       1932
     ],
@@ -118134,7 +118139,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:21:59.603887",
+    "last_updated": "2026-12-22T19:00:26.061213",
     "source_category_ids": [
       1940
     ],
@@ -118546,7 +118551,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:00:50.110207",
+    "last_updated": "2026-12-22T19:00:03.934773",
     "source_category_ids": [
       1932
     ],
@@ -120887,7 +120892,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:08:16.571897",
+    "last_updated": "2026-12-22T18:56:12.428833",
     "source_category_ids": [
       1945
     ],
@@ -121227,7 +121232,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:04:26.939814",
+    "last_updated": "2026-12-22T18:59:48.700753",
     "source_category_ids": [
       2208,
       1923
@@ -124724,7 +124729,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:38.682917",
+    "last_updated": "2026-12-22T18:58:46.014203",
     "source_category_ids": [
       1924
     ],
@@ -125667,7 +125672,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:49.492987",
+    "last_updated": "2026-12-22T18:57:49.261145",
     "source_category_ids": [
       2260
     ],
@@ -125823,7 +125828,7 @@
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%97%D7%95%D7%9C-%D7%A9%D7%91%D7%AA-%D7%95%D7%AA%D7%94%D7%9C%D7%99%D7%9D%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%AA-%D7%A4%D7%A8%D7%99%D7%93%D7%9E%D7%9F/",
     "product_id": "43113",
     "sku": "715123",
-    "name": "סט סידור חול שבת ותהילים\r\nמהדורת פרידמן\r\nדמוי עור | ספרד",
+    "name": "סט סידור חול שבת ותהילים\nמהדורת פרידמן\nדמוי עור | ספרד",
     "original_price": 75.0,
     "regular_price": 95.0,
     "price": 87,
@@ -125839,8 +125844,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_07a4850a49494489a70856870e44bf88mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_612cfb72d20e446bb8163a0ae50c9b61mv2.jpg"
     ],
-    "category": "סידורים",
-    "parent_category": "סידורים",
+    "category": "סט סידורים",
+    "parent_category": "סט סידורים",
     "child_category": "",
     "categories": [
       "סט סידורים",
@@ -125852,7 +125857,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:10:22.630808",
+    "last_updated": "2026-12-22T18:59:46.548240",
     "source_category_ids": [
       2208,
       1923
@@ -125962,7 +125967,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:10:30.649079",
+    "last_updated": "2026-12-22T18:59:29.185192",
     "source_category_ids": [
       1990
     ],
@@ -126201,12 +126206,12 @@
       "שולחן ערוך מתיבתא"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:10:49.177629",
+    "last_updated": "2026-12-22T19:01:12.235814",
     "source_category_ids": [
       2226
     ],
@@ -126310,7 +126315,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:47.275545",
+    "last_updated": "2026-12-22T18:58:55.434126",
     "source_category_ids": [
       1949
     ],
@@ -126412,7 +126417,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:29.239159",
+    "last_updated": "2026-12-22T19:01:15.144582",
     "source_category_ids": [
       1932
     ],
@@ -126722,7 +126727,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:11:32.625461",
+    "last_updated": "2026-12-22T19:00:36.143645",
     "source_category_ids": [
       1990
     ],
@@ -126756,7 +126761,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:49.902094",
+    "last_updated": "2026-12-22T18:57:49.284678",
     "source_category_ids": [
       1995
     ],
@@ -127396,9 +127401,9 @@
     "product_id": "43359",
     "sku": "561301",
     "name": "סט 10 ספרי מאירים (1-10) / עוז והדר",
-    "original_price": 305.0,
+    "original_price": 304.0,
     "regular_price": 336.0,
-    "price": 351,
+    "price": 350,
     "regular_our_price": 387,
     "description": "סט 10 ספרי מאירים (חלקים 1-10) . מארז מרהיב של ספרי קריאה וקומיקס לילדים על גדולי ישראל. כריכה קשה, עמודי צבע מרהיבים מבית \"עוז והדר\".",
     "full_description": "תיאור סט 10 ספרי מאירים (1-10) – עוז והדר אנו שמחים לבשר על צאתו לאור של המארז המפואר הכולל את עשרת החלקים הראשונים בסדרת \"מאירים\" מבית \"עוז והדר\". הסט מגיש סיפורי הוד מופלאים על גדולי ישראל ומאורי האומה, המעובדים במיוחד לילדים ונוער, ומכניסים אותם לעולמם הקסום של הצדיקים. מה כולל הסט? 10 כרכים מרתקים: אוסף של סיפורים סוחפים המעבירים מסרים של אמונה, יראת שמים ומידות טובות. איורים מרהיבים: כל ספר מכיל 50 עמודי צבע מלאים בציורים חיים ומושקעים. מידע עשיר: משלב עובדות היסטוריות ומידע נדיר על השושלות החסידיות ומורשתן. מתנה מושלמת: מוגש במארז מהודר עם כריכות קשות ואיכותיות, עמידות לאורך זמן. העניקו לילדיכם אוצר של קריאה איכותית וחינוכית. הזמינו את הסט השלם עכשיו!",
@@ -127419,7 +127424,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:39.675850",
+    "last_updated": "2026-12-22T19:02:05.122861",
     "source_category_ids": [
       1970
     ],
@@ -128317,7 +128322,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:14:04.384032",
+    "last_updated": "2026-12-22T19:01:48.119840",
     "source_category_ids": [
       2185
     ],
@@ -128981,7 +128986,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:53.271136",
+    "last_updated": "2026-12-22T18:57:53.889479",
     "source_category_ids": [
       1995
     ],
@@ -129779,7 +129784,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:51.274337",
+    "last_updated": "2026-12-22T18:58:59.288448",
     "source_category_ids": [
       1923
     ],
@@ -130443,7 +130448,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:32.718084",
+    "last_updated": "2026-12-22T19:01:30.049508",
     "source_category_ids": [
       2013,
       1912
@@ -131340,7 +131345,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:18:11.314884",
+    "last_updated": "2026-12-22T19:00:46.992992",
     "source_category_ids": [
       1922
     ],
@@ -131515,7 +131520,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A1%D7%99%D7%93%D7%95%D7%A8%D7%99-%D7%9B%D7%99%D7%A1-%D7%9C%D7%92%D7%91%D7%A8-%D7%94%D7%9E%D7%90%D7%99%D7%A8-%D7%9C%D7%90%D7%A8%D7%A5-3-%D7%97%D7%9C%D7%A7%D7%99%D7%9D-%D7%90%D7%93/",
-    "product_id": "",
+    "product_id": "43691",
     "sku": "7900109",
     "name": "סט סידורי כיס לגבר המאיר לארץ 3 חלקים – אדום / הרב ישראל אברג'ל",
     "original_price": 115.0,
@@ -131528,8 +131533,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_352279107b394938b28330ff259c6cc9mv2.jpg"
     ],
-    "category": "מחזורים",
-    "parent_category": "מחזורים",
+    "category": "סידורים",
+    "parent_category": "סידורים",
     "child_category": "",
     "categories": [
       "מחזורים",
@@ -131542,7 +131547,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:18:26.748729",
+    "last_updated": "2026-12-22T18:59:37.443539",
     "source_category_ids": [
       1907,
       2208,
@@ -132158,7 +132163,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:37.153952",
+    "last_updated": "2026-12-22T19:01:45.349131",
     "source_category_ids": [
       1922
     ],
@@ -132408,7 +132413,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:19:41.843708",
+    "last_updated": "2026-12-22T19:01:54.367301",
     "source_category_ids": [
       1918
     ],
@@ -132464,8 +132469,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_326639ba37254e0294621acfb219a220mv2.png"
     ],
-    "category": "סידורים",
-    "parent_category": "סידורים",
+    "category": "סט סידורים",
+    "parent_category": "סט סידורים",
     "child_category": "",
     "categories": [
       "סט סידורים",
@@ -132477,7 +132482,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:42.041370",
+    "last_updated": "2026-12-22T18:59:57.724298",
     "source_category_ids": [
       2208,
       1923
@@ -133675,7 +133680,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:26.297020",
+    "last_updated": "2026-12-22T19:00:55.402203",
     "source_category_ids": [
       1983
     ],
@@ -133988,7 +133993,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:55.022684",
+    "last_updated": "2026-12-22T18:59:03.636307",
     "source_category_ids": [
       1907
     ],
@@ -134773,7 +134778,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:52.755986",
+    "last_updated": "2026-12-22T18:59:00.306258",
     "source_category_ids": [
       1965
     ],
@@ -136757,7 +136762,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:25:13.216886",
+    "last_updated": "2026-12-22T19:01:14.232548",
     "source_category_ids": [
       1932
     ],
@@ -137546,8 +137551,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_4dafc02acb7e41b98f1e32252c0e1eddmv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_cc86356adbc3417c97d989adf68c631emv2.png"
     ],
-    "category": "סידורים",
-    "parent_category": "סידורים",
+    "category": "סט סידורים",
+    "parent_category": "סט סידורים",
     "child_category": "",
     "categories": [
       "סט סידורים",
@@ -137559,7 +137564,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:26:12.737636",
+    "last_updated": "2026-12-22T18:59:53.770109",
     "source_category_ids": [
       2208,
       1923
@@ -137594,7 +137599,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:26:15.323521",
+    "last_updated": "2026-12-22T19:01:46.220442",
     "source_category_ids": [
       1983
     ],
@@ -139811,7 +139816,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:26.435197",
+    "last_updated": "2026-12-22T19:00:56.411262",
     "source_category_ids": [
       1933
     ],
@@ -141481,7 +141486,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:16:03.288241",
+    "last_updated": "2026-12-22T19:01:22.752034",
     "source_category_ids": [
       1955
     ],
@@ -141515,7 +141520,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-07T15:08:53.604749",
+    "last_updated": "2026-12-22T18:59:07.184338",
     "source_category_ids": [
       1950
     ],
@@ -142974,7 +142979,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:34.329994",
+    "last_updated": "2026-12-22T18:59:22.319482",
     "source_category_ids": [
       1922
     ],
@@ -142996,8 +143001,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_b1e3b67629664f39807c65187ed3f27amv2.png"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "סט סידורים",
+    "parent_category": "סט סידורים",
     "child_category": "",
     "categories": [
       "סט סידורים",
@@ -143010,7 +143015,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:40.996111",
+    "last_updated": "2026-12-22T18:59:49.154612",
     "source_category_ids": [
       2208,
       1923,
@@ -147362,7 +147367,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:06.874264",
+    "last_updated": "2026-12-22T18:58:10.967309",
     "source_category_ids": [
       2225
     ],
@@ -149663,7 +149668,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-08T05:13:37.920565",
+    "last_updated": "2026-12-22T18:59:16.372939",
     "source_category_ids": [
       1955
     ],
@@ -149748,7 +149753,7 @@
     "price": 196,
     "regular_our_price": 207,
     "description": "סט \"עמק המלך\" (2 כרכים) מאת המקובל רבי נפתלי הרץ בכרך . מחיבורי היסוד של קבלת האר\"י, המבאר את סודות הצמצום, שבירת הכלים, עולם התוהו ותהליך התיקון. מהדורה חדשה ומוקפדת.",
-    "full_description": "תיאור יסודות קבלת האר\"י – עמק המלך (2 כרכים) ספר \"עמק המלך\" , פרי עטו של המקובל רבי נפתלי הרץ בכרך זצ\"ל , נחשב לאחד מעמודי התווך בהבנת תורת הסוד של האר\"י הקדוש. הספר מגיש בצורה שיטתית ומסודרת את השתלשלות העולמות העליונים. במה עוסק הספר? הספר מהווה מעין \"מבוא\" עמוק ומקיף לקבלת האר\"י, ומתמקד בסוגיות המורכבות ביותר של תחילת הבריאה: סוד הצמצום: כיצד פינה האינסוף ברוך הוא מקום כדי לברוא את העולמות. עולם התוהו ושבירת הכלים: תיאור קבלי של העולמות שנחרבו לפני בריאת עולמנו, והסיבה הרוחנית לשבירתם. עולם התיקון: תהליך בירור הניצוצות, בניין הפרצופים, ותפקידו של האדם בתיקון הבריאה כולה. זהו ספר חובה לכל מי שמבקש להיכנס לעובי הקורה של לימוד הקבלה ולהבין את מושגי היסוד לעומקם. הוסיפו את יצירת המופת לארון הספרים שלכם!",
+    "full_description": "תיאור יסודות קבלת האר\"י – עמק המלך (2 כרכים) ספר \"עמק המלך\" , פרי עטו של המקובל רבי נפתלי הרץ בכרך זצ\"ל , נחשב לאחד מעמודי התווך בהבנת תורת הסוד של האר\"י הקדוש. הספר מגיש בצורה שיטתית ומסודרת את השתלשלות העולמות העליונים. הספר מודפס בכתב מרובע חברותיות מאירות עיניים. במה עוסק הספר? הספר מהווה מעין \"מבוא\" עמוק ומקיף לקבלת האר\"י, ומתמקד בסוגיות המורכבות ביותר של תחילת הבריאה: סוד הצמצום: כיצד פינה האינסוף ברוך הוא מקום כדי לברוא את העולמות. עולם התוהו ושבירת הכלים: תיאור קבלי של העולמות שנחרבו לפני בריאת עולמנו, והסיבה הרוחנית לשבירתם. עולם התיקון: תהליך בירור הניצוצות, בניין הפרצופים, ותפקידו של האדם בתיקון הבריאה כולה. זהו ספר חובה לכל מי שמבקש להיכנס לעובי הקורה של לימוד הקבלה ולהבין את מושגי היסוד לעומקם. הוסיפו את יצירת המופת לארון הספרים שלכם!",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_2bb4572de58e4bf0a9f742a0742295d0mv2.jpg",
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_2bb4572de58e4bf0a9f742a0742295d0mv2.jpg"
@@ -149765,7 +149770,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:42:36.999293",
+    "last_updated": "2026-12-22T19:00:18.843059",
     "source_category_ids": [
       1934
     ],
@@ -150567,7 +150572,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:44.859001",
+    "last_updated": "2026-12-22T18:57:44.815909",
     "source_category_ids": [
       2053
     ],
@@ -151867,7 +151872,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:45:07.772213",
+    "last_updated": "2026-12-22T19:00:37.341380",
     "source_category_ids": [
       1983
     ],
@@ -152110,7 +152115,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:54.025555",
+    "last_updated": "2026-12-22T18:57:54.010124",
     "source_category_ids": [
       1945
     ],
@@ -152732,7 +152737,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:06.874264",
+    "last_updated": "2026-12-22T18:58:10.967309",
     "source_category_ids": [
       2225
     ],
@@ -154844,7 +154849,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:22.862363",
+    "last_updated": "2026-12-22T19:00:43.865510",
     "source_category_ids": [
       1922
     ],
@@ -155019,7 +155024,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:54.741348",
+    "last_updated": "2026-12-22T18:57:54.753318",
     "source_category_ids": [
       2023
     ],
@@ -156137,7 +156142,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:11.373359",
+    "last_updated": "2026-12-22T18:58:15.641557",
     "source_category_ids": [
       1945
     ],
@@ -156345,7 +156350,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:44.637430",
+    "last_updated": "2026-12-22T18:57:43.955862",
     "source_category_ids": [
       1907
     ],
@@ -157223,7 +157228,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A1%D7%A4%D7%A8-%D7%94%D7%97%D7%99%D7%A0%D7%95%D7%9A-%D7%94%D7%9E%D7%A4%D7%95%D7%90%D7%A8-%D7%94%D7%95%D7%A6%D7%90%D7%AA-%D7%99%D7%A8%D7%99%D7%93-%D7%94%D7%A1%D7%A4%D7%A8%D7%99%D7%9D/",
-    "product_id": "",
+    "product_id": "44002",
     "sku": "7900309",
     "name": "סט מנחת חינוך הוצאת \"יריד הספרים\" 3 כרכים / רבי יוסף באב\"ד",
     "original_price": 165.0,
@@ -157249,7 +157254,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:52:09.510062",
+    "last_updated": "2026-12-22T19:00:05.254633",
     "source_category_ids": [],
     "source_product_id": 44002,
     "source_catalog_missing": false
@@ -157656,7 +157661,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:26.990422",
+    "last_updated": "2026-12-22T18:57:24.096110",
     "source_category_ids": [
       2051
     ],
@@ -158038,7 +158043,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:53:08.899316",
+    "last_updated": "2026-12-22T19:00:38.400616",
     "source_category_ids": [
       1983
     ],
@@ -159175,7 +159180,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:15.550706",
+    "last_updated": "2026-12-22T18:58:19.666134",
     "source_category_ids": [
       1995
     ],
@@ -161175,7 +161180,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:11.373359",
+    "last_updated": "2026-12-22T18:58:15.641557",
     "source_category_ids": [
       1945
     ],
@@ -162865,7 +162870,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:59:05.520965",
+    "last_updated": "2026-12-22T19:00:05.824224",
     "source_category_ids": [
       1993
     ],
@@ -163005,7 +163010,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:15.790996",
+    "last_updated": "2026-12-22T18:58:20.025121",
     "source_category_ids": [
       2023
     ],
@@ -163449,7 +163454,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:43.736292",
+    "last_updated": "2026-12-22T18:58:51.916063",
     "source_category_ids": [
       1995,
       1945
@@ -164071,7 +164076,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%AA%D7%A9%D7%95%D7%91%D7%95%D7%AA-%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99%D7%9D-19-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%9E%D7%9B%D7%95%D7%9F-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99/",
-    "product_id": "",
+    "product_id": "43512",
     "sku": "7900041",
     "name": "סט תשובות הראשונים 19 כרכים – מכון ירושלים",
     "original_price": 1399.0,
@@ -164097,7 +164102,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:00:38.076641",
+    "last_updated": "2026-12-22T19:02:04.316943",
     "source_category_ids": [
       1933,
       1932
@@ -164795,7 +164800,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:29.044074",
+    "last_updated": "2026-12-22T18:58:34.758783",
     "source_category_ids": [
       2092
     ],
@@ -165977,7 +165982,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:02:54.548670",
+    "last_updated": "2026-12-22T18:59:43.084735",
     "source_category_ids": [
       2208,
       1923,
@@ -167139,7 +167144,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A7%D7%99%D7%A6%D7%95%D7%A8-%D7%A0%D7%97%D7%9C%D7%AA-%D7%A9%D7%91%D7%A2%D7%94-%D7%92%D7%93%D7%95%D7%9C-2-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "45205",
     "sku": "513188",
     "name": "סט קיצור נחלת שבעה גדול (2 כרכים) / עוז והדר",
     "original_price": 86.0,
@@ -167164,7 +167169,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:04:22.159515",
+    "last_updated": "2026-12-22T19:00:49.518323",
     "source_category_ids": [],
     "source_product_id": 45205,
     "source_catalog_missing": false
@@ -167274,7 +167279,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A9%D7%99%D7%A9%D7%94-%D7%A1%D7%93%D7%A8%D7%99-%D7%9E%D7%A9%D7%A0%D7%94-%D7%A2%D7%9D-%D7%91%D7%99%D7%90%D7%95%D7%A8-%D7%9E%D7%A9%D7%A0%D7%AA-%D7%A8%D7%A4%D7%90%D7%9C-16-%D7%97%D7%95/",
-    "product_id": "",
+    "product_id": "49929",
     "sku": "N58231",
     "name": "סט שישה סדרי משנה עם ביאור משנת רפאל 16 חוברות",
     "original_price": 169.0,
@@ -167287,8 +167292,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/8282612.jpg"
     ],
-    "category": "ש\"ס משניות",
-    "parent_category": "ש\"ס משניות",
+    "category": "משניות לתלמידים",
+    "parent_category": "משניות לתלמידים",
     "child_category": "",
     "categories": [
       "משניות לתלמידים",
@@ -167301,7 +167306,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:04:32.356654",
+    "last_updated": "2026-12-22T19:01:23.662087",
     "source_category_ids": [
       1948,
       1950,
@@ -167689,7 +167694,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:04:59.418172",
+    "last_updated": "2026-12-22T18:59:39.474260",
     "source_category_ids": [
       2208,
       1957,
@@ -168943,8 +168948,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_fc4ea5454d73403e97ac674715c8fc11mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_165bb37692574e6b9880a6015f9b5d4bmv2.png"
     ],
-    "category": "סידורים",
-    "parent_category": "סידורים",
+    "category": "תהילים",
+    "parent_category": "תהילים",
     "child_category": "",
     "categories": [
       "סט סידורים",
@@ -168957,7 +168962,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:06:31.618005",
+    "last_updated": "2026-12-22T18:59:43.135320",
     "source_category_ids": [
       2208,
       1923,
@@ -169750,7 +169755,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:41.264557",
+    "last_updated": "2026-12-22T18:59:51.004013",
     "source_category_ids": [
       2208,
       1923,
@@ -170043,7 +170048,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:08:08.778002",
+    "last_updated": "2026-12-22T19:00:23.109793",
     "source_category_ids": [
       1915
     ],
@@ -170216,7 +170221,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:08:20.818211",
+    "last_updated": "2026-12-22T19:02:00.876079",
     "source_category_ids": [
       1918
     ],
@@ -171053,7 +171058,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-08T05:13:40.394672",
+    "last_updated": "2026-12-22T18:59:17.725530",
     "source_category_ids": [
       1955
     ],
@@ -171366,7 +171371,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:46.892585",
+    "last_updated": "2026-12-22T18:58:54.893453",
     "source_category_ids": [
       1907
     ],
@@ -171865,7 +171870,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A1%D7%99%D7%93%D7%95%D7%A8%D7%99-%D7%9B%D7%99%D7%A1-%D7%9C%D7%92%D7%91%D7%A8-%D7%94%D7%9E%D7%90%D7%99%D7%A8-%D7%9C%D7%90%D7%A8%D7%A5-3-%D7%97%D7%9C%D7%A7%D7%99%D7%9D-%D7%9C%D7%91/",
-    "product_id": "",
+    "product_id": "43693",
     "sku": "7900117",
     "name": "סט סידורי כיס לגבר המאיר לארץ 3 חלקים – לבן / הרב ישראל אברג'ל",
     "original_price": 115.0,
@@ -171892,7 +171897,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:10:16.070330",
+    "last_updated": "2026-12-22T18:59:38.902956",
     "source_category_ids": [
       1907,
       2208,
@@ -172762,7 +172767,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A1%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D-%D7%95%D7%9E%D7%97%D7%96%D7%95%D7%A8%D7%99%D7%9D-%D7%9C%D7%9B%D7%9C-%D7%94%D7%A9%D7%A0%D7%94-%D7%A7%D7%95%D7%9C-%D7%A8%D7%99%D7%A0%D7%94-%D7%95/",
-    "product_id": "",
+    "product_id": "43704",
     "sku": "7900161",
     "name": "סט סידורים ומחזורים לכל השנה קול רינה וישועה 15 חלקים/ הרב ישראל אברג'ל",
     "original_price": 410.0,
@@ -172775,8 +172780,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_fc90e449f4274636ae1a7155b2acc466mv2.png"
     ],
-    "category": "מחזורים",
-    "parent_category": "מחזורים",
+    "category": "סט סידורים",
+    "parent_category": "סט סידורים",
     "child_category": "",
     "categories": [
       "מחזורים",
@@ -172789,7 +172794,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:11:23.953925",
+    "last_updated": "2026-12-22T18:59:35.456260",
     "source_category_ids": [
       1907,
       2208,
@@ -175059,8 +175064,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-21-at-09.31.25.jpeg"
     ],
-    "category": "ספרי חסידות שונים",
-    "parent_category": "ספרי חסידות שונים",
+    "category": "ספרי קבלה",
+    "parent_category": "ספרי קבלה",
     "child_category": "",
     "categories": [
       "ספרי חסידות שונים",
@@ -175072,7 +175077,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:18.517527",
+    "last_updated": "2026-12-22T19:00:21.411484",
     "source_category_ids": [
       1922,
       1934
@@ -177545,7 +177550,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:17:28.526723",
+    "last_updated": "2026-12-22T19:01:35.698267",
     "source_category_ids": [
       1954
     ],
@@ -178079,7 +178084,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:17:14.837542",
+    "last_updated": "2026-12-22T19:02:06.170770",
     "source_category_ids": [
       1991
     ],
@@ -178241,8 +178246,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_a1fb2f0f8344422ea3ca9804a9de61efmv2.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "מפרשי הש\"ס",
+    "parent_category": "מפרשי הש\"ס",
     "child_category": "",
     "categories": [
       "מפרשי הש\"ס"
@@ -178253,7 +178258,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:18:19.443067",
+    "last_updated": "2026-12-22T19:00:53.750314",
     "source_category_ids": [
       1990
     ],
@@ -179460,7 +179465,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:29.044074",
+    "last_updated": "2026-12-22T18:58:34.758783",
     "source_category_ids": [
       2092
     ],
@@ -183768,7 +183773,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:28.254707",
+    "last_updated": "2026-12-22T19:01:12.098708",
     "source_category_ids": [
       1960
     ],
@@ -184016,7 +184021,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:26:05.557732",
+    "last_updated": "2026-12-22T18:59:52.928568",
     "source_category_ids": [
       2208,
       1923
@@ -187869,7 +187874,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:30:55.441300",
+    "last_updated": "2026-12-22T18:59:44.901078",
     "source_category_ids": [
       2208,
       1923,
@@ -187905,7 +187910,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:37.284691",
+    "last_updated": "2026-12-22T19:01:46.934535",
     "source_category_ids": [
       1983
     ],
@@ -188537,7 +188542,7 @@
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A7%D7%99%D7%A6%D7%95%D7%A8-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-%D7%A2%D7%A8%D7%95%D7%9A-%D7%94%D7%A8%D7%91-%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%94-%D7%9C%D7%90%D7%A9%D7%94-%D7%95%D7%9C%D7%91/",
     "product_id": "43717",
     "sku": "7900213",
-    "name": "סט קיצור שולחן ערוך הרב עובדיה לאשה ולבת 2 כרכים",
+    "name": "קיצור שולחן ערוך הרב עובדיה לאשה ולבת 2 כרכים",
     "original_price": 118.0,
     "regular_price": 160.0,
     "price": 136,
@@ -188551,8 +188556,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_5500c3aaa18640fcbab96809d9c72db4mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_d35f8dfc05e54a7198d057688bd9d02fmv2.jpg"
     ],
-    "category": "קיצור שולחן ערוך",
-    "parent_category": "קיצור שולחן ערוך",
+    "category": "ספרי מרן הרב עובדיה",
+    "parent_category": "ספרי מרן הרב עובדיה",
     "child_category": "",
     "categories": [
       "ספרי מרן הרב עובדיה",
@@ -188564,7 +188569,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:31:47.530508",
+    "last_updated": "2026-12-22T19:00:49.804009",
     "source_category_ids": [
       1942,
       2198
@@ -190510,7 +190515,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:39.260814",
+    "last_updated": "2026-12-22T18:59:46.803830",
     "source_category_ids": [
       2208,
       1923
@@ -191544,7 +191549,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:36:04.285835",
+    "last_updated": "2026-12-22T18:59:53.297630",
     "source_category_ids": [
       2208,
       1923
@@ -191960,7 +191965,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:21.302688",
+    "last_updated": "2026-12-22T19:00:34.373110",
     "source_category_ids": [
       1922
     ],
@@ -193374,7 +193379,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:38:37.734652",
+    "last_updated": "2026-12-22T18:59:55.374913",
     "source_category_ids": [
       2208,
       1923
@@ -193513,7 +193518,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:33.100665",
+    "last_updated": "2026-12-22T19:01:32.380463",
     "source_category_ids": [
       1987
     ],
@@ -193896,7 +193901,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:29:37.868263",
+    "last_updated": "2026-12-22T18:59:37.844903",
     "source_category_ids": [
       1907,
       2208,
@@ -194039,7 +194044,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:39:30.295245",
+    "last_updated": "2026-12-22T18:59:37.057952",
     "source_category_ids": [
       2208,
       1934
@@ -194165,8 +194170,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_e73f9bd8512949f4960a3346697f5006mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_42fe764022ba48bc9a23e4b8fe4a09bfmv2.png"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "מועדים",
+    "parent_category": "מועדים",
     "child_category": "",
     "categories": [
       "מועדים"
@@ -194177,7 +194182,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-07T15:09:06.439224",
+    "last_updated": "2026-12-22T18:59:13.621575",
     "source_category_ids": [
       2261
     ],
@@ -195185,7 +195190,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:49.902094",
+    "last_updated": "2026-12-22T18:57:49.284678",
     "source_category_ids": [
       1995
     ],
@@ -196978,7 +196983,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:43:47.463263",
+    "last_updated": "2026-12-22T19:02:04.796891",
     "source_category_ids": [
       1932
     ],
@@ -197499,7 +197504,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:47.275545",
+    "last_updated": "2026-12-22T18:58:55.434126",
     "source_category_ids": [
       1949
     ],
@@ -197842,7 +197847,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:08:16.905665",
+    "last_updated": "2026-12-22T18:56:12.380280",
     "source_category_ids": [
       1923
     ],
@@ -199513,7 +199518,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:51.274337",
+    "last_updated": "2026-12-22T18:58:59.288448",
     "source_category_ids": [
       1923
     ],
@@ -202231,7 +202236,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:50:20.374963",
+    "last_updated": "2026-12-22T19:00:20.285741",
     "source_category_ids": [
       1983
     ],
@@ -203008,7 +203013,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-%D7%A4%D7%A9%D7%95%D7%98%D7%95-%D7%A9%D7%9C-%D7%9E%D7%A7%D7%A8%D7%90-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A8%D7%9B%D7%94-51-%D7%97%D7%95%D7%91%D7%A8%D7%95%D7%AA/",
-    "product_id": "",
+    "product_id": "43515",
     "sku": "7900053",
     "name": "סט פשוטו של מקרא כריכה רכה – 51 חוברות",
     "original_price": 192.0,
@@ -203035,7 +203040,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:51:19.303443",
+    "last_updated": "2026-12-22T19:00:41.215178",
     "source_category_ids": [
       1909,
       1930,
@@ -204774,7 +204779,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:53:52.631451",
+    "last_updated": "2026-12-22T19:01:41.172495",
     "source_category_ids": [
       1934
     ],
@@ -205765,7 +205770,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:34.614232",
+    "last_updated": "2026-12-22T19:01:39.867332",
     "source_category_ids": [
       2009
     ],
@@ -206068,8 +206073,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_d1d9e79993554dc687793008104b2cbemv2.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "ספרי חסידות שונים",
+    "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
       "ספרי חסידות שונים"
@@ -206080,7 +206085,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:22.076092",
+    "last_updated": "2026-12-22T19:00:39.180223",
     "source_category_ids": [
       1922
     ],
@@ -206857,8 +206862,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/f45467d9-e157-4878-9bfa-1751cde63c5a.jpg"
     ],
-    "category": "חיבורים על הש\"ס",
-    "parent_category": "חיבורים על הש\"ס",
+    "category": "מפרשי הש\"ס",
+    "parent_category": "מפרשי הש\"ס",
     "child_category": "",
     "categories": [
       "חיבורים על הש\"ס",
@@ -206871,7 +206876,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:56:30.643054",
+    "last_updated": "2026-12-22T19:00:53.902843",
     "source_category_ids": [
       1988,
       1996,
@@ -207294,7 +207299,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:37.601445",
+    "last_updated": "2026-12-22T19:01:49.917930",
     "source_category_ids": [
       1967
     ],
@@ -207622,10 +207627,10 @@
     "product_id": "54484",
     "sku": "252200",
     "name": "סט שולחן ערוך פנינים (9 כרכים) / עוז והדר",
-    "original_price": 949.0,
-    "regular_price": 1020.0,
-    "price": 1092,
-    "regular_our_price": 1173,
+    "original_price": 950.0,
+    "regular_price": 1050.0,
+    "price": 1093,
+    "regular_our_price": 1208,
     "description": "",
     "full_description": "תיאור שולחן ערוך פנינים (9 כרכים) / מהדורת הפאר של עוז והדר ממלכת התורה \"עוז והדר\" מציגה את אחת ממהדורות הדגל של עולם התורה: סט שולחן ערוך פנינים בתשעה כרכים. מהדורה זו, המהווה אבן יסוד בכל בית מדרש וספרייה תורנית, מציעה חווית לימוד שאין שני לה, הודות לעריכה מדוקדקת ועיצוב חדשני המותאם ללומד בן ימינו. עריכה מחודשת ומוגהת יסודותיה של מהדורת \"פנינים\" נעוצים במהדורה המפורסמת של \"מכון ירושלים\" ו\"מורשה להנחיל\", אשר נערכה במשך שנים רבות על ידי צוות תלמידי חכמים מומחים על פי כתבי יד ודפוסים ישנים. על בסיס מוצק זה, השקיע צוות ענק של ממלכת התורה \"עוז והדר\" שבע שנות עבודה נוספות של עריכה, הגהה והוספות. במסגרת עבודה מאומצת זו, כלל הטקסט של השולחן ערוך ונושאי כליו נערך מחדש, תוך תיקון שיבושים רבים שהשתרשו במהדורות קודמות והוספת ביאורים והערות חיוניות המעשירות את הלימוד. התוצאה היא מהדורה מתוקנת ומסודרת מחדש, המייצגת את השלמות הכלולה מכל המעלות. עימוד מאיר עיניים ונושאי כלים על הדף המהדורה מתהדרת בעימוד חדש ומאיר עיניים. צורת הדף עוצבה על ידי מומחים באופן המעורר את זיכרון הלימוד, מקל על ההתמצאות והופך את הלימוד לחוויה נעימה וזורמת. לצד גוף השולחן ערוך, מובאים כל נושאי הכלים המרכזיים על העמוד, ומאפשרים לימוד רציף ומעמיק ללא צורך לדפדף לספרים נוספים. בין היתר, כוללת המהדורה: ספר \"פרי מגדים\" על חלק אורח חיים. ספרי \"קצות החושן\" ו\" נתיבות המשפט \" על חושן משפט. סיכום מעלות המהדורה סט שולחן ערוך פנינים של \"עוז והדר\" מהווה את המהדורה המתוקנת והמסודרת ביותר הקיימת כיום. זוהי יצירת מופת המשלבת שלמות, דיוק ויופי, והיא הכרחית לכל תלמיד חכם, אברך ובעל בית המבקש לקבוע את לימודו בהלכה בצורה הבהירה והמקיפה ביותר.",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/10/סט-שוע-קטן-7-600x600.png",
@@ -207648,7 +207653,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:57:26.398850",
+    "last_updated": "2026-12-22T19:01:10.260600",
     "source_category_ids": [
       1935
     ],
@@ -207680,7 +207685,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:16.219310",
+    "last_updated": "2026-12-22T19:00:11.849982",
     "source_category_ids": [],
     "source_product_id": 60403,
     "source_catalog_missing": false
@@ -207780,7 +207785,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:10:28.886930",
+    "last_updated": "2026-12-22T18:58:35.421999",
     "source_category_ids": [
       1924
     ],
@@ -209196,7 +209201,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T11:09:00.643433",
+    "last_updated": "2026-12-22T18:56:59.132369",
     "source_category_ids": [
       1945
     ],
@@ -232396,7 +232401,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:26.630803",
+    "last_updated": "2026-12-22T19:00:00.319222",
     "source_category_ids": [
       1991
     ],
@@ -232431,7 +232436,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:27.094954",
+    "last_updated": "2026-12-22T19:00:40.292270",
     "source_category_ids": [
       1949
     ],
@@ -232465,7 +232470,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:28.154471",
+    "last_updated": "2026-12-22T19:01:08.741907",
     "source_category_ids": [
       1935
     ],
@@ -232499,7 +232504,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:32.466226",
+    "last_updated": "2026-12-22T19:01:29.112244",
     "source_category_ids": [
       1912
     ],
@@ -232535,7 +232540,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:30.317340",
+    "last_updated": "2026-12-22T19:01:47.234774",
     "source_category_ids": [
       2161
     ],
@@ -232569,7 +232574,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:30.481101",
+    "last_updated": "2026-12-22T19:01:49.161940",
     "source_category_ids": [
       1949
     ],
@@ -232592,8 +232597,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/10/tora-meira-lower-box-high-quality-scaled.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/10/tora-meira-full-transparent.png"
     ],
-    "category": "מפרשי התורה",
-    "parent_category": "מפרשי התורה",
+    "category": "חומשים",
+    "parent_category": "חומשים",
     "child_category": "",
     "categories": [
       "חומשים",
@@ -232606,7 +232611,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:21:30.537657",
+    "last_updated": "2026-12-22T19:01:52.351256",
     "source_category_ids": [
       1909,
       1983,
@@ -232630,8 +232635,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/10/0055458-600x600-1.jpg"
     ],
-    "category": "גדולי הדורות",
-    "parent_category": "גדולי הדורות",
+    "category": "ספרי מוסר",
+    "parent_category": "ספרי מוסר",
     "child_category": "",
     "categories": [
       "גדולי הדורות",
@@ -232643,7 +232648,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:37.876008",
+    "last_updated": "2026-12-22T19:01:54.528440",
     "source_category_ids": [
       1991,
       1940
@@ -282365,8 +282370,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/11/8281206.jpg"
     ],
-    "category": "ספרי הראשונים",
-    "parent_category": "ספרי הראשונים",
+    "category": "הלכה",
+    "parent_category": "הלכה",
     "child_category": "",
     "categories": [
       "הלכה",
@@ -282378,7 +282383,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:34.554500",
+    "last_updated": "2026-12-22T19:01:52.586530",
     "source_category_ids": [
       1993,
       1933
@@ -282481,7 +282486,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:44.516592",
+    "last_updated": "2026-12-22T19:00:02.475084",
     "source_category_ids": [
       2261
     ],
@@ -284605,7 +284610,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:23.778081",
+    "last_updated": "2026-12-22T18:59:34.377913",
     "source_category_ids": [
       1922
     ],
@@ -284640,7 +284645,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:06.195882",
+    "last_updated": "2026-12-22T19:00:06.366737",
     "source_category_ids": [
       1993,
       1933
@@ -284663,8 +284668,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/4750216.jpg"
     ],
-    "category": "ספרי רבנו יוסף חיים",
-    "parent_category": "ספרי רבנו יוסף חיים",
+    "category": "פרשת השבוע",
+    "parent_category": "פרשת השבוע",
     "child_category": "",
     "categories": [
       "ספרי רבנו יוסף חיים",
@@ -284676,7 +284681,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:16.005168",
+    "last_updated": "2026-12-22T19:00:10.775446",
     "source_category_ids": [
       2003,
       1960
@@ -284711,7 +284716,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:06.578723",
+    "last_updated": "2026-12-22T19:01:06.071361",
     "source_category_ids": [
       1993
     ],
@@ -284745,7 +284750,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:24.094718",
+    "last_updated": "2026-12-22T19:01:20.937774",
     "source_category_ids": [
       2185
     ],
@@ -284768,8 +284773,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/05/PHOTO-2025-03-11-09-10-55.jpg.webp",
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/05/honk1h-1.jpg.webp"
     ],
-    "category": "חומשים",
-    "parent_category": "חומשים",
+    "category": "מפרשי התורה",
+    "parent_category": "מפרשי התורה",
     "child_category": "",
     "categories": [
       "חומשים",
@@ -284782,7 +284787,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:10.370274",
+    "last_updated": "2026-12-22T19:02:02.909733",
     "source_category_ids": [
       1909,
       2147,
@@ -288934,8 +288939,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/06/0780368-8-scaled-1.jpg"
     ],
-    "category": "נ\"ך מפורש",
-    "parent_category": "נ\"ך מפורש",
+    "category": "מקראות גדולות נ\"ך",
+    "parent_category": "מקראות גדולות נ\"ך",
     "child_category": "",
     "categories": [
       "מקראות גדולות נ\"ך"
@@ -288946,7 +288951,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:46:34.764458",
+    "last_updated": "2026-12-22T18:59:24.760634",
     "source_category_ids": [
       2269
     ],
@@ -288958,9 +288963,9 @@
     "product_id": "104477",
     "sku": "552750",
     "name": "סט רמב\"ם מבואר כחול 34 כרכים / עוז והדר",
-    "original_price": 1789.0,
+    "original_price": 2550.0,
     "regular_price": 2800.0,
-    "price": 2058,
+    "price": 2933,
     "regular_our_price": 3220,
     "description": "שדרגו את הלימוד עם סט רמב\"ם מבואר 34 כרכים (כחול) מבית עוז והדר. מהדורה מפוסקת ומנוקדת הכוללת ביאור משולב, ילקוט ביאורים ומבואות. הזמינו עכשיו במשלוח מהיר!",
     "full_description": "תיאור העשירו את ארון הספרים שלכם עם יצירת המופת התורנית – סט רמב\"ם מבואר 34 כרכים (כריכה כחולה) מבית הוצאת עוז והדר . מהדורה מונומנטלית זו מגישה את 'משנה תורה' לרמב\"ם בבהירות חסרת תקדים, בעיצוב נאה ומשובח המנגיש את דברי הנשר הגדול לכל לומד. לימוד הרמב\"ם בבהירות, בעיון ובעומק מהדורת הרמב\"ם המבואר של \"עוז והדר\" ערוכה בדקדוק רב ומציעה חוויית לימוד מושלמת. בזכות ביאור משולב, הכתוב בשפה ברורה ושווה לכל נפש, תוכלו ללמוד ולהבין את דברי הרמב\"ם ונושאי כליו ללא קושי. הביאור נלקט בקפידה מכלל מפרשי הרמב\"ם ומשתלב בטבעיות בטקסט, כך שכל הלכה הופכת למובנת ונהירה. היתרונות והמאפיינים של מהדורת עוז והדר: טקסט מנוקד, מקוטע ומפוסק: דברי הרמב\"ם מוגשים בצורה מאירת עיניים, מחולקים לקטעים נוחים לקריאה, בתוספת ניקוד מלא, פיסוק ומראי מקומות מדויקים. ביאור משולב ונגיש: פירוש רציף, שווה לכל נפש, המלוקט ממיטב מפרשי הרמב\"ם ומסייע בהבנת ההלכות על בוריין. ילקוט ביאורים וציונים מורחבים: בתחתית כל עמוד נוספו ציונים מורחבים המבוססים על מדור ה\"ילקוט ביאורים\" (מתוך מהדורת הרמב\"ם המורחבת של ההוצאה), המאפשרים העמקה נוספת למעוניינים בכך. הקדמות ומבואות לכל נושא: כל עניין חדש נפתח בהקדמה ומבוא מסודר, המעניקים ללומד רקע מקיף לפני תחילת הלימוד. פאר והדר: סט מרשים הכולל 34 כרכים בעיצוב יוקרתי (כריכה כחולה קלאסית), המהווה תוספת מכובדת לכל ספרייה. נכס תורני לכל בית יהודי בין אם אתם מקפידים על לימוד הרמב\"ם היומי, תלמידי חכמים המעיינים בהלכה, או לומדים המבקשים להכיר את פסיקותיו של הרמב\"ם מקרוב – הסט הזה יאיר לכם את הדרך. זוהי גם מתנה יוקרתית, בעלת ערך נצחי, לחתן לקראת חתונתו או כתרומה להעשרת ספריית בית הכנסת.",
@@ -288981,7 +288986,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:46:35.277992",
+    "last_updated": "2026-12-22T19:00:58.114247",
     "source_category_ids": [
       1927
     ],
@@ -319616,7 +319621,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:19.470351",
+    "last_updated": "2026-12-22T19:00:00.243754",
     "source_category_ids": [
       1991
     ],
@@ -319650,7 +319655,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:20.040281",
+    "last_updated": "2026-12-22T19:01:09.210063",
     "source_category_ids": [
       1935
     ],
@@ -321407,7 +321412,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:07:46.813847",
+    "last_updated": "2026-12-22T19:01:27.789104",
     "source_category_ids": [],
     "source_product_id": 102114,
     "source_catalog_missing": false
@@ -340973,7 +340978,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:33.838619",
+    "last_updated": "2026-12-22T19:01:19.340398",
     "source_category_ids": [
       2200
     ],
@@ -341007,7 +341012,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:44.974717",
+    "last_updated": "2026-12-22T19:01:43.974415",
     "source_category_ids": [
       1922
     ],
@@ -341615,8 +341620,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/Rfj47s.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/07/oAIjPw.jpg"
     ],
-    "category": "פרשת השבוע",
-    "parent_category": "פרשת השבוע",
+    "category": "פרשת השבוע לילדים",
+    "parent_category": "פרשת השבוע לילדים",
     "child_category": "",
     "categories": [
       "ספרים לילדים",
@@ -341629,7 +341634,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:10.774804",
+    "last_updated": "2026-12-22T19:01:26.362903",
     "source_category_ids": [
       1970,
       1960,
@@ -342827,7 +342832,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:37:11.796900",
+    "last_updated": "2026-12-22T19:00:26.479833",
     "source_category_ids": [
       2208
     ],
