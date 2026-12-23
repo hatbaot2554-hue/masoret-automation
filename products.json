@@ -2914,7 +2914,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:54.010124",
+    "last_updated": "2026-12-23T00:20:31.607473",
     "source_category_ids": [
       1945
     ],
@@ -3015,7 +3015,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:33:03.345897",
+    "last_updated": "2026-12-23T00:22:13.121355",
     "source_category_ids": [
       1907
     ],
@@ -3259,7 +3259,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:33:28.354805",
+    "last_updated": "2026-12-23T00:24:02.294535",
     "source_category_ids": [
       1923
     ],
@@ -4085,7 +4085,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:56:12.428833",
+    "last_updated": "2026-12-23T00:18:54.007262",
     "source_category_ids": [
       1945
     ],
@@ -4358,7 +4358,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:56:12.380280",
+    "last_updated": "2026-12-23T00:18:53.645575",
     "source_category_ids": [
       1923
     ],
@@ -5027,7 +5027,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:36:04.834333",
+    "last_updated": "2026-12-23T00:22:38.129363",
     "source_category_ids": [
       1923
     ],
@@ -5435,7 +5435,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:30.595342",
+    "last_updated": "2026-12-23T00:21:05.806186",
     "source_category_ids": [
       2074
     ],
@@ -5504,7 +5504,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:44.815909",
+    "last_updated": "2026-12-23T00:20:22.776453",
     "source_category_ids": [
       2053
     ],
@@ -6831,19 +6831,19 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/05/712414.jpg"
     ],
-    "category": "מחזורים",
-    "parent_category": "מחזורים",
+    "category": "ספרי חסידות שונים",
+    "parent_category": "ספרי חסידות שונים",
     "child_category": "",
     "categories": [
       "ספרי חסידות שונים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:38:23.858401",
+    "last_updated": "2026-12-23T00:22:12.454147",
     "source_category_ids": [
       1922
     ],
@@ -6977,12 +6977,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:38:33.700552",
+    "last_updated": "2026-12-23T00:24:58.376407",
     "source_category_ids": [
       1923
     ],
@@ -7325,7 +7325,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:50.549153",
+    "last_updated": "2026-12-23T00:21:25.841150",
     "source_category_ids": [
       2208
     ],
@@ -7463,7 +7463,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:39:16.243619",
+    "last_updated": "2026-12-23T00:24:09.900971",
     "source_category_ids": [
       1923
     ],
@@ -7741,7 +7741,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:39:38.347783",
+    "last_updated": "2026-12-23T00:24:21.068909",
     "source_category_ids": [
       1923
     ],
@@ -7912,7 +7912,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:37.239199",
+    "last_updated": "2026-12-23T00:24:00.447131",
     "source_category_ids": [
       1923
     ],
@@ -8546,9 +8546,9 @@
     "sku": "716311",
     "name": "סידור השלם מדליה דגם ריבועים אשכנז",
     "original_price": 69.0,
-    "regular_price": 73.0,
+    "regular_price": 76.0,
     "price": 80,
-    "regular_our_price": 84,
+    "regular_our_price": 88,
     "description": "",
     "full_description": "מידע נוסף סוג כריכה רכה",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_d152ae4796ae4dfeac46573824339db2mv2-600x600.png",
@@ -8569,7 +8569,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:40:46.602021",
+    "last_updated": "2026-12-23T00:24:18.298383",
     "source_category_ids": [
       1923
     ],
@@ -9019,7 +9019,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:41.403874",
+    "last_updated": "2026-12-23T00:24:14.467791",
     "source_category_ids": [
       1923
     ],
@@ -9600,7 +9600,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:39.031759",
+    "last_updated": "2026-12-23T00:21:13.946284",
     "source_category_ids": [
       1907
     ],
@@ -11614,7 +11614,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:44:49.653009",
+    "last_updated": "2026-12-23T00:22:32.806517",
     "source_category_ids": [
       1907
     ],
@@ -11786,7 +11786,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:53.998001",
+    "last_updated": "2026-12-23T00:22:44.970514",
     "source_category_ids": [
       1923
     ],
@@ -12382,7 +12382,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-5-%D7%9E%D7%97%D7%96%D7%95%D7%A8%D7%99%D7%9D-%D7%A2%D7%95%D7%A8-21-%D7%A1%D7%9E-%D7%A1%D7%A4%D7%A8%D7%93-%D7%97%D7%95%D7%9D-%D7%9E%D7%91%D7%A8%D7%99%D7%A7-%D7%A2%D7%95%D7%96-%D7%95/",
-    "product_id": "",
+    "product_id": "45475",
     "sku": "712467",
     "name": "סט 5 מחזורים עור (21 ס\"מ) ספרד חום מבריק / עוז והדר",
     "original_price": 1530.0,
@@ -12407,7 +12407,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:45:59.041371",
+    "last_updated": "2026-12-23T00:22:21.657509",
     "source_category_ids": [
       1907
     ],
@@ -13066,7 +13066,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:46:41.126523",
+    "last_updated": "2026-12-23T00:22:26.402607",
     "source_category_ids": [
       1907
     ],
@@ -13525,7 +13525,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:47:18.034590",
+    "last_updated": "2026-12-23T00:21:43.210662",
     "source_category_ids": [
       1907
     ],
@@ -14016,7 +14016,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:39.536477",
+    "last_updated": "2026-12-23T00:24:12.029150",
     "source_category_ids": [
       1923
     ],
@@ -16204,7 +16204,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:24.096110",
+    "last_updated": "2026-12-23T00:20:03.883259",
     "source_category_ids": [
       2051
     ],
@@ -17903,7 +17903,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:52:26.085077",
+    "last_updated": "2026-12-23T00:22:09.857958",
     "source_category_ids": [
       1907
     ],
@@ -18148,7 +18148,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:52:42.839057",
+    "last_updated": "2026-12-23T00:21:43.679496",
     "source_category_ids": [
       1907
     ],
@@ -19636,7 +19636,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:54.893453",
+    "last_updated": "2026-12-23T00:21:30.262092",
     "source_category_ids": [
       1907
     ],
@@ -19801,12 +19801,12 @@
       "מחזורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:54:53.088638",
+    "last_updated": "2026-12-23T00:22:20.896713",
     "source_category_ids": [
       1907
     ],
@@ -20178,7 +20178,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:30.595342",
+    "last_updated": "2026-12-23T00:21:05.806186",
     "source_category_ids": [
       2074
     ],
@@ -22707,7 +22707,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:58:14.042467",
+    "last_updated": "2026-12-23T00:21:54.634521",
     "source_category_ids": [
       1907
     ],
@@ -23401,7 +23401,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:59:03.883433",
+    "last_updated": "2026-12-23T00:24:06.950348",
     "source_category_ids": [
       1923,
       1924
@@ -25445,7 +25445,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:41.795026",
+    "last_updated": "2026-12-23T00:24:18.917438",
     "source_category_ids": [
       1923
     ],
@@ -26206,7 +26206,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:53.126572",
+    "last_updated": "2026-12-23T00:22:39.919924",
     "source_category_ids": [
       1923
     ],
@@ -26448,7 +26448,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:26.237342",
+    "last_updated": "2026-12-23T00:20:05.502802",
     "source_category_ids": [
       1992
     ],
@@ -26620,7 +26620,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:02:45.494026",
+    "last_updated": "2026-12-23T00:23:55.297709",
     "source_category_ids": [
       1923,
       1934
@@ -26795,7 +26795,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:02:57.615980",
+    "last_updated": "2026-12-23T00:23:04.778313",
     "source_category_ids": [
       1923,
       1934
@@ -27076,7 +27076,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:41.749867",
+    "last_updated": "2026-12-23T00:21:41.210383",
     "source_category_ids": [
       1907
     ],
@@ -27726,7 +27726,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:51.832038",
+    "last_updated": "2026-12-23T00:22:28.591240",
     "source_category_ids": [
       1907
     ],
@@ -28353,7 +28353,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:49.658687",
+    "last_updated": "2026-12-23T00:22:27.780260",
     "source_category_ids": [
       1907
     ],
@@ -28527,7 +28527,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:38.342274",
+    "last_updated": "2026-12-23T00:24:04.904049",
     "source_category_ids": [
       1923
     ],
@@ -28738,7 +28738,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:05:13.036485",
+    "last_updated": "2026-12-23T00:23:05.671089",
     "source_category_ids": [
       1923
     ],
@@ -28774,7 +28774,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:05:15.578227",
+    "last_updated": "2026-12-23T00:23:18.421347",
     "source_category_ids": [
       1923,
       1924
@@ -29636,7 +29636,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:20:32.485148",
+    "last_updated": "2026-12-23T00:23:11.747766",
     "source_category_ids": [
       1923
     ],
@@ -30231,7 +30231,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:07:00.797755",
+    "last_updated": "2026-12-23T00:21:59.440768",
     "source_category_ids": [
       1907
     ],
@@ -30506,7 +30506,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:07:22.305718",
+    "last_updated": "2026-12-23T00:24:57.751683",
     "source_category_ids": [
       1923
     ],
@@ -31129,7 +31129,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:08:13.978653",
+    "last_updated": "2026-12-23T00:24:23.108903",
     "source_category_ids": [
       1923
     ],
@@ -31197,7 +31197,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:08:19.180018",
+    "last_updated": "2026-12-23T00:24:56.661871",
     "source_category_ids": [
       1923
     ],
@@ -31466,12 +31466,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:08:56.614192",
+    "last_updated": "2026-12-23T00:24:45.360986",
     "source_category_ids": [
       1923
     ],
@@ -31713,7 +31713,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:11.784514",
+    "last_updated": "2026-12-23T00:20:46.911604",
     "source_category_ids": [
       1907
     ],
@@ -32058,7 +32058,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:09:42.591802",
+    "last_updated": "2026-12-23T00:24:42.623148",
     "source_category_ids": [
       1945
     ],
@@ -32092,7 +32092,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:56:54.667179",
+    "last_updated": "2026-12-23T00:19:35.950437",
     "source_category_ids": [
       2021
     ],
@@ -33106,7 +33106,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:41.898167",
+    "last_updated": "2026-12-23T00:21:41.400288",
     "source_category_ids": [
       1907
     ],
@@ -34881,7 +34881,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:13:03.168403",
+    "last_updated": "2026-12-23T00:22:08.577826",
     "source_category_ids": [
       1907
     ],
@@ -36069,7 +36069,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:14:27.691121",
+    "last_updated": "2026-12-23T00:21:50.671509",
     "source_category_ids": [
       1907
     ],
@@ -37185,7 +37185,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:41.992207",
+    "last_updated": "2026-12-23T00:21:41.639412",
     "source_category_ids": [
       1907
     ],
@@ -37598,7 +37598,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:16:22.122110",
+    "last_updated": "2026-12-23T00:24:12.117969",
     "source_category_ids": [
       1923
     ],
@@ -37771,7 +37771,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:35.421999",
+    "last_updated": "2026-12-23T00:21:09.943684",
     "source_category_ids": [
       1924
     ],
@@ -38970,12 +38970,12 @@
       "מחזורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:18:04.370306",
+    "last_updated": "2026-12-23T00:22:18.874100",
     "source_category_ids": [
       1907
     ],
@@ -39009,7 +39009,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:43.955862",
+    "last_updated": "2026-12-23T00:20:22.072940",
     "source_category_ids": [
       1907
     ],
@@ -39493,7 +39493,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:18:43.637556",
+    "last_updated": "2026-12-23T00:21:59.253570",
     "source_category_ids": [
       1907
     ],
@@ -40188,7 +40188,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%90%D7%91%D7%99%D7%A8-%D7%99%D7%A2%D7%A7%D7%91-%D7%A9%D7%97%D7%A8%D7%99%D7%AA-%D7%9C%D7%9E%D7%99%D7%A0%D7%A6%D7%99%D7%94-17-%D7%A1%D7%9E-%D7%A2%D7%95%D7%96/",
-    "product_id": "",
+    "product_id": "42298",
     "sku": "531618",
     "name": "סידור לשחרית אביר יעקב 12*17 ס\"מ / עוז והדר",
     "original_price": 24.0,
@@ -40213,7 +40213,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:19:37.018461",
+    "last_updated": "2026-12-23T00:22:47.604578",
     "source_category_ids": [
       1923
     ],
@@ -41186,7 +41186,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:20:44.918270",
+    "last_updated": "2026-12-23T00:22:56.404472",
     "source_category_ids": [
       1923
     ],
@@ -41815,7 +41815,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:21:30.481905",
+    "last_updated": "2026-12-23T00:24:54.086961",
     "source_category_ids": [
       1945
     ],
@@ -43351,7 +43351,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:14.808447",
+    "last_updated": "2026-12-23T00:20:50.829238",
     "source_category_ids": [
       2023
     ],
@@ -43942,7 +43942,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:24:03.273206",
+    "last_updated": "2026-12-23T00:21:53.466293",
     "source_category_ids": [
       1907
     ],
@@ -44114,12 +44114,12 @@
       "מחזורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:24:15.279113",
+    "last_updated": "2026-12-23T00:22:22.263816",
     "source_category_ids": [
       1907
     ],
@@ -44225,7 +44225,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:24:22.607833",
+    "last_updated": "2026-12-23T00:23:03.177840",
     "source_category_ids": [
       2197
     ],
@@ -44922,7 +44922,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:43.694978",
+    "last_updated": "2026-12-23T00:24:32.615626",
     "source_category_ids": [
       1923
     ],
@@ -45312,7 +45312,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%94%D7%A9%D7%9C%D7%9D-%D7%A4%D7%99%D7%95-12-%D7%A1%D7%9E-%D7%9C%D7%91%D7%9F-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "40959",
     "sku": "711167",
     "name": "סידור השלם פיו (12 ס\"מ) לבן / עוז והדר",
     "original_price": 36.0,
@@ -45339,7 +45339,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:25:59.615109",
+    "last_updated": "2026-12-23T00:24:26.827375",
     "source_category_ids": [
       1923
     ],
@@ -46366,7 +46366,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:59:04.493928",
+    "last_updated": "2026-12-23T00:21:39.131644",
     "source_category_ids": [
       1995
     ],
@@ -46682,7 +46682,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:27:42.473307",
+    "last_updated": "2026-12-23T00:24:22.209487",
     "source_category_ids": [
       1923
     ],
@@ -46920,12 +46920,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:27.614468",
+    "last_updated": "2026-12-23T00:22:57.891703",
     "source_category_ids": [
       1923
     ],
@@ -48067,7 +48067,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:29:17.531982",
+    "last_updated": "2026-12-23T00:21:53.033816",
     "source_category_ids": [
       1907
     ],
@@ -48836,12 +48836,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:30:12.253868",
+    "last_updated": "2026-12-23T00:24:00.813053",
     "source_category_ids": [
       1923
     ],
@@ -48981,7 +48981,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:30:22.448447",
+    "last_updated": "2026-12-23T00:22:51.899030",
     "source_category_ids": [
       1923
     ],
@@ -49392,7 +49392,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:42.887563",
+    "last_updated": "2026-12-23T00:21:52.728757",
     "source_category_ids": [
       1907
     ],
@@ -49439,9 +49439,9 @@
     "sku": "716320",
     "name": "סידור השלם מדליה דגם ריבועים אביר יעקב (עמ)",
     "original_price": 69.0,
-    "regular_price": 73.0,
+    "regular_price": 76.0,
     "price": 80,
-    "regular_our_price": 84,
+    "regular_our_price": 88,
     "description": "",
     "full_description": "תיאור סידור השלם דגם מדליה בנוסח עדות המזרח, בכריכת דמוי עור מהודרת עם סוגר מגנט, ניתן לבחור 3 דגמים. עיצוב מרהיב עין. תתקבל צלותהון ובעותהון!",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_aca4a96c1de84718ae368a0aa0973efemv2-600x600.png",
@@ -49461,7 +49461,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:31:04.487477",
+    "last_updated": "2026-12-23T00:24:16.221743",
     "source_category_ids": [
       1923
     ],
@@ -49632,7 +49632,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:31:17.470539",
+    "last_updated": "2026-12-23T00:24:44.828724",
     "source_category_ids": [
       1923
     ],
@@ -49769,7 +49769,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:48.576094",
+    "last_updated": "2026-12-23T00:24:59.792338",
     "source_category_ids": [
       1923,
       1924
@@ -50524,9 +50524,9 @@
     "regular_our_price": 26,
     "description": "סידור לתפילת שחרית של ימי החול מבית \"איש מצליח\" . אותיות ענק בפורמט גדול ונוח, כריכה קשה. הפתרון האידיאלי לפתיחת הבוקר בתפילה זורמת וברורה.",
     "full_description": "תיאור לפתוח את הבוקר באור גדול – סידור איש מצליח שחרית של חול (גדול, אותיות ענק) שעות הבוקר המוקדמות דורשות מאיתנו ריכוז מיוחד. כשקמים לתפילת שחרית, העיניים לעיתים עדיין עייפות, והצורך בטקסט ברור ומאיר עיניים הוא קריטי. סידור \"איש מצליח\" לשחרית של חול בפורמט גדול נוצר בדיוק למטרה זו – להעניק לכם פתיחה חלקה וברורה ליום שלכם. היתרונות הבולטים של המהדורה: אותיות מאירות עיניים: הכתב הגדול והמרווח מאפשר קריאה שוטפת ומהירה, מונע טעויות בקריאה ועוזר לשמור על קצב התפילה עם הציבור ללא מאמץ. מיקוד מושלם: הסידור מכיל אך ורק את תפילת שחרית לימי החול (כולל קריאת התורה של שני וחמישי וראש חודש). המיקוד הזה מאפשר להדפיס את הסידור באותיות ענק מבלי להפוך אותו לספר כבד ומסורבל. הלכות תפילין וציצית: הסידור כולל הדרכה מפורטת וברורה על סדר הנחת תפילין ועטיפת טלית, כולל כוונות ודינים נחוצים על פי מסורת עדות המזרח. איכות ועמידות: כריכה קשה וחזקה שתשמור על הסידור שלכם לאורך מאות ואלפי בקרים של תפילה. התחילו את היום שלכם עם תפילה זכה וברורה. הוסיפו את הסידור המיוחד לעגלה!",
-    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/6860316-600x600.jpg",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/ChatGPT-Image-13-בדצמ׳-2026-17_45_16-600x600.png",
     "images": [
-      "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/6860316.jpg"
+      "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/ChatGPT-Image-13-בדצמ׳-2026-17_45_16.png"
     ],
     "category": "סידורים",
     "parent_category": "סידורים",
@@ -50540,7 +50540,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:32:21.980620",
+    "last_updated": "2026-12-23T00:23:09.508608",
     "source_category_ids": [
       1923
     ],
@@ -50576,7 +50576,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:32.442076",
+    "last_updated": "2026-12-23T00:23:20.443718",
     "source_category_ids": [
       1923
     ],
@@ -51024,7 +51024,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:47.245457",
+    "last_updated": "2026-12-23T00:24:48.936271",
     "source_category_ids": [
       1923
     ],
@@ -51685,7 +51685,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:44.129402",
+    "last_updated": "2026-12-23T00:21:19.118636",
     "source_category_ids": [
       1995
     ],
@@ -52362,7 +52362,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:34:39.554095",
+    "last_updated": "2026-12-23T00:24:03.311130",
     "source_category_ids": [
       1923
     ],
@@ -53327,7 +53327,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:35:52.285370",
+    "last_updated": "2026-12-23T00:21:48.550535",
     "source_category_ids": [
       1907
     ],
@@ -53839,12 +53839,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:36:29.609727",
+    "last_updated": "2026-12-23T00:24:35.336288",
     "source_category_ids": [
       1923
     ],
@@ -55067,7 +55067,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:56.375029",
+    "last_updated": "2026-12-23T00:21:30.566753",
     "source_category_ids": [
       2177
     ],
@@ -55423,7 +55423,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:35.834003",
+    "last_updated": "2026-12-23T00:20:14.131764",
     "source_category_ids": [
       1944
     ],
@@ -56122,7 +56122,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:59:00.306258",
+    "last_updated": "2026-12-23T00:21:35.450925",
     "source_category_ids": [
       1965
     ],
@@ -57472,7 +57472,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:47.688487",
+    "last_updated": "2026-12-23T00:24:51.863160",
     "source_category_ids": [
       1923
     ],
@@ -57618,7 +57618,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%90%D7%99%D7%A9-%D7%9E%D7%A6%D7%9C%D7%99%D7%97-%D7%94%D7%A9%D7%9C%D7%9D-%D7%A4%D7%95%D7%A8%D7%9E%D7%98-%D7%91%D7%99%D7%A0%D7%95%D7%A0%D7%99-%D7%9B%D7%A8%D7%99/",
-    "product_id": "",
+    "product_id": "45092",
     "sku": "32018",
     "name": "סידור איש מצליח השלם – פורמט בינוני – כריכת סקאי – דק",
     "original_price": 28.0,
@@ -57643,7 +57643,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:40:54.039153",
+    "last_updated": "2026-12-23T00:23:07.404463",
     "source_category_ids": [
       1923
     ],
@@ -58902,7 +58902,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:42:23.532861",
+    "last_updated": "2026-12-23T00:24:20.352396",
     "source_category_ids": [
       1923
     ],
@@ -60569,7 +60569,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:39.031759",
+    "last_updated": "2026-12-23T00:21:13.946284",
     "source_category_ids": [
       1907
     ],
@@ -62379,7 +62379,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:46:54.790807",
+    "last_updated": "2026-12-23T00:22:26.603404",
     "source_category_ids": [
       1907
     ],
@@ -64432,7 +64432,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:38.973913",
+    "last_updated": "2026-12-23T00:24:09.031313",
     "source_category_ids": [
       1923
     ],
@@ -64501,7 +64501,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:19:53.794265",
+    "last_updated": "2026-12-23T00:24:31.758102",
     "source_category_ids": [
       1923
     ],
@@ -64569,7 +64569,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:49:45.968873",
+    "last_updated": "2026-12-23T00:24:49.681358",
     "source_category_ids": [
       1923
     ],
@@ -65460,7 +65460,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:46.607226",
+    "last_updated": "2026-12-23T00:22:03.739911",
     "source_category_ids": [
       1907
     ],
@@ -66412,7 +66412,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:19:58.939931",
+    "last_updated": "2026-12-23T00:24:39.456242",
     "source_category_ids": [
       1945
     ],
@@ -66824,7 +66824,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:14.808447",
+    "last_updated": "2026-12-23T00:20:50.829238",
     "source_category_ids": [
       2023
     ],
@@ -67032,7 +67032,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:20:06.966522",
+    "last_updated": "2026-12-23T00:24:30.867456",
     "source_category_ids": [
       1923
     ],
@@ -67688,7 +67688,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:54:16.695846",
+    "last_updated": "2026-12-23T00:23:17.729261",
     "source_category_ids": [
       1923
     ],
@@ -68195,12 +68195,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:54:58.110702",
+    "last_updated": "2026-12-23T00:23:57.458631",
     "source_category_ids": [
       1923
     ],
@@ -69489,7 +69489,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%90%D7%99%D7%A9-%D7%9E%D7%A6%D7%9C%D7%99%D7%97-%D7%94%D7%A9%D7%9C%D7%9D-%D7%A4%D7%95%D7%A8%D7%9E%D7%98-%D7%91%D7%99%D7%A0%D7%95%D7%A0%D7%99-%D7%9B%D7%A8%D7%99-2/",
-    "product_id": "",
+    "product_id": "45093",
     "sku": "32019",
     "name": "סידור איש מצליח השלם – פורמט בינוני – כריכת סקאי – עבה",
     "original_price": 25.0,
@@ -69514,7 +69514,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:56:37.203937",
+    "last_updated": "2026-12-23T00:23:06.650812",
     "source_category_ids": [
       1923
     ],
@@ -70762,7 +70762,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:02.068662",
+    "last_updated": "2026-12-23T00:20:40.084815",
     "source_category_ids": [
       1924
     ],
@@ -72567,7 +72567,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:28.627374",
+    "last_updated": "2026-12-23T00:22:59.949634",
     "source_category_ids": [
       1923
     ],
@@ -73625,7 +73625,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:50.549153",
+    "last_updated": "2026-12-23T00:21:25.841150",
     "source_category_ids": [
       2208
     ],
@@ -73694,7 +73694,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:56.375029",
+    "last_updated": "2026-12-23T00:21:30.566753",
     "source_category_ids": [
       2177
     ],
@@ -74238,7 +74238,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:02:45.605850",
+    "last_updated": "2026-12-23T00:22:47.153994",
     "source_category_ids": [
       1923
     ],
@@ -74581,7 +74581,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:48.391893",
+    "last_updated": "2026-12-23T00:24:56.362167",
     "source_category_ids": [
       1945
     ],
@@ -75068,7 +75068,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:03:46.129912",
+    "last_updated": "2026-12-23T00:22:45.111481",
     "source_category_ids": [
       1923
     ],
@@ -75319,7 +75319,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:56:59.132369",
+    "last_updated": "2026-12-23T00:19:41.010329",
     "source_category_ids": [
       1945
     ],
@@ -75977,7 +75977,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:42.184090",
+    "last_updated": "2026-12-23T00:21:44.362265",
     "source_category_ids": [
       1907
     ],
@@ -76502,7 +76502,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:20.025121",
+    "last_updated": "2026-12-23T00:20:56.008387",
     "source_category_ids": [
       2023
     ],
@@ -79992,7 +79992,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:09:56.939920",
+    "last_updated": "2026-12-23T00:22:47.038151",
     "source_category_ids": [
       1923
     ],
@@ -80409,7 +80409,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:56:21.182031",
+    "last_updated": "2026-12-23T00:19:02.990890",
     "source_category_ids": [
       2060
     ],
@@ -81451,7 +81451,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%94%D7%A9%D7%9C%D7%94-%D7%97%D7%95%D7%9C-%D7%A7%D7%98%D7%9F-17-%D7%A1%D7%9E-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "45267",
     "sku": "711132",
     "name": "סידור השל\"ה חול קטן (17 ס\"מ) / עוז והדר",
     "original_price": 81.0,
@@ -81476,7 +81476,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:12:19.719301",
+    "last_updated": "2026-12-23T00:23:58.452770",
     "source_category_ids": [
       1923
     ],
@@ -81826,7 +81826,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:12:44.054102",
+    "last_updated": "2026-12-23T00:22:02.026357",
     "source_category_ids": [
       1907
     ],
@@ -82256,7 +82256,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%92%D7%90%D7%95%D7%9C%D7%94-%D7%95%D7%99%D7%A9%D7%95%D7%A2%D7%94-%D7%9C%D7%91%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%A2%D7%9D-%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D/",
-    "product_id": "",
+    "product_id": "43698",
     "sku": "7900137",
     "name": "סידור גאולה וישועה לבת ישראל עם תהילים – ורוד אפרסק / הרב אברג'ל",
     "original_price": 33.0,
@@ -82281,7 +82281,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:13:14.867283",
+    "last_updated": "2026-12-23T00:23:22.702214",
     "source_category_ids": [
       1995
     ],
@@ -82800,7 +82800,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:40.646066",
+    "last_updated": "2026-12-23T00:21:15.530280",
     "source_category_ids": [
       2052
     ],
@@ -83592,7 +83592,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:59:03.636307",
+    "last_updated": "2026-12-23T00:21:39.164345",
     "source_category_ids": [
       1907
     ],
@@ -83907,7 +83907,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:15:01.935732",
+    "last_updated": "2026-12-23T00:22:40.747707",
     "source_category_ids": [
       1923
     ],
@@ -83942,7 +83942,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:15:04.309245",
+    "last_updated": "2026-12-23T00:22:55.840017",
     "source_category_ids": [
       1923
     ],
@@ -84220,7 +84220,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:45.799179",
+    "last_updated": "2026-12-23T00:24:37.542376",
     "source_category_ids": [
       1923,
       1945
@@ -84772,7 +84772,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:43.137762",
+    "last_updated": "2026-12-23T00:21:55.130289",
     "source_category_ids": [
       1907
     ],
@@ -85705,7 +85705,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%90%D7%91%D7%99%D7%A8-%D7%99%D7%A2%D7%A7%D7%91-%D7%9E%D7%A0%D7%97%D7%94-%D7%A2%D7%A8%D7%91%D7%99%D7%AA-%D7%9C%D7%9E%D7%99%D7%A0%D7%A6%D7%99%D7%94-17-%D7%A1%D7%9E/",
-    "product_id": "",
+    "product_id": "42299",
     "sku": "531619",
     "name": "סידור מנחה וערבית אביר יעקב / עוז והדר",
     "original_price": 24.0,
@@ -85730,7 +85730,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:17:18.351254",
+    "last_updated": "2026-12-23T00:22:38.894559",
     "source_category_ids": [
       2197
     ],
@@ -86085,7 +86085,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:41.478047",
+    "last_updated": "2026-12-23T00:24:13.099006",
     "source_category_ids": [
       1923
     ],
@@ -87198,7 +87198,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-5-%D7%9E%D7%97%D7%96%D7%95%D7%A8%D7%99%D7%9D-%D7%A2%D7%95%D7%A8-17-%D7%A1%D7%9E-%D7%A1%D7%A4%D7%A8%D7%93-%D7%95%D7%A8%D7%95%D7%93-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "40783",
     "sku": "528171",
     "name": "סט 5 מחזורים עור (17 ס\"מ) ספרד ורוד / עוז והדר",
     "original_price": 1150.0,
@@ -87223,7 +87223,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:19:28.986563",
+    "last_updated": "2026-12-23T00:22:14.622545",
     "source_category_ids": [
       1907
     ],
@@ -87812,7 +87812,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:20:14.042882",
+    "last_updated": "2026-12-23T00:22:37.198847",
     "source_category_ids": [
       1923
     ],
@@ -88922,7 +88922,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:21:49.166476",
+    "last_updated": "2026-12-23T00:24:50.997494",
     "source_category_ids": [
       1923
     ],
@@ -89691,7 +89691,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:13.884734",
+    "last_updated": "2026-12-23T00:19:54.191843",
     "source_category_ids": [
       2277
     ],
@@ -89795,7 +89795,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:22:59.973134",
+    "last_updated": "2026-12-23T00:23:56.430455",
     "source_category_ids": [
       2208
     ],
@@ -91826,7 +91826,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:25:35.787332",
+    "last_updated": "2026-12-23T00:21:47.822321",
     "source_category_ids": [
       1907
     ],
@@ -95953,7 +95953,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:59.672448",
+    "last_updated": "2026-12-23T00:21:35.106669",
     "source_category_ids": [
       1945
     ],
@@ -99427,8 +99427,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_ab06a448d0cd4fbc9fc03412cb1aa076mv2.webp"
     ],
-    "category": "לשליח ציבור",
-    "parent_category": "לשליח ציבור",
+    "category": "סידורים",
+    "parent_category": "סידורים",
     "child_category": "",
     "categories": [
       "לשליח ציבור",
@@ -99440,7 +99440,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:35:59.389664",
+    "last_updated": "2026-12-23T00:23:07.319667",
     "source_category_ids": [
       1961,
       1923
@@ -100786,7 +100786,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:37:55.993685",
+    "last_updated": "2026-12-23T00:24:38.200293",
     "source_category_ids": [
       1945
     ],
@@ -101021,7 +101021,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:38:12.820809",
+    "last_updated": "2026-12-23T00:24:05.367605",
     "source_category_ids": [
       1923
     ],
@@ -101432,7 +101432,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:38:45.165792",
+    "last_updated": "2026-12-23T00:22:37.765998",
     "source_category_ids": [
       1923
     ],
@@ -102675,7 +102675,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:40:17.236394",
+    "last_updated": "2026-12-23T00:22:53.998193",
     "source_category_ids": [
       1923
     ],
@@ -103713,7 +103713,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:41:32.482650",
+    "last_updated": "2026-12-23T00:21:51.299518",
     "source_category_ids": [
       1907
     ],
@@ -105137,7 +105137,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:43:28.450248",
+    "last_updated": "2026-12-23T00:23:20.813233",
     "source_category_ids": [
       1923,
       1924
@@ -105520,7 +105520,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:43:56.240563",
+    "last_updated": "2026-12-23T00:24:41.935614",
     "source_category_ids": [
       1923
     ],
@@ -107861,7 +107861,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:46:44.737543",
+    "last_updated": "2026-12-23T00:24:01.171218",
     "source_category_ids": [
       1923
     ],
@@ -108792,7 +108792,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:27.538542",
+    "last_updated": "2026-12-23T00:22:50.694749",
     "source_category_ids": [
       1923
     ],
@@ -109315,7 +109315,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:48:33.077151",
+    "last_updated": "2026-12-23T00:22:33.204789",
     "source_category_ids": [
       1907
     ],
@@ -110349,7 +110349,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:48.608054",
+    "last_updated": "2026-12-23T00:22:17.261571",
     "source_category_ids": [
       1907
     ],
@@ -110418,7 +110418,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:50:14.840590",
+    "last_updated": "2026-12-23T00:23:51.797702",
     "source_category_ids": [
       1923,
       1934
@@ -110453,7 +110453,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:50:17.399603",
+    "last_updated": "2026-12-23T00:21:46.441156",
     "source_category_ids": [
       1907
     ],
@@ -111894,7 +111894,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:34.773476",
+    "last_updated": "2026-12-23T00:20:13.685581",
     "source_category_ids": [
       1995
     ],
@@ -112836,7 +112836,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T01:17:33.753046",
+    "last_updated": "2026-12-23T00:21:57.199391",
     "source_category_ids": [
       1907
     ],
@@ -113363,7 +113363,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:35.834003",
+    "last_updated": "2026-12-23T00:20:14.131764",
     "source_category_ids": [
       1944
     ],
@@ -113733,7 +113733,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:46.719658",
+    "last_updated": "2026-12-23T00:22:05.756114",
     "source_category_ids": [
       1907
     ],
@@ -114925,7 +114925,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:41.160536",
+    "last_updated": "2026-12-23T00:24:14.168555",
     "source_category_ids": [
       1923
     ],
@@ -116495,7 +116495,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-5-%D7%9E%D7%97%D7%96%D7%95%D7%A8%D7%99%D7%9D-%D7%A2%D7%95%D7%A8-17-%D7%A1%D7%9E-%D7%A1%D7%A4%D7%A8%D7%93-%D7%97%D7%95%D7%9D-%D7%A2%D7%AA%D7%99%D7%A7-%D7%A2%D7%95%D7%96-%D7%95%D7%94/",
-    "product_id": "",
+    "product_id": "40784",
     "sku": "712418",
     "name": "סט 5 מחזורים עור (17 ס\"מ) ספרד חום עתיק / עוז והדר",
     "original_price": 1150.0,
@@ -116522,7 +116522,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:58:21.409990",
+    "last_updated": "2026-12-23T00:22:17.749800",
     "source_category_ids": [
       1907
     ],
@@ -117101,7 +117101,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:59:06.302196",
+    "last_updated": "2026-12-23T00:22:58.623349",
     "source_category_ids": [
       1923
     ],
@@ -117551,7 +117551,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:59:38.758398",
+    "last_updated": "2026-12-23T00:22:58.136670",
     "source_category_ids": [
       1923
     ],
@@ -117622,7 +117622,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:59:43.340159",
+    "last_updated": "2026-12-23T00:24:05.970921",
     "source_category_ids": [
       1923,
       1924
@@ -118000,7 +118000,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:00:10.305139",
+    "last_updated": "2026-12-23T00:24:53.869717",
     "source_category_ids": [
       1923
     ],
@@ -120617,7 +120617,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:03:40.791175",
+    "last_updated": "2026-12-23T00:21:56.576014",
     "source_category_ids": [
       1907
     ],
@@ -120749,12 +120749,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:03:50.938227",
+    "last_updated": "2026-12-23T00:24:27.509296",
     "source_category_ids": [
       1923
     ],
@@ -120892,7 +120892,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:56:12.428833",
+    "last_updated": "2026-12-23T00:18:54.007262",
     "source_category_ids": [
       1945
     ],
@@ -121540,7 +121540,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:04:50.419709",
+    "last_updated": "2026-12-23T00:21:55.322013",
     "source_category_ids": [
       1907
     ],
@@ -122161,7 +122161,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:05:35.048270",
+    "last_updated": "2026-12-23T00:22:02.785606",
     "source_category_ids": [
       1907
     ],
@@ -124240,7 +124240,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:36.906762",
+    "last_updated": "2026-12-23T00:23:55.943285",
     "source_category_ids": [
       1923,
       1934
@@ -124729,7 +124729,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:46.014203",
+    "last_updated": "2026-12-23T00:21:20.816660",
     "source_category_ids": [
       1924
     ],
@@ -124904,7 +124904,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:43.642153",
+    "last_updated": "2026-12-23T00:21:56.939361",
     "source_category_ids": [
       1907
     ],
@@ -125060,7 +125060,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%92%D7%90%D7%95%D7%9C%D7%94-%D7%95%D7%99%D7%A9%D7%95%D7%A2%D7%94-%D7%9C%D7%91%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%A2%D7%9D-%D7%AA%D7%94%D7%99%D7%9C%D7%99%D7%9D-2/",
-    "product_id": "",
+    "product_id": "43699",
     "sku": "7900141",
     "name": "סידור גאולה וישועה לבת ישראל עם תהילים – לבן / הרב אברג'ל",
     "original_price": 33.0,
@@ -125085,7 +125085,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:09:17.915923",
+    "last_updated": "2026-12-23T00:23:22.385982",
     "source_category_ids": [
       1995
     ],
@@ -125256,12 +125256,12 @@
       "מחזורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:09:31.299371",
+    "last_updated": "2026-12-23T00:22:13.314491",
     "source_category_ids": [
       1907
     ],
@@ -125672,7 +125672,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:49.261145",
+    "last_updated": "2026-12-23T00:20:27.275624",
     "source_category_ids": [
       2260
     ],
@@ -126315,7 +126315,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:55.434126",
+    "last_updated": "2026-12-23T00:21:30.551704",
     "source_category_ids": [
       1949
     ],
@@ -126761,7 +126761,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:49.284678",
+    "last_updated": "2026-12-23T00:20:27.730196",
     "source_category_ids": [
       1995
     ],
@@ -127067,12 +127067,12 @@
       "מחזורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:11:58.438737",
+    "last_updated": "2026-12-23T00:22:07.618463",
     "source_category_ids": [
       1907
     ],
@@ -127668,7 +127668,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:29.154405",
+    "last_updated": "2026-12-23T00:23:00.709790",
     "source_category_ids": [
       1923
     ],
@@ -128986,7 +128986,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:53.889479",
+    "last_updated": "2026-12-23T00:20:31.306031",
     "source_category_ids": [
       1995
     ],
@@ -129227,7 +129227,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:15:16.047839",
+    "last_updated": "2026-12-23T00:24:32.836357",
     "source_category_ids": [
       1923
     ],
@@ -129474,7 +129474,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:52.749878",
+    "last_updated": "2026-12-23T00:22:35.549469",
     "source_category_ids": [
       1923
     ],
@@ -129784,7 +129784,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:59.288448",
+    "last_updated": "2026-12-23T00:21:34.290531",
     "source_category_ids": [
       1923
     ],
@@ -129990,7 +129990,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:16:18.806266",
+    "last_updated": "2026-12-23T00:24:51.775627",
     "source_category_ids": [
       1923
     ],
@@ -130205,7 +130205,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:16:34.895137",
+    "last_updated": "2026-12-23T00:24:16.034298",
     "source_category_ids": [
       1923
     ],
@@ -130911,7 +130911,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%94%D7%9E%D7%90%D7%99%D7%A8-%D7%9C%D7%90%D7%A8%D7%A5-%D7%A4%D7%95%D7%A8%D7%9E%D7%98-%D7%9B%D7%99%D7%A1-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A8%D7%9B%D7%94-%D7%94/",
-    "product_id": "",
+    "product_id": "43705",
     "sku": "7900165",
     "name": "סידור המאיר לארץ פורמט כיס כריכה רכה / הרב יורם אברג'ל",
     "original_price": 20.5,
@@ -130936,7 +130936,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:17:33.694170",
+    "last_updated": "2026-12-23T00:23:53.871000",
     "source_category_ids": [
       1923
     ],
@@ -131955,7 +131955,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:19:08.115540",
+    "last_updated": "2026-12-23T00:23:03.467152",
     "source_category_ids": [
       1923
     ],
@@ -132422,7 +132422,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%90%D7%91%D7%99%D7%A8-%D7%99%D7%A2%D7%A7%D7%91-%D7%9E%D7%AA%D7%99%D7%91%D7%AA%D7%90-%D7%97%D7%95%D7%9C-%D7%A7%D7%98%D7%9F-17-%D7%A1%D7%9E-%D7%A2%D7%95%D7%96/",
-    "product_id": "",
+    "product_id": "45393",
     "sku": "711962",
     "name": "סידור אביר יעקב מתיבתא חול קטן (17 ס\"מ) / עוז והדר",
     "original_price": 76.0,
@@ -132447,7 +132447,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:19:44.262371",
+    "last_updated": "2026-12-23T00:22:40.201681",
     "source_category_ids": [
       1923
     ],
@@ -133013,7 +133013,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:20:30.023266",
+    "last_updated": "2026-12-23T00:23:18.110735",
     "source_category_ids": [
       1923
     ],
@@ -133540,7 +133540,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:45.727190",
+    "last_updated": "2026-12-23T00:24:40.528027",
     "source_category_ids": [
       1923
     ],
@@ -133993,7 +133993,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:59:03.636307",
+    "last_updated": "2026-12-23T00:21:39.164345",
     "source_category_ids": [
       1907
     ],
@@ -134430,7 +134430,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:22:16.042303",
+    "last_updated": "2026-12-23T00:22:30.679683",
     "source_category_ids": [
       1907
     ],
@@ -134778,7 +134778,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:59:00.306258",
+    "last_updated": "2026-12-23T00:21:35.450925",
     "source_category_ids": [
       1965
     ],
@@ -135672,12 +135672,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:23:53.330189",
+    "last_updated": "2026-12-23T00:24:47.258324",
     "source_category_ids": [
       1923
     ],
@@ -135814,7 +135814,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:24:03.713602",
+    "last_updated": "2026-12-23T00:23:54.355598",
     "source_category_ids": [
       1961,
       1945
@@ -137290,7 +137290,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:27.541914",
+    "last_updated": "2026-12-23T00:22:51.507462",
     "source_category_ids": [
       1923
     ],
@@ -138050,7 +138050,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:29.410704",
+    "last_updated": "2026-12-23T00:23:05.292758",
     "source_category_ids": [
       1923
     ],
@@ -138220,7 +138220,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:41.707031",
+    "last_updated": "2026-12-23T00:24:15.225035",
     "source_category_ids": [
       1923
     ],
@@ -140351,7 +140351,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:30:01.795784",
+    "last_updated": "2026-12-23T00:22:35.768480",
     "source_category_ids": [
       1923
     ],
@@ -140385,7 +140385,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:30:04.740370",
+    "last_updated": "2026-12-23T00:24:41.578215",
     "source_category_ids": [
       1945
     ],
@@ -141452,7 +141452,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:47.649471",
+    "last_updated": "2026-12-23T00:22:11.787840",
     "source_category_ids": [
       1907
     ],
@@ -142768,7 +142768,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:33:52.699655",
+    "last_updated": "2026-12-23T00:24:20.693306",
     "source_category_ids": [
       1923
     ],
@@ -143193,7 +143193,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:52.226117",
+    "last_updated": "2026-12-23T00:22:32.270943",
     "source_category_ids": [
       1907
     ],
@@ -143263,7 +143263,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:34:28.904100",
+    "last_updated": "2026-12-23T00:22:00.010417",
     "source_category_ids": [
       1907
     ],
@@ -143609,7 +143609,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:34:55.376755",
+    "last_updated": "2026-12-23T00:23:12.156299",
     "source_category_ids": [
       1923,
       1995,
@@ -144996,7 +144996,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-21T17:48:26.757803",
+    "last_updated": "2026-12-23T00:23:26.265275",
     "source_category_ids": [
       1995
     ],
@@ -145372,7 +145372,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:27.244956",
+    "last_updated": "2026-12-23T00:22:48.863434",
     "source_category_ids": [
       1923
     ],
@@ -145787,7 +145787,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:36.357082",
+    "last_updated": "2026-12-23T00:23:52.030900",
     "source_category_ids": [
       1945
     ],
@@ -147367,7 +147367,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:10.967309",
+    "last_updated": "2026-12-23T00:20:46.977736",
     "source_category_ids": [
       2225
     ],
@@ -148058,7 +148058,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:49.558540",
+    "last_updated": "2026-12-23T00:22:22.378379",
     "source_category_ids": [
       1907
     ],
@@ -150572,7 +150572,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:44.815909",
+    "last_updated": "2026-12-23T00:20:22.776453",
     "source_category_ids": [
       2053
     ],
@@ -150936,7 +150936,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:43:57.994949",
+    "last_updated": "2026-12-23T00:22:19.784267",
     "source_category_ids": [
       1907
     ],
@@ -151626,7 +151626,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:38.020804",
+    "last_updated": "2026-12-23T00:24:02.846342",
     "source_category_ids": [
       1923
     ],
@@ -152115,7 +152115,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:54.010124",
+    "last_updated": "2026-12-23T00:20:31.607473",
     "source_category_ids": [
       1945
     ],
@@ -152458,7 +152458,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:45:51.699884",
+    "last_updated": "2026-12-23T00:24:27.251920",
     "source_category_ids": [
       1923
     ],
@@ -152737,7 +152737,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:10.967309",
+    "last_updated": "2026-12-23T00:20:46.977736",
     "source_category_ids": [
       2225
     ],
@@ -153218,7 +153218,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:46:49.752328",
+    "last_updated": "2026-12-23T00:24:11.049718",
     "source_category_ids": [
       1923
     ],
@@ -153255,7 +153255,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:28.855229",
+    "last_updated": "2026-12-23T00:23:00.141473",
     "source_category_ids": [
       1923
     ],
@@ -154545,9 +154545,9 @@
     "sku": "716301",
     "name": "סידור השלם מדליה דגם ריבועים ספרד",
     "original_price": 69.0,
-    "regular_price": 73.0,
+    "regular_price": 76.0,
     "price": 80,
-    "regular_our_price": 84,
+    "regular_our_price": 88,
     "description": "",
     "full_description": "מידע נוסף סוג כריכה רכה",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_55b658bc64234c07affa02baeaa5c972mv2-600x600.png",
@@ -154568,7 +154568,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:48:32.362982",
+    "last_updated": "2026-12-23T00:24:18.596981",
     "source_category_ids": [
       1923
     ],
@@ -154718,7 +154718,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-5-%D7%9E%D7%97%D7%96%D7%95%D7%A8%D7%99%D7%9D-%D7%A2%D7%95%D7%A8-21-%D7%A1%D7%9E-%D7%A1%D7%A4%D7%A8%D7%93-%D7%9C%D7%91%D7%9F-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "40782",
     "sku": "712465",
     "name": "סט 5 מחזורים עור (21 ס\"מ) ספרד לבן / עוז והדר",
     "original_price": 1530.0,
@@ -154744,7 +154744,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:48:45.771555",
+    "last_updated": "2026-12-23T00:22:23.794150",
     "source_category_ids": [
       1907
     ],
@@ -155024,7 +155024,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:54.753318",
+    "last_updated": "2026-12-23T00:20:33.622413",
     "source_category_ids": [
       2023
     ],
@@ -156142,7 +156142,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:15.641557",
+    "last_updated": "2026-12-23T00:20:51.525922",
     "source_category_ids": [
       1945
     ],
@@ -156350,7 +156350,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:43.955862",
+    "last_updated": "2026-12-23T00:20:22.072940",
     "source_category_ids": [
       1907
     ],
@@ -157661,7 +157661,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:24.096110",
+    "last_updated": "2026-12-23T00:20:03.883259",
     "source_category_ids": [
       2051
     ],
@@ -157834,7 +157834,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:03:51.740820",
+    "last_updated": "2026-12-23T00:23:16.043470",
     "source_category_ids": [
       2197
     ],
@@ -158111,7 +158111,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:53:13.777019",
+    "last_updated": "2026-12-23T00:21:45.246125",
     "source_category_ids": [
       1907
     ],
@@ -158422,7 +158422,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:43.231102",
+    "last_updated": "2026-12-23T00:24:29.326582",
     "source_category_ids": [
       1923
     ],
@@ -159074,7 +159074,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:54:27.368708",
+    "last_updated": "2026-12-23T00:24:24.769061",
     "source_category_ids": [
       1923
     ],
@@ -159180,7 +159180,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:19.666134",
+    "last_updated": "2026-12-23T00:20:55.778421",
     "source_category_ids": [
       1995
     ],
@@ -160082,8 +160082,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_56e5be44c1824aae84d9f1a502edc23fmv2.jpg"
     ],
-    "category": "סידורים",
-    "parent_category": "סידורים",
+    "category": "סידורים לבת ישראל",
+    "parent_category": "סידורים לבת ישראל",
     "child_category": "",
     "categories": [
       "סידורים",
@@ -160096,7 +160096,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:32.157501",
+    "last_updated": "2026-12-23T00:23:12.428880",
     "source_category_ids": [
       1923,
       1995,
@@ -160236,7 +160236,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:55:51.028945",
+    "last_updated": "2026-12-23T00:22:42.414710",
     "source_category_ids": [
       1923
     ],
@@ -160654,7 +160654,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:44.618104",
+    "last_updated": "2026-12-23T00:22:00.903493",
     "source_category_ids": [
       1907
     ],
@@ -161180,7 +161180,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:15.641557",
+    "last_updated": "2026-12-23T00:20:51.525922",
     "source_category_ids": [
       1945
     ],
@@ -162310,12 +162310,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:58:26.098519",
+    "last_updated": "2026-12-23T00:23:57.826854",
     "source_category_ids": [
       1923
     ],
@@ -163010,7 +163010,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:20.025121",
+    "last_updated": "2026-12-23T00:20:56.008387",
     "source_category_ids": [
       2023
     ],
@@ -163077,7 +163077,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:59:22.023913",
+    "last_updated": "2026-12-23T00:24:33.307421",
     "source_category_ids": [
       1923
     ],
@@ -163249,7 +163249,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:59:34.270937",
+    "last_updated": "2026-12-23T00:24:49.380619",
     "source_category_ids": [
       1923
     ],
@@ -163454,7 +163454,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:51.916063",
+    "last_updated": "2026-12-23T00:21:26.039709",
     "source_category_ids": [
       1995,
       1945
@@ -163994,7 +163994,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:00:30.841120",
+    "last_updated": "2026-12-23T00:21:45.771396",
     "source_category_ids": [
       1907
     ],
@@ -164309,7 +164309,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:00:52.938268",
+    "last_updated": "2026-12-23T00:24:54.311280",
     "source_category_ids": [
       1923
     ],
@@ -164800,7 +164800,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:34.758783",
+    "last_updated": "2026-12-23T00:21:10.239482",
     "source_category_ids": [
       2092
     ],
@@ -167135,7 +167135,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:27.320002",
+    "last_updated": "2026-12-23T00:22:49.742158",
     "source_category_ids": [
       1923
     ],
@@ -167269,7 +167269,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:04:30.076184",
+    "last_updated": "2026-12-23T00:24:58.754220",
     "source_category_ids": [
       1923,
       1924
@@ -167705,7 +167705,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%94%D7%9E%D7%90%D7%99%D7%A8-%D7%9C%D7%90%D7%A8%D7%A5-%D7%A4%D7%95%D7%A8%D7%9E%D7%98-%D7%9B%D7%99%D7%A1-%D7%9B%D7%A8%D7%99%D7%9B%D7%94-%D7%A7%D7%A9%D7%94-%D7%94/",
-    "product_id": "",
+    "product_id": "43706",
     "sku": "7900169",
     "name": "סידור המאיר לארץ פורמט כיס כריכה קשה / הרב יורם אברג'ל",
     "original_price": 33.0,
@@ -167730,7 +167730,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:05:01.643533",
+    "last_updated": "2026-12-23T00:23:53.281090",
     "source_category_ids": [
       1923
     ],
@@ -169339,7 +169339,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:46.235072",
+    "last_updated": "2026-12-23T00:24:44.920256",
     "source_category_ids": [
       1923
     ],
@@ -169613,7 +169613,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:48.742882",
+    "last_updated": "2026-12-23T00:22:20.124962",
     "source_category_ids": [
       1907
     ],
@@ -171371,7 +171371,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:54.893453",
+    "last_updated": "2026-12-23T00:21:30.262092",
     "source_category_ids": [
       1907
     ],
@@ -172113,7 +172113,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%99%D7%93%D7%95%D7%A8-%D7%94%D7%A9%D7%9C%D7%9D-%D7%A2%D7%9D-%D7%99%D7%95%D7%A6%D7%A8%D7%95%D7%AA-%D7%A1%D7%A7%D7%90%D7%99-17-%D7%A1%D7%9E-%D7%97%D7%95%D7%9D-%D7%A1%D7%A4%D7%A8%D7%93/",
-    "product_id": "",
+    "product_id": "42786",
     "sku": "715113",
     "name": "סידור השלם עם יוצרות סקאי (17 ס\"מ) חום ספרד",
     "original_price": 41.0,
@@ -172139,7 +172139,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:10:36.192508",
+    "last_updated": "2026-12-23T00:24:24.313891",
     "source_category_ids": [
       1923
     ],
@@ -173349,7 +173349,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:42.638768",
+    "last_updated": "2026-12-23T00:21:47.321293",
     "source_category_ids": [
       1907
     ],
@@ -173879,7 +173879,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:12:44.509236",
+    "last_updated": "2026-12-23T00:22:44.883407",
     "source_category_ids": [
       1923
     ],
@@ -174521,7 +174521,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:13:27.909746",
+    "last_updated": "2026-12-23T00:24:55.702961",
     "source_category_ids": [
       1945
     ],
@@ -175216,7 +175216,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:26.981063",
+    "last_updated": "2026-12-23T00:22:49.478951",
     "source_category_ids": [
       1923
     ],
@@ -175995,8 +175995,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/08/exec-724e010d-a413-43c1-add0-106206e16790.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/08/exec-7308e6d7-be42-4a10-adef-18f13a55ffef.png"
     ],
-    "category": "סידורים",
-    "parent_category": "סידורים",
+    "category": "סידורים בכריכת בד",
+    "parent_category": "סידורים בכריכת בד",
     "child_category": "",
     "categories": [
       "סידורים",
@@ -176056,7 +176056,7 @@
         "לבן"
       ]
     },
-    "last_updated": "2026-11-18T00:15:24.394490",
+    "last_updated": "2026-12-23T00:23:21.214324",
     "source_category_ids": [
       1923,
       2277
@@ -178327,7 +178327,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:18:24.635620",
+    "last_updated": "2026-12-23T00:22:10.671448",
     "source_category_ids": [
       1907
     ],
@@ -178700,7 +178700,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:36.979405",
+    "last_updated": "2026-12-23T00:23:51.303000",
     "source_category_ids": [
       1923
     ],
@@ -179465,7 +179465,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:34.758783",
+    "last_updated": "2026-12-23T00:21:10.239482",
     "source_category_ids": [
       2092
     ],
@@ -179947,7 +179947,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:42.317159",
+    "last_updated": "2026-12-23T00:24:22.720383",
     "source_category_ids": [
       1923
     ],
@@ -180700,7 +180700,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:27.512857",
+    "last_updated": "2026-12-23T00:22:54.193012",
     "source_category_ids": [
       1923
     ],
@@ -180873,7 +180873,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:21:44.748480",
+    "last_updated": "2026-12-23T00:24:03.961429",
     "source_category_ids": [
       1923
     ],
@@ -181263,7 +181263,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:42.809889",
+    "last_updated": "2026-12-23T00:24:24.582522",
     "source_category_ids": [
       1923
     ],
@@ -181748,7 +181748,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:46.823663",
+    "last_updated": "2026-12-23T00:22:04.526321",
     "source_category_ids": [
       1907
     ],
@@ -182036,7 +182036,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:51.954144",
+    "last_updated": "2026-12-23T00:22:28.870444",
     "source_category_ids": [
       1907
     ],
@@ -182070,7 +182070,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:52.125260",
+    "last_updated": "2026-12-23T00:22:29.833273",
     "source_category_ids": [
       1907
     ],
@@ -182418,7 +182418,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:23:49.123270",
+    "last_updated": "2026-12-23T00:24:46.903677",
     "source_category_ids": [
       1923
     ],
@@ -183041,7 +183041,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:29.841210",
+    "last_updated": "2026-12-23T00:23:08.783036",
     "source_category_ids": [
       1923
     ],
@@ -183489,7 +183489,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:25:27.160883",
+    "last_updated": "2026-12-23T00:22:03.650735",
     "source_category_ids": [
       1907
     ],
@@ -186077,7 +186077,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:28:32.187399",
+    "last_updated": "2026-12-23T00:22:30.721877",
     "source_category_ids": [
       1907
     ],
@@ -190936,7 +190936,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-5-%D7%9E%D7%97%D7%96%D7%95%D7%A8%D7%99%D7%9D-%D7%A2%D7%95%D7%A8-17-%D7%A1%D7%9E-%D7%A1%D7%A4%D7%A8%D7%93-%D7%9C%D7%91%D7%9F-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "45453",
     "sku": "712415",
     "name": "סט 5 מחזורים עור (17 ס\"מ) ספרד לבן / עוז והדר",
     "original_price": 1150.0,
@@ -190961,7 +190961,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:35:12.034193",
+    "last_updated": "2026-12-23T00:22:17.858690",
     "source_category_ids": [
       1907
     ],
@@ -192269,12 +192269,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:37:14.635419",
+    "last_updated": "2026-12-23T00:24:29.644751",
     "source_category_ids": [
       1923
     ],
@@ -192718,7 +192718,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:37:51.066400",
+    "last_updated": "2026-12-23T00:24:07.138735",
     "source_category_ids": [
       1923
     ],
@@ -193409,12 +193409,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:38:40.208656",
+    "last_updated": "2026-12-23T00:24:31.331155",
     "source_category_ids": [
       1923
     ],
@@ -194427,7 +194427,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:53.809485",
+    "last_updated": "2026-12-23T00:22:42.040755",
     "source_category_ids": [
       1923
     ],
@@ -195190,7 +195190,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:57:49.284678",
+    "last_updated": "2026-12-23T00:20:27.730196",
     "source_category_ids": [
       1995
     ],
@@ -195730,12 +195730,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:41:47.819979",
+    "last_updated": "2026-12-23T00:24:28.832416",
     "source_category_ids": [
       1923
     ],
@@ -197504,7 +197504,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:55.434126",
+    "last_updated": "2026-12-23T00:21:30.551704",
     "source_category_ids": [
       1949
     ],
@@ -197847,7 +197847,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:56:12.380280",
+    "last_updated": "2026-12-23T00:18:53.645575",
     "source_category_ids": [
       1923
     ],
@@ -198685,7 +198685,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:45:57.264777",
+    "last_updated": "2026-12-23T00:22:09.683491",
     "source_category_ids": [
       1907
     ],
@@ -199140,7 +199140,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:46:26.935420",
+    "last_updated": "2026-12-23T00:21:50.946525",
     "source_category_ids": [
       1907
     ],
@@ -199518,7 +199518,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:59.288448",
+    "last_updated": "2026-12-23T00:21:34.290531",
     "source_category_ids": [
       1923
     ],
@@ -199660,7 +199660,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:47.183066",
+    "last_updated": "2026-12-23T00:22:07.829337",
     "source_category_ids": [
       1907
     ],
@@ -200193,7 +200193,7 @@
         "דגם שיש"
       ]
     },
-    "last_updated": "2026-11-18T00:47:40.760527",
+    "last_updated": "2026-12-23T00:23:09.673226",
     "source_category_ids": [
       1923
     ],
@@ -201234,7 +201234,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:49:00.435474",
+    "last_updated": "2026-12-23T00:24:09.612267",
     "source_category_ids": [
       1923
     ],
@@ -201890,7 +201890,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:49:50.015022",
+    "last_updated": "2026-12-23T00:22:26.042915",
     "source_category_ids": [
       1907
     ],
@@ -202770,7 +202770,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A1%D7%98-5-%D7%9E%D7%97%D7%96%D7%95%D7%A8%D7%99%D7%9D-%D7%A2%D7%95%D7%A8-21-%D7%A1%D7%9E-%D7%A1%D7%A4%D7%A8%D7%93-%D7%A7%D7%A8%D7%9D-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "45474",
     "sku": "712466",
     "name": "סט 5 מחזורים עור (21 ס\"מ) ספרד קרם / עוז והדר",
     "original_price": 1530.0,
@@ -202795,7 +202795,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:51:01.635541",
+    "last_updated": "2026-12-23T00:22:23.985723",
     "source_category_ids": [
       1907
     ],
@@ -203597,7 +203597,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:52:02.234127",
+    "last_updated": "2026-12-23T00:24:39.840632",
     "source_category_ids": [
       1945
     ],
@@ -204847,7 +204847,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T05:00:18.262971",
+    "last_updated": "2026-12-23T00:22:35.354392",
     "source_category_ids": [
       1923
     ],
@@ -204876,12 +204876,12 @@
       "סידורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:54:00.213835",
+    "last_updated": "2026-12-23T00:24:47.575858",
     "source_category_ids": [
       1923
     ],
@@ -205324,7 +205324,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:54:35.826819",
+    "last_updated": "2026-12-23T00:22:54.655700",
     "source_category_ids": [
       1923
     ],
@@ -205595,7 +205595,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:47.879265",
+    "last_updated": "2026-12-23T00:22:15.186685",
     "source_category_ids": [
       1907
     ],
@@ -206771,7 +206771,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:56:23.202472",
+    "last_updated": "2026-12-23T00:22:56.188053",
     "source_category_ids": [
       1923
     ],
@@ -206949,7 +206949,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:56:35.646220",
+    "last_updated": "2026-12-23T00:22:01.620740",
     "source_category_ids": [
       1907
     ],
@@ -207785,7 +207785,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:58:35.421999",
+    "last_updated": "2026-12-23T00:21:09.943684",
     "source_category_ids": [
       1924
     ],
@@ -209201,7 +209201,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-22T18:56:59.132369",
+    "last_updated": "2026-12-23T00:19:41.010329",
     "source_category_ids": [
       1945
     ],
@@ -232720,7 +232720,7 @@
         "כסף"
       ]
     },
-    "last_updated": "2026-12-09T13:21:30.765772",
+    "last_updated": "2026-12-23T00:23:02.817274",
     "source_category_ids": [
       2197
     ],
@@ -232754,7 +232754,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:32.224372",
+    "last_updated": "2026-12-23T00:23:16.183503",
     "source_category_ids": [
       2277
     ],
@@ -232788,7 +232788,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:45.374817",
+    "last_updated": "2026-12-23T00:24:36.080684",
     "source_category_ids": [
       1923
     ],
@@ -284824,7 +284824,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:40:46.948585",
+    "last_updated": "2026-12-23T00:22:05.668875",
     "source_category_ids": [
       1907
     ],
@@ -284858,7 +284858,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:31.523312",
+    "last_updated": "2026-12-23T00:23:13.652519",
     "source_category_ids": [
       2277
     ],
@@ -284892,7 +284892,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:10.668126",
+    "last_updated": "2026-12-23T00:23:47.319496",
     "source_category_ids": [
       1995
     ],
@@ -284926,7 +284926,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:45.445836",
+    "last_updated": "2026-12-23T00:24:37.386994",
     "source_category_ids": [
       1923
     ],
@@ -289020,7 +289020,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:46:35.923790",
+    "last_updated": "2026-12-23T00:23:14.016086",
     "source_category_ids": [
       2277
     ],
@@ -319689,7 +319689,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:31.732824",
+    "last_updated": "2026-12-23T00:23:14.105280",
     "source_category_ids": [
       2277
     ],
@@ -319723,7 +319723,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T08:51:36.236195",
+    "last_updated": "2026-12-23T00:23:49.250387",
     "source_category_ids": [
       1923
     ],
