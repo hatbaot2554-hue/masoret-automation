@@ -70,12 +70,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%95%d7%9c%d7%97%d7%9f-%d7%a2%d7%a8%d7%95%d7%9a-%d7%a6%d7%95%d7%a8%d7%aa-%d7%94%d7%93%d7%a3-11-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d-%d7%94%d7%95%d7%a6%d7%90%d7%aa-%d7%a9%d7%95%d7%9c%d7%97%d7%9f/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%95%D7%9C%D7%97%D7%9F-%D7%A2%D7%A8%D7%95%D7%9A-%D7%A6%D7%95%D7%A8%D7%AA-%D7%94%D7%93%D7%A3-11-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%94%D7%95%D7%A6%D7%90%D7%AA-%D7%A9%D7%95%D7%9C%D7%97%D7%9F/",
     "product_id": "43425",
     "sku": "70017",
     "name": "שולחן ערוך צורת הדף 11 כרכים הוצאת שולחן מלכים",
-    "original_price": 1089,
-    "regular_price": 1260,
+    "original_price": 1089.0,
+    "regular_price": 1260.0,
     "price": 1253,
     "regular_our_price": 1449,
     "description": "סט שולחן ערוך המלא (11 כרכים) בצורת הדף המקורית בהוצאת \"שולחן מלכים\". מהדורה מוגהת, מדויקת ומהודרת הכוללת תיקון שגיאות והוספת השמטות, באותיות מאירות עיניים ובהנחיית גדולי הדור.",
@@ -101,7 +101,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-23T21:54:30.460560",
+    "last_updated": "2026-12-24T21:14:01.854625",
     "source_category_ids": [
       1935
     ],
@@ -109,12 +109,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%95%d7%aa-%d7%a9%d7%91%d7%98-%d7%94%d7%9c%d7%95%d7%99-12-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%95%D7%AA-%D7%A9%D7%91%D7%98-%D7%94%D7%9C%D7%95%D7%99-12-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D/",
     "product_id": "42403",
     "sku": "211",
     "name": "שו\"ת שבט הלוי (12 כרכים)",
-    "original_price": 690,
-    "regular_price": 740,
+    "original_price": 690.0,
+    "regular_price": 740.0,
     "price": 794,
     "regular_our_price": 851,
     "description": "סט שו\"ת \"שבט הלוי\" השלם (12 כרכים). יצירת המופת ההלכתית של פוסק הדור, הגאון רבי שמואל הלוי וואזנר זצ\"ל, המקיפה את כל תחומי החיים.",
@@ -135,7 +135,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-23T23:56:32.994359",
+    "last_updated": "2026-12-24T21:15:08.650823",
     "source_category_ids": [
       1932
     ],
@@ -246,7 +246,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:20.365309",
+    "last_updated": "2026-12-24T21:13:24.920861",
     "source_category_ids": [
       1983
     ],
@@ -653,7 +653,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:20.439500",
+    "last_updated": "2026-12-24T21:13:26.060538",
     "source_category_ids": [
       1990
     ],
@@ -951,12 +951,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%91%d7%98-%d7%94%d7%9c%d7%95%d7%99-%d7%a9%d7%91%d7%aa/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%91%D7%98-%D7%94%D7%9C%D7%95%D7%99-%D7%A9%D7%91%D7%AA/",
     "product_id": "41200",
     "sku": "214",
     "name": "שבט הלוי – שבת",
-    "original_price": 57,
-    "regular_price": 63,
+    "original_price": 57.0,
+    "regular_price": 63.0,
     "price": 66,
     "regular_our_price": 73,
     "description": "אוצר בלום של חידושים, מערכות ופסקי הלכה על מסכת שבת והלכותיה, מאת פוסק הדור הגאון רבי שמואל הלוי וואזנר זצ\"ל.",
@@ -977,7 +977,8 @@
     "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T12:46:37.677266",
+    "attribute_options": {},
+    "last_updated": "2026-12-24T21:13:27.013087",
     "source_category_ids": [
       1993,
       2200
@@ -1984,12 +1985,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%91%d7%98-%d7%94%d7%9c%d7%95%d7%99-%d7%9e%d7%a7%d7%95%d7%95%d7%90%d7%95%d7%aa/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%91%D7%98-%D7%94%D7%9C%D7%95%D7%99-%D7%9E%D7%A7%D7%95%D7%95%D7%90%D7%95%D7%AA/",
     "product_id": "41204",
     "sku": "218",
     "name": "שבט הלוי – מקוואות",
-    "original_price": 45,
-    "regular_price": 50,
+    "original_price": 45.0,
+    "regular_price": 50.0,
     "price": 52,
     "regular_our_price": 58,
     "description": "חידושים ובירורי הלכה מעמיקים במסכת ובהלכות מקוואות, מאת עמוד ההוראה הגאון רבי שמואל הלוי וואזנר זצ\"ל.",
@@ -2009,7 +2010,8 @@
     "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-21T09:17:19.668213",
+    "attribute_options": {},
+    "last_updated": "2026-12-24T21:13:25.257133",
     "source_category_ids": [
       1993
     ],
@@ -2159,7 +2161,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:23.326274",
+    "last_updated": "2026-12-24T21:13:36.395250",
     "source_category_ids": [
       1935
     ],
@@ -2201,12 +2203,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a8%d7%9e%d7%91%d7%9d-%d7%a4%d7%a8%d7%a0%d7%a7%d7%9c-%d7%9e%d7%94%d7%93%d7%95%d7%a8%d7%aa-%d7%99%d7%93-%d7%a9%d7%91%d7%aa%d7%99-7-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A8%D7%9E%D7%91%D7%9D-%D7%A4%D7%A8%D7%A0%D7%A7%D7%9C-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%AA-%D7%99%D7%93-%D7%A9%D7%91%D7%AA%D7%99-7-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D/",
     "product_id": "40836",
     "sku": "204",
     "name": "רמב\"ם פרנקל מהדורת יד שבתי 7 כרכים",
-    "original_price": 395,
-    "regular_price": 430,
+    "original_price": 395.0,
+    "regular_price": 430.0,
     "price": 455,
     "regular_our_price": 495,
     "description": "",
@@ -2218,8 +2220,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/80bc6c_82ee074a5aae47178f6d9bc4c56514c0mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/80bc6c_f55b0ae3a63446e38de5f4f1afb6ffc8mv2.jpg"
     ],
-    "category": "רמב\"ם פרנקל",
-    "parent_category": "רמב\"ם פרנקל",
+    "category": "משנה תורה להרמב\"ם",
+    "parent_category": "משנה תורה להרמב\"ם",
     "child_category": "",
     "categories": [
       "משנה תורה להרמב\"ם",
@@ -2230,7 +2232,8 @@
     "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T15:07:58.016988",
+    "attribute_options": {},
+    "last_updated": "2026-12-24T21:13:15.239923",
     "source_category_ids": [
       1927,
       1926
@@ -2459,12 +2462,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%95%d7%aa-%d7%99%d7%91%d7%99%d7%a2-%d7%90%d7%95%d7%9e%d7%a8-%d7%97%d7%9c%d7%a7-%d7%99%d7%90-%d7%91%d7%9c%d7%91%d7%93-%d7%94%d7%a8%d7%91-%d7%a2%d7%95%d7%91%d7%93%d7%99%d7%94-%d7%99%d7%95/",
-    "product_id": "",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%95%D7%AA-%D7%99%D7%91%D7%99%D7%A2-%D7%90%D7%95%D7%9E%D7%A8-%D7%97%D7%9C%D7%A7-%D7%99%D7%90-%D7%91%D7%9C%D7%91%D7%93-%D7%94%D7%A8%D7%91-%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%94-%D7%99%D7%95/",
+    "product_id": "41189",
     "sku": "101",
     "name": "שו\"ת יביע אומר חלק י\"א בלבד / הרב עובדיה יוסף",
-    "original_price": 60,
-    "regular_price": 63,
+    "original_price": 60.0,
+    "regular_price": 63.0,
     "price": 69,
     "regular_our_price": 73,
     "description": "חלק י\"א מסדרת השו\"ת המונומנטלית \"יביע אומר\" מאת מרן פוסק הדור, הרב עובדיה יוסף זצוק\"ל. פסיקות הלכה אקטואליות ומעמיקות.",
@@ -2486,7 +2489,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-21T06:53:22.803037",
+    "last_updated": "2026-12-24T21:14:58.141709",
     "source_category_ids": [
       1942,
       1932
@@ -2648,12 +2651,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%95%d7%9c%d7%97%d7%9f-%d7%a2%d7%a8%d7%95%d7%9a-%d7%9c%d7%a9%d7%9d-%d7%92%d7%93%d7%95%d7%9c-17-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%95%D7%9C%D7%97%D7%9F-%D7%A2%D7%A8%D7%95%D7%9A-%D7%9C%D7%A9%D7%9D-%D7%92%D7%93%D7%95%D7%9C-17-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D/",
     "product_id": "43427",
     "sku": "70021",
     "name": "שולחן ערוך הבהיר 'לשם' גדול 17 כרכים",
-    "original_price": 1540,
-    "regular_price": 1680,
+    "original_price": 1540.0,
+    "regular_price": 1680.0,
     "price": 1771,
     "regular_our_price": 1932,
     "description": "שולחן ערוך הבהיר – המהדורה שתעורר בכם את אהבת הלימוד הצטרפו לאלפי לומדים שבחרו במהדורה הנמכרת והמבוקשת ביותר של השולחן ערוך. מהדורת \"הבהיר\" מבית \"לשם\", הידועה באיכות ספריה, מגישה לכם חווית לימוד שטרם הכרתם. הסט, המונה 17 כרכים מהודרים (גובה 33 ס\"מ), הודפס בכתב ברור ובאותיות מאירות עיניים, על פי כתבי יד קדמונים ובהגהה מדויקת. כל פרט במהדורה הזו נועד להעניק לכם לימוד רציף, בהיר ומעמיק, לרווחתכם ולהנאתכם.",
@@ -2676,7 +2679,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-23T06:10:12.232051",
+    "last_updated": "2026-12-24T21:13:40.212428",
     "source_category_ids": [
       1935
     ],
@@ -2791,7 +2794,7 @@
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%95%D7%A4%D7%A8-%D7%91%D7%A6%D7%99%D7%95%D7%9F-%D7%94%D7%A8%D7%91-%D7%91%D7%9F-%D7%A6%D7%99%D7%95%D7%9F-%D7%9E%D7%95%D7%A6%D7%A4%D7%99/",
     "product_id": "44125",
-    "sku": "N1007",
+    "sku": "S1007",
     "name": "שופר בציון / הרב בן ציון מוצפי",
     "original_price": 62.0,
     "regular_price": 69.0,
@@ -2799,9 +2802,9 @@
     "regular_our_price": 80,
     "description": "ספר \"שופר בציון\" מאת הרב בן ציון מוצפי. הלכות ומנהגים לימי אלול, סליחות, ראש השנה ותקיעת שופר, מוגשים בשפה ברורה וקולחת.",
     "full_description": "תיאור המדריך המקיף להלכות ומנהגי ראש השנה היכנסו לימי הרחמים והסליחות ולחג ראש השנה מתוך ידיעה ברורה של ההלכה עם הספר שופר בציון . יצירה מקיפה זו, פרי עטו של הפוסק הגאון הרב בן ציון מוצפי שליט\"א , מאגדת בתוכה את כל ההלכות והמנהגים הנחוצים לימים אלו. מה תמצאו בספר? הלכות אלול וסליחות: הדרכה מפורטת על מנהגי חודש אלול, אמירת הסליחות, וההכנה הראויה לקראת יום הדין. הלכות ראש השנה: כל פרטי ההלכות הנוגעות לראש השנה, החל מערב החג, סדר התפילות, סעודות החג והסימנים. תקיעת שופר: ביאור מקיף ומעמיק על הלכות תקיעת שופר, כוונות התוקע והשומע, ודיני השופר עצמו. פסיקה בהירה: ההלכות מוגשות בשפה ברורה, קולחת ונגישה לכל קורא, על פי פסיקותיו של הרב מוצפי ומסורת עדות המזרח. הגיעו ליום הדין מוכנים כראוי. רכשו עכשיו את \"שופר בציון\" והבטיחו לעצמכם שנה טובה ומבורכת מתוך שמירת ההלכה!",
-    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_8a7bc24c6b0d4af1af2d63caa31d29d0mv2-600x811.jpeg",
+    "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/4760305-1-600x813.jpg",
     "images": [
-      "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_8a7bc24c6b0d4af1af2d63caa31d29d0mv2.jpeg"
+      "https://www.seferkodesh.co.il/wp-content/uploads/2025/03/4760305-1.jpg"
     ],
     "category": "ימים נוראים",
     "parent_category": "ימים נוראים",
@@ -2815,7 +2818,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:32:39.282077",
+    "last_updated": "2026-12-24T21:14:42.910790",
     "source_category_ids": [
       1958
     ],
@@ -2917,7 +2920,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:40.814321",
+    "last_updated": "2026-12-24T21:11:37.072973",
     "source_category_ids": [
       1945
     ],
@@ -3192,7 +3195,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:33:21.361459",
+    "last_updated": "2026-12-24T21:15:07.250920",
     "source_category_ids": [
       1932
     ],
@@ -4088,7 +4091,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:34:09.647908",
+    "last_updated": "2026-12-24T21:10:08.188850",
     "source_category_ids": [
       1945
     ],
@@ -4361,7 +4364,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:34:09.400067",
+    "last_updated": "2026-12-24T21:10:07.854303",
     "source_category_ids": [
       1923
     ],
@@ -5228,7 +5231,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:18.745672",
+    "last_updated": "2026-12-24T21:13:14.598966",
     "source_category_ids": [],
     "source_product_id": 41380,
     "source_catalog_missing": false
@@ -5390,8 +5393,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/05/D7A9D795D7A2-D79ED7AAD799D791D7AAD790-D797D795D79E-D79ED7AAD7A0D794-251331.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -5403,7 +5406,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:11.599590",
+    "last_updated": "2026-12-24T21:14:20.296671",
     "source_category_ids": [
       2006,
       2226
@@ -5438,7 +5441,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:09.176023",
+    "last_updated": "2026-12-24T21:12:10.492270",
     "source_category_ids": [
       2074
     ],
@@ -5507,7 +5510,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:32.948930",
+    "last_updated": "2026-12-24T21:11:28.138479",
     "source_category_ids": [
       2053
     ],
@@ -6029,7 +6032,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:37:20.967677",
+    "last_updated": "2026-12-24T21:13:08.582988",
     "source_category_ids": [
       1927
     ],
@@ -7328,7 +7331,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:33.161760",
+    "last_updated": "2026-12-24T21:12:28.137741",
     "source_category_ids": [
       2208
     ],
@@ -8501,7 +8504,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:40:41.548933",
+    "last_updated": "2026-12-24T21:14:12.009218",
     "source_category_ids": [
       2200,
       2226
@@ -9603,7 +9606,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:17.148765",
+    "last_updated": "2026-12-24T21:12:18.313476",
     "source_category_ids": [
       1907
     ],
@@ -9775,7 +9778,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:11.531105",
+    "last_updated": "2026-12-24T21:12:50.891546",
     "source_category_ids": [
       1927
     ],
@@ -9914,7 +9917,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:42:32.903662",
+    "last_updated": "2026-12-24T21:13:34.477006",
     "source_category_ids": [
       2005
     ],
@@ -10092,7 +10095,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:42:47.428779",
+    "last_updated": "2026-12-24T21:14:57.421777",
     "source_category_ids": [
       1942,
       1932
@@ -11162,7 +11165,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:27.374542",
+    "last_updated": "2026-12-24T21:15:25.969732",
     "source_category_ids": [
       1955
     ],
@@ -11651,7 +11654,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:44:52.291657",
+    "last_updated": "2026-12-24T21:14:24.741557",
     "source_category_ids": [
       1935
     ],
@@ -11685,7 +11688,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:44:56.142967",
+    "last_updated": "2026-12-24T21:13:00.369599",
     "source_category_ids": [
       1927
     ],
@@ -12894,7 +12897,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:46:26.687079",
+    "last_updated": "2026-12-24T21:12:57.664058",
     "source_category_ids": [
       1927
     ],
@@ -16207,7 +16210,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:16.015726",
+    "last_updated": "2026-12-24T21:11:10.340235",
     "source_category_ids": [
       2051
     ],
@@ -16627,7 +16630,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:16.159308",
+    "last_updated": "2026-12-24T21:13:07.450178",
     "source_category_ids": [
       1927
     ],
@@ -18425,7 +18428,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:53:02.507926",
+    "last_updated": "2026-12-24T21:13:28.583089",
     "source_category_ids": [
       1924
     ],
@@ -19259,7 +19262,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:54:10.614746",
+    "last_updated": "2026-12-24T21:13:00.425807",
     "source_category_ids": [
       1927
     ],
@@ -19466,7 +19469,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:15:34.076114",
+    "last_updated": "2026-12-24T21:15:23.634352",
     "source_category_ids": [
       1955
     ],
@@ -19536,7 +19539,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:28.045927",
+    "last_updated": "2026-12-24T21:15:34.586625",
     "source_category_ids": [
       2090
     ],
@@ -19639,7 +19642,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:37.837778",
+    "last_updated": "2026-12-24T21:12:32.259610",
     "source_category_ids": [
       1907
     ],
@@ -20181,7 +20184,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:09.176023",
+    "last_updated": "2026-12-24T21:12:10.492270",
     "source_category_ids": [
       2074
     ],
@@ -20726,8 +20729,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_e3104b0023f441e1bc42b95b4ef47560mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_057e04d8bf1d4fd5966a5f02ab138edfmv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -20739,7 +20742,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:55:56.852072",
+    "last_updated": "2026-12-24T21:13:52.130803",
     "source_category_ids": [
       2006,
       2226
@@ -21223,7 +21226,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:56:31.587339",
+    "last_updated": "2026-12-24T21:15:05.232661",
     "source_category_ids": [
       1932
     ],
@@ -23511,7 +23514,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:59:10.671979",
+    "last_updated": "2026-12-24T21:14:42.966835",
     "source_category_ids": [
       1934
     ],
@@ -24227,7 +24230,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:18.877597",
+    "last_updated": "2026-12-24T21:14:50.884408",
     "source_category_ids": [
       1932
     ],
@@ -24839,8 +24842,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_8a0df942428a4d70baab8367b62d5101mv2.jpg"
     ],
-    "category": "חיזוק לבת ישראל",
-    "parent_category": "חיזוק לבת ישראל",
+    "category": "שאלות ותשובות",
+    "parent_category": "שאלות ותשובות",
     "child_category": "",
     "categories": [
       "חיזוק לבת ישראל",
@@ -24853,7 +24856,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:00:41.722110",
+    "last_updated": "2026-12-24T21:14:50.541246",
     "source_category_ids": [
       2086,
       2013,
@@ -24995,7 +24998,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:00:51.681816",
+    "last_updated": "2026-12-24T21:13:07.812987",
     "source_category_ids": [
       1927
     ],
@@ -26159,8 +26162,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_a4594d354fd84f8a9769080b615a71b2mv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "כשרות",
+    "parent_category": "כשרות",
     "child_category": "",
     "categories": [
       "כשרות",
@@ -26172,7 +26175,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:23.424494",
+    "last_updated": "2026-12-24T21:13:36.804547",
     "source_category_ids": [
       2188,
       2226
@@ -26451,7 +26454,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:12.225931",
+    "last_updated": "2026-12-24T21:11:11.417481",
     "source_category_ids": [
       1992
     ],
@@ -26520,7 +26523,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:02:38.387119",
+    "last_updated": "2026-12-24T21:15:17.265827",
     "source_category_ids": [
       2016
     ],
@@ -28620,8 +28623,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/05/D7A9D795D7A2-D797D795D79E-251330.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -28633,7 +28636,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:09.360749",
+    "last_updated": "2026-12-24T21:14:16.852740",
     "source_category_ids": [
       2006,
       2226
@@ -29605,7 +29608,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:17.092295",
+    "last_updated": "2026-12-24T21:14:44.630110",
     "source_category_ids": [
       1934
     ],
@@ -29661,8 +29664,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/01/שוע-מתיבתא-חומ-חכירות-וקבלנות-שכירות-פועלים-251357.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -29674,7 +29677,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:11.743447",
+    "last_updated": "2026-12-24T21:14:19.812231",
     "source_category_ids": [
       2006,
       2226
@@ -30545,7 +30548,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:07:27.807483",
+    "last_updated": "2026-12-24T21:15:32.508874",
     "source_category_ids": [
       2090
     ],
@@ -31716,7 +31719,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:54.499676",
+    "last_updated": "2026-12-24T21:11:49.672413",
     "source_category_ids": [
       1907
     ],
@@ -32095,7 +32098,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:34:44.353586",
+    "last_updated": "2026-12-24T21:10:45.501018",
     "source_category_ids": [
       2021
     ],
@@ -32365,8 +32368,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a016681586e7413aaa59c537e9df8617mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_2fb6c3a29d654ad79d65511105801a78mv2.jpg"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -32378,7 +32381,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:16.782744",
+    "last_updated": "2026-12-24T21:14:40.548642",
     "source_category_ids": [
       2006,
       2226
@@ -32783,8 +32786,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_0ea4d9f242744738879919a00cf3ed61mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_eb39b0319d0c4c5ba93cd5ab6c448853mv2.jpg"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -32796,7 +32799,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:06.066914",
+    "last_updated": "2026-12-24T21:13:53.859907",
     "source_category_ids": [
       2006,
       2226
@@ -35695,7 +35698,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:14:01.043163",
+    "last_updated": "2026-12-24T21:14:53.485308",
     "source_category_ids": [
       1932
     ],
@@ -35867,7 +35870,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:14:13.082591",
+    "last_updated": "2026-12-24T21:13:30.778191",
     "source_category_ids": [
       2189
     ],
@@ -37774,7 +37777,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:16.787251",
+    "last_updated": "2026-12-24T21:12:14.976926",
     "source_category_ids": [
       1924
     ],
@@ -38053,7 +38056,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:23.847297",
+    "last_updated": "2026-12-24T21:15:16.031436",
     "source_category_ids": [
       1990
     ],
@@ -38567,7 +38570,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:17:33.744991",
+    "last_updated": "2026-12-24T21:15:36.278920",
     "source_category_ids": [
       2090
     ],
@@ -38713,7 +38716,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%90%D7%A8%D7%99%D7%AA-%D7%99%D7%A6%D7%97%D7%A7-%D7%A8-%D7%99%D7%A6%D7%97%D7%A7-%D7%91%D7%A8%D7%99%D7%99%D7%98%D7%A2%D7%A8/",
-    "product_id": "",
+    "product_id": "43998",
     "sku": "M101",
     "name": "שארית יצחק / ר' יצחק ברייטער",
     "original_price": 62.0,
@@ -38726,8 +38729,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_777d7c6574b44c8f97ed20f34caa265emv2.jpeg"
     ],
-    "category": "ברסלב",
-    "parent_category": "ברסלב",
+    "category": "גדולי הדורות",
+    "parent_category": "גדולי הדורות",
     "child_category": "",
     "categories": [
       "ברסלב",
@@ -38739,7 +38742,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:17:47.252654",
+    "last_updated": "2026-12-24T21:13:21.564845",
     "source_category_ids": [
       1966,
       1991
@@ -39012,7 +39015,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:28.142687",
+    "last_updated": "2026-12-24T21:11:27.546090",
     "source_category_ids": [
       1907
     ],
@@ -40225,7 +40228,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%99%D7%97%D7%95%D7%AA-%D7%A2%D7%91%D7%95%D7%93%D7%AA-%D7%9C%D7%95%D7%99-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "42173",
     "sku": "513171",
     "name": "שיחות עבודת לוי / עוז והדר",
     "original_price": 38.0,
@@ -40250,7 +40253,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:19:39.620411",
+    "last_updated": "2026-12-24T21:15:15.204086",
     "source_category_ids": [
       1940
     ],
@@ -42127,7 +42130,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:21:52.807185",
+    "last_updated": "2026-12-24T21:13:04.716284",
     "source_category_ids": [
       1927
     ],
@@ -43354,7 +43357,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:54.862480",
+    "last_updated": "2026-12-24T21:11:59.015509",
     "source_category_ids": [
       2023
     ],
@@ -46334,7 +46337,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:27.700508",
+    "last_updated": "2026-12-24T21:15:27.661572",
     "source_category_ids": [
       1914,
       2237
@@ -46369,7 +46372,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:46.409585",
+    "last_updated": "2026-12-24T21:12:41.367753",
     "source_category_ids": [
       1995
     ],
@@ -49499,7 +49502,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:31:07.047284",
+    "last_updated": "2026-12-24T21:14:59.230303",
     "source_category_ids": [
       1942,
       1932
@@ -51411,7 +51414,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:33:23.540053",
+    "last_updated": "2026-12-24T21:14:30.151442",
     "source_category_ids": [
       2226
     ],
@@ -51445,7 +51448,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:33:25.866714",
+    "last_updated": "2026-12-24T21:14:25.391748",
     "source_category_ids": [
       1935
     ],
@@ -51686,7 +51689,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:21.515988",
+    "last_updated": "2026-12-24T21:12:23.179091",
     "source_category_ids": [
       1995
     ],
@@ -52730,8 +52733,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/06/WhatsApp-Image-2025-05-22-at-14.36.31.jpeg"
     ],
-    "category": "ספרי מהרח\"ו",
-    "parent_category": "ספרי מהרח\"ו",
+    "category": "ספרי האר\"י",
+    "parent_category": "ספרי האר\"י",
     "child_category": "",
     "categories": [
       "גדולי הדורות",
@@ -52745,7 +52748,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:35:04.913548",
+    "last_updated": "2026-12-24T21:13:24.381486",
     "source_category_ids": [
       1991,
       2009,
@@ -53209,8 +53212,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_c8715ac5ded04a5dbe43a796e68be6f6mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_3abbab05fb0045a78b79c5d0ba639a68mv2.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "פרק שירה",
+    "parent_category": "פרק שירה",
     "child_category": "",
     "categories": [
       "פרק שירה"
@@ -53221,7 +53224,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:27.548111",
+    "last_updated": "2026-12-24T21:15:27.144245",
     "source_category_ids": [
       2053
     ],
@@ -53498,7 +53501,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:36:04.814259",
+    "last_updated": "2026-12-24T21:13:06.885233",
     "source_category_ids": [
       1927
     ],
@@ -53675,7 +53678,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:14.295821",
+    "last_updated": "2026-12-24T21:12:58.970046",
     "source_category_ids": [
       1927
     ],
@@ -53912,7 +53915,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:36:35.125804",
+    "last_updated": "2026-12-24T21:12:48.064770",
     "source_category_ids": [
       1927
     ],
@@ -54007,8 +54010,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/06/WhatsApp-Image-2025-05-22-at-14.36.32.jpeg"
     ],
-    "category": "מבוא לתורת הקבלה",
-    "parent_category": "מבוא לתורת הקבלה",
+    "category": "ספרי קבלה",
+    "parent_category": "ספרי קבלה",
     "child_category": "",
     "categories": [
       "מבוא לתורת הקבלה",
@@ -54020,7 +54023,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:08.078853",
+    "last_updated": "2026-12-24T21:14:03.221731",
     "source_category_ids": [
       2009,
       1934
@@ -55068,7 +55071,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:41.327842",
+    "last_updated": "2026-12-24T21:12:32.750911",
     "source_category_ids": [
       2177
     ],
@@ -55424,7 +55427,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:20.941135",
+    "last_updated": "2026-12-24T21:11:20.021274",
     "source_category_ids": [
       1944
     ],
@@ -55770,7 +55773,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:11.237084",
+    "last_updated": "2026-12-24T21:12:47.701544",
     "source_category_ids": [
       1927
     ],
@@ -56123,7 +56126,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:45.937580",
+    "last_updated": "2026-12-24T21:12:36.726713",
     "source_category_ids": [
       1965
     ],
@@ -56509,7 +56512,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:15.679041",
+    "last_updated": "2026-12-24T21:13:04.510305",
     "source_category_ids": [
       1927
     ],
@@ -58593,7 +58596,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:42:02.083451",
+    "last_updated": "2026-12-24T21:12:57.252175",
     "source_category_ids": [
       2188,
       1927
@@ -59908,7 +59911,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:43:57.879831",
+    "last_updated": "2026-12-24T21:12:49.860246",
     "source_category_ids": [
       1927
     ],
@@ -60000,8 +60003,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_7b6c52e7376547c9891e4dc0ac48df9amv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_759ef7ae65814b3c933c37616c0783a2mv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -60013,7 +60016,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:25.874562",
+    "last_updated": "2026-12-24T21:13:50.352920",
     "source_category_ids": [
       2006,
       2226
@@ -60049,7 +60052,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:44:07.042188",
+    "last_updated": "2026-12-24T21:15:16.877939",
     "source_category_ids": [
       1990
     ],
@@ -60570,7 +60573,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:17.148765",
+    "last_updated": "2026-12-24T21:12:18.313476",
     "source_category_ids": [
       1907
     ],
@@ -61072,8 +61075,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_59f2356482d94496a6c379e4dd2a0042mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_c7334f1274e74891ae8f8a5a8c6fa128mv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכות שבת",
+    "parent_category": "הלכות שבת",
     "child_category": "",
     "categories": [
       "הלכות שבת",
@@ -61085,7 +61088,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:45:23.650885",
+    "last_updated": "2026-12-24T21:13:46.295921",
     "source_category_ids": [
       2200,
       2226
@@ -62224,20 +62227,20 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_922714117ff84396af470f3113ed86f1mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_67283ab363f74abca5c9868b0fe671a8mv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "טהרה",
+    "parent_category": "טהרה",
     "child_category": "",
     "categories": [
       "טהרה",
       "שולחן ערוך מתיבתא"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:46:45.353169",
+    "last_updated": "2026-12-24T21:13:57.730732",
     "source_category_ids": [
       2189,
       2226
@@ -62862,8 +62865,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/D7A9D795D7A2-D79ED7AAD799D791D7AAD790-D797D795D79E-D790D791D799D793D794-D795D79ED7A6D799D790D794-D7A4D7A8D799D7A7D794-D795D798D7A2D799D7A0D794-251333.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -62875,7 +62878,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:47:29.027896",
+    "last_updated": "2026-12-24T21:13:49.340666",
     "source_category_ids": [
       2006,
       2226
@@ -66135,12 +66138,12 @@
       "ספרי הלכה מפוסקי זמננו"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:51:52.968050",
+    "last_updated": "2026-12-24T21:14:56.728554",
     "source_category_ids": [
       1917
     ],
@@ -66583,7 +66586,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:52:30.809158",
+    "last_updated": "2026-12-24T21:14:09.110625",
     "source_category_ids": [
       2226
     ],
@@ -66825,7 +66828,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:54.862480",
+    "last_updated": "2026-12-24T21:11:59.015509",
     "source_category_ids": [
       2023
     ],
@@ -68751,7 +68754,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:55:40.441855",
+    "last_updated": "2026-12-24T21:12:49.228127",
     "source_category_ids": [
       1927
     ],
@@ -69170,7 +69173,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:56:11.216024",
+    "last_updated": "2026-12-24T21:14:46.830635",
     "source_category_ids": [
       1932
     ],
@@ -70060,7 +70063,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:57:19.422173",
+    "last_updated": "2026-12-24T21:13:48.914192",
     "source_category_ids": [
       2200,
       2226
@@ -70763,7 +70766,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:45.295866",
+    "last_updated": "2026-12-24T21:11:44.643804",
     "source_category_ids": [
       1924
     ],
@@ -70992,8 +70995,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_d416f3947ae64fd1b0c1abec2075d5b2mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_7a78bc4618bf4d5aac76e8adf60533c1mv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכות שבת",
+    "parent_category": "הלכות שבת",
     "child_category": "",
     "categories": [
       "הלכות שבת",
@@ -71005,7 +71008,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:58:30.755077",
+    "last_updated": "2026-12-24T21:13:45.709049",
     "source_category_ids": [
       2200,
       2226
@@ -71818,8 +71821,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_eedff4f17f9348b6ad59e53992237cadmv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_617d5e5617f34dfe9b3efaa4cfe1d137mv2.jpg"
     ],
-    "category": "שאלות ותשובות",
-    "parent_category": "שאלות ותשובות",
+    "category": "ספרי מרן הרב עובדיה",
+    "parent_category": "ספרי מרן הרב עובדיה",
     "child_category": "",
     "categories": [
       "ספרי מרן הרב עובדיה",
@@ -71831,7 +71834,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:19.882395",
+    "last_updated": "2026-12-24T21:14:58.460261",
     "source_category_ids": [
       1942,
       1932
@@ -72715,7 +72718,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A8-%D7%90%D7%A8%D7%99%D7%94-%D7%94%D7%99%D7%94-%D7%90%D7%95%D7%9E%D7%A8-%D7%A9%D7%9E%D7%97%D7%94-%D7%A8%D7%96/",
-    "product_id": "",
+    "product_id": "44107",
     "sku": "N1332",
     "name": "ר' אריה היה אומר / שמחה רז",
     "original_price": 64.0,
@@ -72728,8 +72731,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ba609e_e6021288fc4846989a7f7e507fb66586mv2.jpeg"
     ],
-    "category": "פרקי אבות מעוצב",
-    "parent_category": "פרקי אבות מעוצב",
+    "category": "ביאורים על פרקי אבות",
+    "parent_category": "ביאורים על פרקי אבות",
     "child_category": "",
     "categories": [
       "ביאורים על פרקי אבות",
@@ -72741,7 +72744,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:00:42.092270",
+    "last_updated": "2026-12-24T21:13:19.196364",
     "source_category_ids": [
       1949,
       2008
@@ -73626,7 +73629,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:33.161760",
+    "last_updated": "2026-12-24T21:12:28.137741",
     "source_category_ids": [
       2208
     ],
@@ -73695,7 +73698,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:41.327842",
+    "last_updated": "2026-12-24T21:12:32.750911",
     "source_category_ids": [
       2177
     ],
@@ -74695,7 +74698,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%95%D7%AA-%D7%90%D7%99%D7%A9-%D7%9E%D7%A6%D7%9C%D7%99%D7%97-%D7%97%D7%9C%D7%A7-%D7%90-%D7%A8%D7%91%D7%99-%D7%9E%D7%A6%D7%9C%D7%99%D7%97-%D7%9E%D7%90%D7%96%D7%95%D7%96-%D7%96%D7%A6%D7%9C/",
-    "product_id": "",
+    "product_id": "45154",
     "sku": "30028",
     "name": "שו\"ת איש מצליח חלק א' / רבי מצליח מאזוז זצ\"ל",
     "original_price": 48.0,
@@ -74720,7 +74723,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:03:21.245378",
+    "last_updated": "2026-12-24T21:14:45.495142",
     "source_category_ids": [
       1932
     ],
@@ -75320,7 +75323,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:34:48.142882",
+    "last_updated": "2026-12-24T21:10:49.022482",
     "source_category_ids": [
       1945
     ],
@@ -76046,7 +76049,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:04:59.132333",
+    "last_updated": "2026-12-24T21:15:07.810612",
     "source_category_ids": [
       1932
     ],
@@ -76503,7 +76506,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:03.116056",
+    "last_updated": "2026-12-24T21:12:02.169316",
     "source_category_ids": [
       2023
     ],
@@ -76828,7 +76831,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:23.177983",
+    "last_updated": "2026-12-24T21:13:37.037911",
     "source_category_ids": [
       2226
     ],
@@ -78775,7 +78778,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:08:21.908926",
+    "last_updated": "2026-12-24T21:15:19.875815",
     "source_category_ids": [
       2016
     ],
@@ -80410,7 +80413,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:34:18.152718",
+    "last_updated": "2026-12-24T21:10:15.759543",
     "source_category_ids": [
       2060
     ],
@@ -81062,7 +81065,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:11:39.805693",
+    "last_updated": "2026-12-24T21:15:34.249556",
     "source_category_ids": [
       2090
     ],
@@ -81675,8 +81678,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/12/שוע-חומ-שומר-שכר-אומנים-שוכר-שג-שיט.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -81688,7 +81691,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:11.817773",
+    "last_updated": "2026-12-24T21:14:21.856725",
     "source_category_ids": [
       2006,
       2226
@@ -82423,7 +82426,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:13:24.626583",
+    "last_updated": "2026-12-24T21:15:36.970030",
     "source_category_ids": [
       2090
     ],
@@ -82801,7 +82804,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:29.023028",
+    "last_updated": "2026-12-24T21:12:19.359428",
     "source_category_ids": [
       2052
     ],
@@ -83459,8 +83462,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a016681586e7413aaa59c537e9df8617mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_2fb6c3a29d654ad79d65511105801a78mv2.jpg"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -83472,7 +83475,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:14:36.382042",
+    "last_updated": "2026-12-24T21:14:37.920104",
     "source_category_ids": [
       2006,
       2226
@@ -83593,7 +83596,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:46.375601",
+    "last_updated": "2026-12-24T21:12:45.676516",
     "source_category_ids": [
       1907
     ],
@@ -83803,7 +83806,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:14:55.014919",
+    "last_updated": "2026-12-24T21:14:44.025342",
     "source_category_ids": [
       1934
     ],
@@ -87571,7 +87574,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:14.698515",
+    "last_updated": "2026-12-24T21:14:38.198674",
     "source_category_ids": [
       2006,
       2226
@@ -87606,7 +87609,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:19:56.683106",
+    "last_updated": "2026-12-24T21:13:02.904101",
     "source_category_ids": [
       1927
     ],
@@ -88994,7 +88997,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:21:54.210384",
+    "last_updated": "2026-12-24T21:13:57.264953",
     "source_category_ids": [
       2226
     ],
@@ -89219,8 +89222,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/10/שוע-מתיבתא-חומ-אפוטרופוס-פקדון-251355-3_800x800.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/10/שוע-מתיבתא-חומ-אפוטרופוס-פקדון-251355-4_800x800.jpg"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -89232,7 +89235,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:22:14.217978",
+    "last_updated": "2026-12-24T21:14:17.659337",
     "source_category_ids": [
       2006,
       2226
@@ -89692,7 +89695,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:01.086110",
+    "last_updated": "2026-12-24T21:11:01.148426",
     "source_category_ids": [
       2277
     ],
@@ -91088,8 +91091,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/09/D7A9D795D7A2-D797D795D79E-D7A9D795D7AAD7A4D799D79D-D791D7A7D7A8D7A7D7A2-D7A7D7A0D796-D7A7D7A2-251317.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -91101,7 +91104,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:24:40.664646",
+    "last_updated": "2026-12-24T21:14:21.972200",
     "source_category_ids": [
       2006,
       2226
@@ -92392,7 +92395,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:26:27.612058",
+    "last_updated": "2026-12-24T21:13:39.715543",
     "source_category_ids": [
       1935
     ],
@@ -92642,7 +92645,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:26:45.886512",
+    "last_updated": "2026-12-24T21:13:56.038760",
     "source_category_ids": [
       2226
     ],
@@ -95115,8 +95118,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/05/D7A9D795D7A2-D79ED7AAD799D791D7AAD790-D790D795D797-D7A9D791D7AA-D7A8D79ED791-D7A8D79ED795.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכות שבת",
+    "parent_category": "הלכות שבת",
     "child_category": "",
     "categories": [
       "הלכות שבת",
@@ -95128,7 +95131,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:30:01.679317",
+    "last_updated": "2026-12-24T21:14:12.534716",
     "source_category_ids": [
       2200,
       2226
@@ -95851,7 +95854,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:30:55.063483",
+    "last_updated": "2026-12-24T21:15:09.616765",
     "source_category_ids": [
       1932
     ],
@@ -95954,7 +95957,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:42.468065",
+    "last_updated": "2026-12-24T21:12:36.119740",
     "source_category_ids": [
       1945
     ],
@@ -96779,7 +96782,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:22.429203",
+    "last_updated": "2026-12-24T21:15:05.807196",
     "source_category_ids": [
       1932
     ],
@@ -97125,7 +97128,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:32:45.028261",
+    "last_updated": "2026-12-24T21:15:32.591612",
     "source_category_ids": [
       2090
     ],
@@ -97979,8 +97982,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_8e8d8b3d858b4c1cb52a0d49cc466b33mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_f527b13270f14aef922ffcce613bd1ecmv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -97992,7 +97995,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:05.765594",
+    "last_updated": "2026-12-24T21:13:52.742472",
     "source_category_ids": [
       2006,
       2226
@@ -98029,7 +98032,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:34:01.132588",
+    "last_updated": "2026-12-24T21:12:51.189130",
     "source_category_ids": [
       1927
     ],
@@ -98132,7 +98135,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:21.116102",
+    "last_updated": "2026-12-24T21:13:29.412705",
     "source_category_ids": [
       1993
     ],
@@ -98206,7 +98209,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:13.457826",
+    "last_updated": "2026-12-24T21:12:51.778911",
     "source_category_ids": [
       1927
     ],
@@ -98687,7 +98690,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:21:12.614262",
+    "last_updated": "2026-12-24T21:15:24.247285",
     "source_category_ids": [
       1955
     ],
@@ -99406,7 +99409,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:35:56.737014",
+    "last_updated": "2026-12-24T21:12:49.101928",
     "source_category_ids": [
       1927
     ],
@@ -100126,7 +100129,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:36:49.678881",
+    "last_updated": "2026-12-24T21:12:47.409315",
     "source_category_ids": [
       1927
     ],
@@ -100263,7 +100266,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:36:59.680602",
+    "last_updated": "2026-12-24T21:13:16.011447",
     "source_category_ids": [
       1965
     ],
@@ -100403,7 +100406,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:19.449571",
+    "last_updated": "2026-12-24T21:14:54.520409",
     "source_category_ids": [
       1932
     ],
@@ -102297,7 +102300,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:39:50.964796",
+    "last_updated": "2026-12-24T21:13:29.078669",
     "source_category_ids": [
       2000
     ],
@@ -102889,7 +102892,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:12.935950",
+    "last_updated": "2026-12-24T21:14:29.165830",
     "source_category_ids": [
       2226
     ],
@@ -105452,7 +105455,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:13.615308",
+    "last_updated": "2026-12-24T21:12:52.862389",
     "source_category_ids": [
       1927
     ],
@@ -106997,7 +107000,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:45:39.250098",
+    "last_updated": "2026-12-24T21:12:53.482526",
     "source_category_ids": [
       1927
     ],
@@ -107052,8 +107055,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_7f12b4db02e643b88f6a31a52d7219abmv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "טהרה",
+    "parent_category": "טהרה",
     "child_category": "",
     "categories": [
       "טהרה",
@@ -107065,7 +107068,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:45:44.925766",
+    "last_updated": "2026-12-24T21:14:32.956497",
     "source_category_ids": [
       2189,
       2226
@@ -108689,7 +108692,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:47:47.138664",
+    "last_updated": "2026-12-24T21:13:38.076005",
     "source_category_ids": [
       2226
     ],
@@ -110488,7 +110491,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:17.288764",
+    "last_updated": "2026-12-24T21:14:48.535874",
     "source_category_ids": [
       1932
     ],
@@ -110874,7 +110877,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:21:43.213850",
+    "last_updated": "2026-12-24T21:15:25.447454",
     "source_category_ids": [
       1955
     ],
@@ -111644,8 +111647,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_6218f512cc2b4e128beb2204f1f80e5bmv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_3e957cdbed0d4c558f30c640374ff887mv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -111657,7 +111660,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:51:53.677903",
+    "last_updated": "2026-12-24T21:13:52.637633",
     "source_category_ids": [
       2006,
       2226
@@ -111895,7 +111898,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:20.613737",
+    "last_updated": "2026-12-24T21:11:19.696002",
     "source_category_ids": [
       1995
     ],
@@ -113364,7 +113367,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:20.941135",
+    "last_updated": "2026-12-24T21:11:20.021274",
     "source_category_ids": [
       1944
     ],
@@ -115305,8 +115308,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_f41ed6bc7b7148f1a3922a162774e25cmv2.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "הלכה",
+    "parent_category": "הלכה",
     "child_category": "",
     "categories": [
       "הלכה"
@@ -115317,7 +115320,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:56:48.219389",
+    "last_updated": "2026-12-24T21:14:03.359172",
     "source_category_ids": [
       1993
     ],
@@ -115667,7 +115670,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%95%D7%AA-%D7%91%D7%99%D7%AA-%D7%A0%D7%90%D7%9E%D7%9F-%D7%97%D7%9C%D7%A7-%D7%90-%D7%94%D7%A8%D7%91-%D7%9E%D7%90%D7%99%D7%A8-%D7%9E%D7%90%D7%96%D7%95%D7%96/",
-    "product_id": "",
+    "product_id": "45128",
     "sku": "30002",
     "name": "שו\"ת בית נאמן חלק א' / הרב מאיר מאזוז",
     "original_price": 48.0,
@@ -115692,7 +115695,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:57:18.244526",
+    "last_updated": "2026-12-24T21:14:48.865679",
     "source_category_ids": [
       1932
     ],
@@ -116277,7 +116280,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:58:03.225108",
+    "last_updated": "2026-12-24T21:13:34.767744",
     "source_category_ids": [
       1935
     ],
@@ -119460,7 +119463,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:02:14.188224",
+    "last_updated": "2026-12-24T21:13:05.767071",
     "source_category_ids": [
       1927
     ],
@@ -119865,8 +119868,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_ac6dc4b49ca1445883b72bdd5f5ba2f8mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_79b90ab083274bcf96a60346696d51a0mv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "טהרה",
+    "parent_category": "טהרה",
     "child_category": "",
     "categories": [
       "טהרה",
@@ -119878,7 +119881,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:02:44.743010",
+    "last_updated": "2026-12-24T21:13:58.544524",
     "source_category_ids": [
       2189,
       2226
@@ -120893,7 +120896,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:34:09.647908",
+    "last_updated": "2026-12-24T21:10:08.188850",
     "source_category_ids": [
       1945
     ],
@@ -122233,7 +122236,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:11.519970",
+    "last_updated": "2026-12-24T21:14:19.708624",
     "source_category_ids": [
       2006,
       2226
@@ -122686,7 +122689,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:06:13.001646",
+    "last_updated": "2026-12-24T21:14:51.666972",
     "source_category_ids": [
       2188,
       1932
@@ -124730,7 +124733,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:33.518758",
+    "last_updated": "2026-12-24T21:12:24.671288",
     "source_category_ids": [
       1924
     ],
@@ -125673,7 +125676,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:33.641832",
+    "last_updated": "2026-12-24T21:11:32.802643",
     "source_category_ids": [
       2260
     ],
@@ -125894,7 +125897,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:23.959898",
+    "last_updated": "2026-12-24T21:13:38.516081",
     "source_category_ids": [
       2188,
       2226
@@ -126068,7 +126071,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:10:38.979460",
+    "last_updated": "2026-12-24T21:14:23.077072",
     "source_category_ids": [
       2226
     ],
@@ -126316,7 +126319,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:38.182375",
+    "last_updated": "2026-12-24T21:12:32.447594",
     "source_category_ids": [
       1949
     ],
@@ -126440,8 +126443,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_08df3b58723a49b8a543902538727296mv2-scaled.jpg"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "הלכה",
+    "parent_category": "הלכה",
     "child_category": "",
     "categories": [
       "הלכה"
@@ -126452,7 +126455,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:11:07.331554",
+    "last_updated": "2026-12-24T21:14:03.970308",
     "source_category_ids": [
       1993
     ],
@@ -126762,7 +126765,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:36.564291",
+    "last_updated": "2026-12-24T21:11:33.106921",
     "source_category_ids": [
       1995
     ],
@@ -126936,7 +126939,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:11:48.304189",
+    "last_updated": "2026-12-24T21:12:58.626599",
     "source_category_ids": [
       1927
     ],
@@ -128743,7 +128746,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:08.388803",
+    "last_updated": "2026-12-24T21:14:05.692923",
     "source_category_ids": [
       2226
     ],
@@ -128851,7 +128854,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:14:43.765569",
+    "last_updated": "2026-12-24T21:14:09.203266",
     "source_category_ids": [
       2226
     ],
@@ -128987,7 +128990,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:37.548691",
+    "last_updated": "2026-12-24T21:11:36.352056",
     "source_category_ids": [
       1995
     ],
@@ -129785,7 +129788,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:41.848324",
+    "last_updated": "2026-12-24T21:12:35.776398",
     "source_category_ids": [
       1923
     ],
@@ -130278,7 +130281,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:16:40.552095",
+    "last_updated": "2026-12-24T21:14:04.912175",
     "source_category_ids": [
       2226
     ],
@@ -130520,7 +130523,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:17:01.881804",
+    "last_updated": "2026-12-24T21:12:59.328431",
     "source_category_ids": [
       1927
     ],
@@ -133994,7 +133997,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:46.375601",
+    "last_updated": "2026-12-24T21:12:45.676516",
     "source_category_ids": [
       1907
     ],
@@ -134779,7 +134782,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:45.937580",
+    "last_updated": "2026-12-24T21:12:36.726713",
     "source_category_ids": [
       1965
     ],
@@ -135220,7 +135223,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:23:16.252295",
+    "last_updated": "2026-12-24T21:14:52.751518",
     "source_category_ids": [
       1932
     ],
@@ -135502,7 +135505,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:23:37.006310",
+    "last_updated": "2026-12-24T21:15:23.262844",
     "source_category_ids": [
       2200,
       1917
@@ -135539,7 +135542,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:23:39.587841",
+    "last_updated": "2026-12-24T21:15:00.012409",
     "source_category_ids": [
       1932
     ],
@@ -137219,7 +137222,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:25:46.900338",
+    "last_updated": "2026-12-24T21:14:46.373071",
     "source_category_ids": [
       1932
     ],
@@ -137528,7 +137531,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:26:10.104571",
+    "last_updated": "2026-12-24T21:12:56.735728",
     "source_category_ids": [
       1927
     ],
@@ -137813,7 +137816,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:26:31.179912",
+    "last_updated": "2026-12-24T21:14:08.519695",
     "source_category_ids": [
       2226
     ],
@@ -138017,7 +138020,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:13.380876",
+    "last_updated": "2026-12-24T21:12:52.942877",
     "source_category_ids": [
       1927
     ],
@@ -138535,7 +138538,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:27:29.943716",
+    "last_updated": "2026-12-24T21:13:44.236305",
     "source_category_ids": [
       2226
     ],
@@ -138898,8 +138901,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_2282c29f551647c4b63f8b50fccad0a8mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_f1acb269e53b4ae7a3f2a63fc2b6f7e8mv2.jpg"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -138911,7 +138914,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:28:04.461416",
+    "last_updated": "2026-12-24T21:14:38.583446",
     "source_category_ids": [
       2006,
       2226
@@ -140938,7 +140941,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:30:49.773466",
+    "last_updated": "2026-12-24T21:13:49.676844",
     "source_category_ids": [
       2006,
       2226
@@ -141829,7 +141832,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:17.014697",
+    "last_updated": "2026-12-24T21:14:42.349763",
     "source_category_ids": [
       1958
     ],
@@ -142664,7 +142667,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:33:43.742943",
+    "last_updated": "2026-12-24T21:14:49.223670",
     "source_category_ids": [
       1932
     ],
@@ -143751,7 +143754,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:35:03.131513",
+    "last_updated": "2026-12-24T21:13:03.805683",
     "source_category_ids": [
       1927
     ],
@@ -143785,7 +143788,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:25.337689",
+    "last_updated": "2026-12-24T21:15:24.648488",
     "source_category_ids": [
       1955
     ],
@@ -144478,7 +144481,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:06.899003",
+    "last_updated": "2026-12-24T21:14:00.579054",
     "source_category_ids": [
       2226
     ],
@@ -145823,7 +145826,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:37:41.744617",
+    "last_updated": "2026-12-24T21:12:55.165985",
     "source_category_ids": [
       1927
     ],
@@ -146224,8 +146227,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_1afc159b1f554b708feb46360a821602mv2.jpg"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "שילוט לבית כנסת",
+    "parent_category": "שילוט לבית כנסת",
     "child_category": "",
     "categories": [
       "שילוט לבית כנסת"
@@ -146236,7 +146239,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:24.906181",
+    "last_updated": "2026-12-24T21:15:19.000403",
     "source_category_ids": [
       2016
     ],
@@ -147368,7 +147371,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:51.363663",
+    "last_updated": "2026-12-24T21:11:49.308156",
     "source_category_ids": [
       2225
     ],
@@ -148476,12 +148479,12 @@
       "שולחן ערוך מתיבתא"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:40:55.573427",
+    "last_updated": "2026-12-24T21:14:00.201030",
     "source_category_ids": [
       2226
     ],
@@ -148716,8 +148719,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_c3214586c08b47c38a2f054ea5afd92amv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_1483d4040d53461e830f47961039bb5bmv2.jpg"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -148729,7 +148732,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:41:13.528428",
+    "last_updated": "2026-12-24T21:14:34.427231",
     "source_category_ids": [
       2006,
       2226
@@ -150061,7 +150064,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:42:57.340755",
+    "last_updated": "2026-12-24T21:15:10.291695",
     "source_category_ids": [
       1932
     ],
@@ -150573,7 +150576,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:32.948930",
+    "last_updated": "2026-12-24T21:11:28.138479",
     "source_category_ids": [
       2053
     ],
@@ -150948,7 +150951,7 @@
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%95%D7%9C%D7%97%D7%9F-%D7%A2%D7%A8%D7%95%D7%9A-%D7%9E%D7%AA%D7%99%D7%91%D7%AA%D7%90-%D7%97%D7%95%D7%9E-%D7%99%D7%95%D7%93-%D7%94%D7%9C%D7%9B%D7%95%D7%AA-%D7%A6%D7%93%D7%A7%D7%94-%D7%90/",
     "product_id": "53691",
     "sku": "251144",
-    "name": "שולחן ערוך המבואר מתיבתא חו\"מ יו\"ד הלכות צדקה א (רמ\"ז-רנ\"ב) / עוז והדר",
+    "name": "שולחן ערוך המבואר מתיבתא יו\"ד הלכות צדקה א (רמ\"ז-רנ\"ב) / עוז והדר",
     "original_price": 129.0,
     "regular_price": 142.0,
     "price": 149,
@@ -150959,8 +150962,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/09/D7A9D795D7A2-D7A6D793D7A7D794-D790-251144.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכה",
+    "parent_category": "הלכה",
     "child_category": "",
     "categories": [
       "הלכה",
@@ -150972,7 +150975,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:06.311528",
+    "last_updated": "2026-12-24T21:13:54.331781",
     "source_category_ids": [
       1993,
       2226
@@ -152116,7 +152119,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:40.814321",
+    "last_updated": "2026-12-24T21:11:37.072973",
     "source_category_ids": [
       1945
     ],
@@ -152738,7 +152741,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:51.363663",
+    "last_updated": "2026-12-24T21:11:49.308156",
     "source_category_ids": [
       2225
     ],
@@ -152976,7 +152979,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:22.144587",
+    "last_updated": "2026-12-24T21:15:03.056599",
     "source_category_ids": [
       1932
     ],
@@ -155024,7 +155027,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:38.362937",
+    "last_updated": "2026-12-24T21:11:37.444208",
     "source_category_ids": [
       2023
     ],
@@ -155402,8 +155405,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_e6f7c5fd1f38403194c2c25851aee11emv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_18e99899404f4568bc3069e44b776599mv2.jpg"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכות שבת",
+    "parent_category": "הלכות שבת",
     "child_category": "",
     "categories": [
       "הלכות שבת",
@@ -155415,7 +155418,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:24.163461",
+    "last_updated": "2026-12-24T21:13:45.173565",
     "source_category_ids": [
       2200,
       2226
@@ -156142,7 +156145,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:55.238964",
+    "last_updated": "2026-12-24T21:11:53.300655",
     "source_category_ids": [
       1945
     ],
@@ -156350,7 +156353,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:28.142687",
+    "last_updated": "2026-12-24T21:11:27.546090",
     "source_category_ids": [
       1907
     ],
@@ -156521,7 +156524,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:51:14.364245",
+    "last_updated": "2026-12-24T21:13:01.085324",
     "source_category_ids": [
       1927
     ],
@@ -157390,7 +157393,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:52:19.362728",
+    "last_updated": "2026-12-24T21:13:42.522783",
     "source_category_ids": [
       2226
     ],
@@ -157661,7 +157664,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:16.015726",
+    "last_updated": "2026-12-24T21:11:10.340235",
     "source_category_ids": [
       2051
     ],
@@ -157731,7 +157734,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:18.624097",
+    "last_updated": "2026-12-24T21:14:49.975922",
     "source_category_ids": [
       1932
     ],
@@ -159180,7 +159183,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:59.124437",
+    "last_updated": "2026-12-24T21:12:01.405725",
     "source_category_ids": [
       1995
     ],
@@ -159249,7 +159252,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:54:40.130134",
+    "last_updated": "2026-12-24T21:15:35.942440",
     "source_category_ids": [
       2090
     ],
@@ -159921,7 +159924,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:23.777617",
+    "last_updated": "2026-12-24T21:13:41.528141",
     "source_category_ids": [
       2226
     ],
@@ -160373,7 +160376,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:22.849202",
+    "last_updated": "2026-12-24T21:15:11.577364",
     "source_category_ids": [
       1932
     ],
@@ -161180,7 +161183,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:55.238964",
+    "last_updated": "2026-12-24T21:11:53.300655",
     "source_category_ids": [
       1945
     ],
@@ -162164,8 +162167,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/05/D7A9D795D7A2-D79ED7AAD799D791D7AAD790-D790D795D797-D794D79CD79BD795D7AA-D7A9D791D7AA-D7A8D7A0D792-D7A8D7A0D798.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכות שבת",
+    "parent_category": "הלכות שבת",
     "child_category": "",
     "categories": [
       "הלכות שבת",
@@ -162177,7 +162180,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:58:16.181600",
+    "last_updated": "2026-12-24T21:14:13.118206",
     "source_category_ids": [
       2200,
       2226
@@ -163010,7 +163013,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:03.116056",
+    "last_updated": "2026-12-24T21:12:02.169316",
     "source_category_ids": [
       2023
     ],
@@ -163454,7 +163457,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:37.577684",
+    "last_updated": "2026-12-24T21:12:28.922828",
     "source_category_ids": [
       1995,
       1945
@@ -163857,7 +163860,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:00:20.036171",
+    "last_updated": "2026-12-24T21:13:30.234375",
     "source_category_ids": [
       2005
     ],
@@ -164800,7 +164803,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:13.554578",
+    "last_updated": "2026-12-24T21:12:14.395227",
     "source_category_ids": [
       2092
     ],
@@ -165748,7 +165751,7 @@
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%95%D7%9C%D7%97%D7%9F-%D7%A2%D7%A8%D7%95%D7%9A-%D7%9E%D7%AA%D7%99%D7%91%D7%AA%D7%90-%D7%97%D7%95%D7%9E-%D7%99%D7%95%D7%93-%D7%94%D7%9C%D7%9B%D7%95%D7%AA-%D7%A6%D7%93%D7%A7%D7%94-%D7%91/",
     "product_id": "50218",
     "sku": "251143",
-    "name": "שולחן ערוך המבואר מתיבתא חו\"מ יו\"ד הלכות צדקה ב (רנ\"ג-רנ\"ט) / עוז והדר",
+    "name": "שולחן ערוך המבואר מתיבתא יו\"ד הלכות צדקה ב (רנ\"ג-רנ\"ט) / עוז והדר",
     "original_price": 129.0,
     "regular_price": 142.0,
     "price": 149,
@@ -165759,8 +165762,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/07/D7A9D795D7A2-D794D79ED791D795D790D7A8-D79ED7AAD799D791D7AAD790-D799D795D793-D7A6D793D7A7D794-D791.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכה",
+    "parent_category": "הלכה",
     "child_category": "",
     "categories": [
       "הלכה",
@@ -165772,7 +165775,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:06.106489",
+    "last_updated": "2026-12-24T21:13:54.711572",
     "source_category_ids": [
       1993,
       2226
@@ -167234,7 +167237,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:21.966003",
+    "last_updated": "2026-12-24T21:15:02.109197",
     "source_category_ids": [
       1932
     ],
@@ -167437,8 +167440,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_7f12b4db02e643b88f6a31a52d7219abmv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "טהרה",
+    "parent_category": "טהרה",
     "child_category": "",
     "categories": [
       "טהרה",
@@ -167450,7 +167453,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:04:42.446910",
+    "last_updated": "2026-12-24T21:14:33.348231",
     "source_category_ids": [
       2189,
       2226
@@ -167588,7 +167591,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:04:51.919243",
+    "last_updated": "2026-12-24T21:14:52.316082",
     "source_category_ids": [
       1932
     ],
@@ -168044,7 +168047,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:22.924612",
+    "last_updated": "2026-12-24T21:15:09.346808",
     "source_category_ids": [
       1932
     ],
@@ -168288,7 +168291,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:22.216172",
+    "last_updated": "2026-12-24T21:15:04.896275",
     "source_category_ids": [
       1932
     ],
@@ -171371,7 +171374,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:37.837778",
+    "last_updated": "2026-12-24T21:12:32.259610",
     "source_category_ids": [
       1907
     ],
@@ -173233,8 +173236,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_2cdbd485d02c4190b35c5433f84d583emv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_ef5fb1613c644a4daf561e158d0eeb1dmv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכות שבת",
+    "parent_category": "הלכות שבת",
     "child_category": "",
     "categories": [
       "הלכות שבת",
@@ -173246,7 +173249,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:11:56.183149",
+    "last_updated": "2026-12-24T21:13:47.390696",
     "source_category_ids": [
       2200,
       2226
@@ -173664,7 +173667,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:21.191245",
+    "last_updated": "2026-12-24T21:13:32.478567",
     "source_category_ids": [
       1960
     ],
@@ -173687,8 +173690,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_6b89722fdfd044e88357dfab3838ba20mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_72e59ad1d4f64080ae2cd1eca0c13e46mv2.jpg"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -173700,7 +173703,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:06.186706",
+    "last_updated": "2026-12-24T21:13:55.325439",
     "source_category_ids": [
       2006,
       2226
@@ -175795,7 +175798,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:15:08.082299",
+    "last_updated": "2026-12-24T21:13:33.380507",
     "source_category_ids": [
       1955
     ],
@@ -177168,7 +177171,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:17:01.919873",
+    "last_updated": "2026-12-24T21:15:38.027422",
     "source_category_ids": [
       2090
     ],
@@ -178118,7 +178121,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:18:09.873336",
+    "last_updated": "2026-12-24T21:15:06.595450",
     "source_category_ids": [
       1932
     ],
@@ -178486,8 +178489,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_bf9bb83d6855461ca8707f1163f25222mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_34bfec1916654173bfcaf3c7366901f4mv2.jpg"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכות שבת",
+    "parent_category": "הלכות שבת",
     "child_category": "",
     "categories": [
       "הלכות שבת",
@@ -178499,7 +178502,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:18:37.374897",
+    "last_updated": "2026-12-24T21:13:44.587656",
     "source_category_ids": [
       2200,
       2226
@@ -179465,7 +179468,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:13.554578",
+    "last_updated": "2026-12-24T21:12:14.395227",
     "source_category_ids": [
       2092
     ],
@@ -179607,7 +179610,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:06.335847",
+    "last_updated": "2026-12-24T21:13:56.590068",
     "source_category_ids": [
       2226
     ],
@@ -180459,7 +180462,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:21:15.442238",
+    "last_updated": "2026-12-24T21:15:17.923877",
     "source_category_ids": [
       2016
     ],
@@ -182488,7 +182491,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:23:53.982180",
+    "last_updated": "2026-12-24T21:13:41.950204",
     "source_category_ids": [
       2226
     ],
@@ -184092,7 +184095,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:15.179049",
+    "last_updated": "2026-12-24T21:13:02.777104",
     "source_category_ids": [
       1927,
       1938
@@ -185708,7 +185711,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%95%D7%AA-%D7%AA%D7%95%D7%A8%D7%AA-%D7%99%D7%A7%D7%95%D7%AA%D7%99%D7%90%D7%9C-%D7%A8%D7%91%D7%99-%D7%99%D7%A7%D7%95%D7%AA%D7%99%D7%90%D7%9C-%D7%96%D7%9C%D7%9E%D7%9F-%D7%93%D7%90%D7%A9/",
-    "product_id": "",
+    "product_id": "43996",
     "sku": "M104",
     "name": "שו\"ת תורת יקותיאל / רבי יקותיאל זלמן דאשעווסקי",
     "original_price": 42.0,
@@ -185734,7 +185737,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:28:07.297111",
+    "last_updated": "2026-12-24T21:15:13.466656",
     "source_category_ids": [
       1966,
       1932
@@ -187094,8 +187097,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/09/D7A9D795D7A2-D79ED7AAD799D791D7AAD790-D797D795D79E-D794D7A4D7A7D7A8-D795D7A0D797D79CD795D7AA-251334.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -187107,7 +187110,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:29:55.161258",
+    "last_updated": "2026-12-24T21:14:18.225845",
     "source_category_ids": [
       2006,
       2226
@@ -187176,7 +187179,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:30:00.783145",
+    "last_updated": "2026-12-24T21:13:40.273625",
     "source_category_ids": [
       2226
     ],
@@ -187269,8 +187272,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/05/D7A9D795D7A2-D79ED7AAD799D791D7AAD790-D79ED7AAD7A0D7AA-D7A9D79BD799D791-D79ED7A8D7A2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -187282,7 +187285,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:30:08.435652",
+    "last_updated": "2026-12-24T21:14:21.375143",
     "source_category_ids": [
       2006,
       2226
@@ -189110,8 +189113,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_a2bc4c9a3f1449ea90e758677bc21101mv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_e20bfbb6a25a4b67b80ab18a5a976ea5mv2.jpg"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -189123,7 +189126,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:16.859593",
+    "last_updated": "2026-12-24T21:14:40.669771",
     "source_category_ids": [
       2006,
       2226
@@ -191394,8 +191397,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_2cdbd485d02c4190b35c5433f84d583emv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_1cd4d0a991e442308ba3430885809cf0mv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכות שבת",
+    "parent_category": "הלכות שבת",
     "child_category": "",
     "categories": [
       "הלכות שבת",
@@ -191407,7 +191410,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:25.165353",
+    "last_updated": "2026-12-24T21:13:47.239896",
     "source_category_ids": [
       2200,
       2226
@@ -192308,7 +192311,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:37:17.006580",
+    "last_updated": "2026-12-24T21:13:23.259943",
     "source_category_ids": [
       1955
     ],
@@ -193483,7 +193486,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:38:45.429223",
+    "last_updated": "2026-12-24T21:13:33.082288",
     "source_category_ids": [
       1919
     ],
@@ -194603,7 +194606,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:07.190993",
+    "last_updated": "2026-12-24T21:14:02.264314",
     "source_category_ids": [
       1940
     ],
@@ -195190,7 +195193,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:35:36.564291",
+    "last_updated": "2026-12-24T21:11:33.106921",
     "source_category_ids": [
       1995
     ],
@@ -195802,7 +195805,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:21.889617",
+    "last_updated": "2026-12-24T21:15:01.812439",
     "source_category_ids": [
       1932
     ],
@@ -197364,7 +197367,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:44:14.921521",
+    "last_updated": "2026-12-24T21:13:09.126572",
     "source_category_ids": [
       1927
     ],
@@ -197504,7 +197507,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:38.182375",
+    "last_updated": "2026-12-24T21:12:32.447594",
     "source_category_ids": [
       1949
     ],
@@ -197847,7 +197850,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:34:09.400067",
+    "last_updated": "2026-12-24T21:10:07.854303",
     "source_category_ids": [
       1923
     ],
@@ -198057,7 +198060,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:08.869039",
+    "last_updated": "2026-12-24T21:14:10.242269",
     "source_category_ids": [
       2226
     ],
@@ -198372,7 +198375,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:14.062832",
+    "last_updated": "2026-12-24T21:12:55.585650",
     "source_category_ids": [
       1927
     ],
@@ -199243,7 +199246,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:46:35.277773",
+    "last_updated": "2026-12-24T21:14:14.813804",
     "source_category_ids": [
       2200,
       2226
@@ -199518,7 +199521,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:41.848324",
+    "last_updated": "2026-12-24T21:12:35.776398",
     "source_category_ids": [
       1923
     ],
@@ -200745,7 +200748,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:48:22.512310",
+    "last_updated": "2026-12-24T21:14:01.265263",
     "source_category_ids": [
       2226
     ],
@@ -201683,7 +201686,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:28.676012",
+    "last_updated": "2026-12-24T21:15:37.735777",
     "source_category_ids": [
       2090
     ],
@@ -202061,7 +202064,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:50:08.278496",
+    "last_updated": "2026-12-24T21:14:06.806027",
     "source_category_ids": [
       2226
     ],
@@ -202131,7 +202134,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:27.770389",
+    "last_updated": "2026-12-24T21:15:30.629444",
     "source_category_ids": [
       1914,
       2237
@@ -202727,7 +202730,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:50:56.539937",
+    "last_updated": "2026-12-24T21:14:54.152333",
     "source_category_ids": [
       1932
     ],
@@ -203213,7 +203216,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:51:31.850266",
+    "last_updated": "2026-12-24T21:13:31.145315",
     "source_category_ids": [
       1919
     ],
@@ -203702,7 +203705,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:52:19.203697",
+    "last_updated": "2026-12-24T21:15:01.061749",
     "source_category_ids": [
       1932
     ],
@@ -203841,7 +203844,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:52:29.040342",
+    "last_updated": "2026-12-24T21:13:31.965550",
     "source_category_ids": [
       1919
     ],
@@ -204359,7 +204362,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:53:06.702870",
+    "last_updated": "2026-12-24T21:13:38.871757",
     "source_category_ids": [
       2226
     ],
@@ -204537,7 +204540,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:53:32.238396",
+    "last_updated": "2026-12-24T21:12:55.875725",
     "source_category_ids": [
       1927
     ],
@@ -205013,7 +205016,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:54:12.907902",
+    "last_updated": "2026-12-24T21:14:56.378100",
     "source_category_ids": [
       1932
     ],
@@ -206901,8 +206904,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_039a4cd3b6a14fc0a6591177e89c3f2cmv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_8263b7ab07b84a52a5dacdebee68bcd3mv2.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכות שבת",
+    "parent_category": "הלכות שבת",
     "child_category": "",
     "categories": [
       "הלכות שבת",
@@ -206914,7 +206917,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:56:33.221838",
+    "last_updated": "2026-12-24T21:13:47.987957",
     "source_category_ids": [
       2200,
       2226
@@ -207075,8 +207078,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/05/D7A9D795D7A2-D79ED7AAD799D791D7AAD790-D797D795D79E-D7A0D796D7A7D799-D7A9D79BD7A0D799D79D-D791-251316.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -207088,7 +207091,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:11.332276",
+    "last_updated": "2026-12-24T21:14:18.603659",
     "source_category_ids": [
       2006,
       2226
@@ -207230,7 +207233,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:56:55.950228",
+    "last_updated": "2026-12-24T21:13:06.159790",
     "source_category_ids": [
       1927
     ],
@@ -207785,7 +207788,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:36:16.787251",
+    "last_updated": "2026-12-24T21:12:14.976926",
     "source_category_ids": [
       1924
     ],
@@ -209201,7 +209204,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T15:34:48.142882",
+    "last_updated": "2026-12-24T21:10:49.022482",
     "source_category_ids": [
       1945
     ],
@@ -234870,7 +234873,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:01.005252",
+    "last_updated": "2026-12-24T21:13:11.152907",
     "source_category_ids": [
       1927
     ],
@@ -234904,7 +234907,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:16.516420",
+    "last_updated": "2026-12-24T21:13:11.203268",
     "source_category_ids": [
       1927
     ],
@@ -234938,7 +234941,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:18.669890",
+    "last_updated": "2026-12-24T21:13:13.179605",
     "source_category_ids": [
       1927
     ],
@@ -234972,7 +234975,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:12.381522",
+    "last_updated": "2026-12-24T21:14:25.268139",
     "source_category_ids": [
       2226
     ],
@@ -235006,7 +235009,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:02.094019",
+    "last_updated": "2026-12-24T21:14:27.434665",
     "source_category_ids": [
       2226
     ],
@@ -235040,7 +235043,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:02.618862",
+    "last_updated": "2026-12-24T21:14:30.923098",
     "source_category_ids": [
       2226
     ],
@@ -235062,8 +235065,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/11/שוע-מתיבתא-חומ-הלכות-גניבה-שמח-שנח-251359.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -235075,7 +235078,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:03.220071",
+    "last_updated": "2026-12-24T21:14:35.122493",
     "source_category_ids": [
       2006,
       2226
@@ -235181,7 +235184,7 @@
         "זהב"
       ]
     },
-    "last_updated": "2026-12-09T13:22:04.044755",
+    "last_updated": "2026-12-24T21:15:28.924136",
     "source_category_ids": [
       2237
     ],
@@ -282520,7 +282523,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:48.124440",
+    "last_updated": "2026-12-24T21:14:10.843392",
     "source_category_ids": [
       2226
     ],
@@ -282555,7 +282558,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:49.822956",
+    "last_updated": "2026-12-24T21:14:14.226962",
     "source_category_ids": [
       2200,
       2226
@@ -286182,7 +286185,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:41.386913",
+    "last_updated": "2026-12-24T21:13:12.882373",
     "source_category_ids": [
       1927
     ],
@@ -286216,7 +286219,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:42.020239",
+    "last_updated": "2026-12-24T21:13:19.656736",
     "source_category_ids": [
       1987
     ],
@@ -286250,7 +286253,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:48.834237",
+    "last_updated": "2026-12-24T21:14:11.439890",
     "source_category_ids": [
       2226
     ],
@@ -286284,7 +286287,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:12.299715",
+    "last_updated": "2026-12-24T21:14:28.399071",
     "source_category_ids": [
       2226
     ],
@@ -286319,7 +286322,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:13.869739",
+    "last_updated": "2026-12-24T21:14:32.713250",
     "source_category_ids": [
       2200,
       2226
@@ -286355,7 +286358,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:45.539537",
+    "last_updated": "2026-12-24T21:14:35.891449",
     "source_category_ids": [
       2006,
       2226
@@ -286378,8 +286381,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/11/שוע-מתיבתא-חומ-נזיקין-מאבד-ממון-חבירו-שעח-שפח-251361.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -286391,7 +286394,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:45.387338",
+    "last_updated": "2026-12-24T21:14:36.446447",
     "source_category_ids": [
       2006,
       2226
@@ -286414,8 +286417,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/11/שוע-מתיבתא-חומ-הלכות-שאלה-שמ-שמז-251358.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "חושן משפט",
+    "parent_category": "חושן משפט",
     "child_category": "",
     "categories": [
       "חושן משפט",
@@ -286427,7 +286430,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:45.745986",
+    "last_updated": "2026-12-24T21:14:36.893687",
     "source_category_ids": [
       2006,
       2226
@@ -286462,7 +286465,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:46.131618",
+    "last_updated": "2026-12-24T21:15:11.225947",
     "source_category_ids": [
       1932
     ],
@@ -286532,7 +286535,7 @@
         "זהב"
       ]
     },
-    "last_updated": "2026-12-09T13:33:46.182064",
+    "last_updated": "2026-12-24T21:15:29.076747",
     "source_category_ids": [
       2237
     ],
@@ -289964,7 +289967,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:46:49.158570",
+    "last_updated": "2026-12-24T21:13:22.667995",
     "source_category_ids": [
       1922
     ],
@@ -289999,7 +290002,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:14.330197",
+    "last_updated": "2026-12-24T21:14:34.733261",
     "source_category_ids": [
       2006,
       2226
@@ -290035,7 +290038,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:42.259445",
+    "last_updated": "2026-12-24T21:15:14.032843",
     "source_category_ids": [
       2003,
       1932
@@ -290071,7 +290074,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:42.382988",
+    "last_updated": "2026-12-24T21:15:15.606094",
     "source_category_ids": [
       2270,
       1960
@@ -318559,8 +318562,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/11/שוע-מתיבתא-אוח-שבת-ערה-רפג-251506.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכות שבת",
+    "parent_category": "הלכות שבת",
     "child_category": "",
     "categories": [
       "הלכות שבת",
@@ -318572,7 +318575,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:48.928268",
+    "last_updated": "2026-12-24T21:14:13.490267",
     "source_category_ids": [
       2200,
       2226
@@ -318607,7 +318610,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:50.645284",
+    "last_updated": "2026-12-24T21:14:16.513636",
     "source_category_ids": [
       2226
     ],
@@ -320529,7 +320532,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:53:40.179952",
+    "last_updated": "2026-12-24T21:14:28.522609",
     "source_category_ids": [
       2226
     ],
@@ -321918,7 +321921,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:18.539386",
+    "last_updated": "2026-12-24T21:13:13.598472",
     "source_category_ids": [
       1927
     ],
@@ -321952,7 +321955,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:16.942053",
+    "last_updated": "2026-12-24T21:14:41.005466",
     "source_category_ids": [
       2226
     ],
@@ -342046,7 +342049,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:19.315545",
+    "last_updated": "2026-12-24T21:13:11.786889",
     "source_category_ids": [
       1927
     ],
@@ -342080,7 +342083,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:19.696485",
+    "last_updated": "2026-12-24T21:14:26.587433",
     "source_category_ids": [
       2226
     ],
@@ -343039,7 +343042,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T02:34:13.482696",
+    "last_updated": "2026-12-24T21:14:26.455341",
     "source_category_ids": [
       2226
     ],
@@ -356877,12 +356880,12 @@
       "הלכה"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T19:22:19.083378",
+    "last_updated": "2026-12-24T21:13:16.593493",
     "source_category_ids": [
       1993
     ],
@@ -357404,7 +357407,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T07:49:12.931654",
+    "last_updated": "2026-12-24T21:14:30.763286",
     "source_category_ids": [
       2226
     ],
@@ -367983,8 +367986,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/11/שוע-מתיבתא-אוח-שבת-רצג-ש-251508.png"
     ],
-    "category": "שולחן ערוך מתיבתא",
-    "parent_category": "שולחן ערוך מתיבתא",
+    "category": "הלכות שבת",
+    "parent_category": "הלכות שבת",
     "child_category": "",
     "categories": [
       "הלכות שבת",
@@ -367996,7 +367999,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:51.358744",
+    "last_updated": "2026-12-24T21:14:05.266864",
     "source_category_ids": [
       2200,
       2226
@@ -385952,7 +385955,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:39.709631",
+    "last_updated": "2026-12-24T21:14:59.891695",
     "source_category_ids": [
       1993
     ],
