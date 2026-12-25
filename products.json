@@ -26,7 +26,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:20:23.483709",
+    "last_updated": "2026-12-25T05:00:17.826372",
     "source_category_ids": [
       1913
     ],
@@ -50,8 +50,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_fc046bcb5be4497caa9deda3f001aebcmv2.jpg",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_a7a5069caae74bfc89a88fcb10e7ed3emv2.jpg"
     ],
-    "category": "משניות כרכים בודדים",
-    "parent_category": "משניות כרכים בודדים",
+    "category": "ש\"ס משניות",
+    "parent_category": "ש\"ס משניות",
     "child_category": "",
     "categories": [
       "ש\"ס משניות"
@@ -62,7 +62,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:20:25.554180",
+    "last_updated": "2026-12-25T05:00:11.125928",
     "source_category_ids": [
       1954
     ],
@@ -254,12 +254,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%a1-%d7%aa%d7%9c%d7%9e%d7%95%d7%93-%d7%91%d7%91%d7%9c%d7%99-%d7%a9%d7%95%d7%98%d7%a0%d7%a9%d7%98%d7%99%d7%99%d7%9f-%d7%92%d7%93%d7%95%d7%9c-73-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A1-%D7%AA%D7%9C%D7%9E%D7%95%D7%93-%D7%91%D7%91%D7%9C%D7%99-%D7%A9%D7%95%D7%98%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F-%D7%92%D7%93%D7%95%D7%9C-73-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D/",
     "product_id": "43451",
-    "sku": "70029",
-    "name": "ש\"ס תלמוד בבלי שוטנשטיין גדול 73 כרכים – כולל משלוח",
-    "original_price": 6899,
-    "regular_price": 7700,
+    "sku": "AR-HSHAS",
+    "name": "ש\"ס תלמוד בבלי שוטנשטיין גדול 73 כרכים",
+    "original_price": 6899.0,
+    "regular_price": 7700.0,
     "price": 7934,
     "regular_our_price": 8855,
     "description": "",
@@ -288,7 +288,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-24T00:03:54.235035",
+    "last_updated": "2026-12-25T05:00:28.969933",
     "source_category_ids": [
       2147,
       1913,
@@ -481,12 +481,12 @@
     "needs_revalidation": true
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%a1-%d7%aa%d7%9c%d7%9e%d7%95%d7%93-%d7%91%d7%91%d7%9c%d7%99-%d7%99%d7%91%d7%99%d7%a2-%d7%90%d7%95%d7%9e%d7%a8-20-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A1-%D7%AA%D7%9C%D7%9E%D7%95%D7%93-%D7%91%D7%91%D7%9C%D7%99-%D7%99%D7%91%D7%99%D7%A2-%D7%90%D7%95%D7%9E%D7%A8-20-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D/",
     "product_id": "43439",
     "sku": "70022",
     "name": "ש\"ס תלמוד בבלי 'יביע אומר' 20 כרכים (פורמט גדול)",
-    "original_price": 1280,
-    "regular_price": 1370,
+    "original_price": 1280.0,
+    "regular_price": 1370.0,
     "price": 1472,
     "regular_our_price": 1576,
     "description": "סט ש\"ס תלמוד בבלי מהדורת \"יביע אומר\" ב-20 כרכים (הוצאת רבותינו). מהדורה מפוארת בפורמט גדול (31 ס\"מ), הכוללת תיקוני גרסאות, השלמות מכתבי יד, מסורת הש\"ס לירושלמי, ופירוש \"צוהר לבנין\" על הדף. כריכת סקאי חום מהודרת.",
@@ -513,7 +513,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-24T07:42:45.420572",
+    "last_updated": "2026-12-25T05:00:23.693862",
     "source_category_ids": [
       1913
     ],
@@ -521,13 +521,13 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%a1-%d7%aa%d7%9c%d7%9e%d7%95%d7%93-%d7%91%d7%91%d7%9c%d7%99-%d7%a4%d7%95%d7%9e%d7%91%d7%93%d7%99%d7%aa%d7%90-%d7%94%d7%9e%d7%91%d7%95%d7%90%d7%a8-%d7%95%d7%94%d7%9e%d7%a4%d7%95%d7%90%d7%a8-3/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A1-%D7%AA%D7%9C%D7%9E%D7%95%D7%93-%D7%91%D7%91%D7%9C%D7%99-%D7%A4%D7%95%D7%9E%D7%91%D7%93%D7%99%D7%AA%D7%90-%D7%94%D7%9E%D7%91%D7%95%D7%90%D7%A8-%D7%95%D7%94%D7%9E%D7%A4%D7%95%D7%90%D7%A8-3/",
     "product_id": "43738",
     "sku": "P101",
     "name": "ש\"ס תלמוד בבלי פומבדיתא המבואר והמפואר 20 כרכים",
-    "original_price": 3450,
-    "regular_price": 3700,
-    "price": 3968,
+    "original_price": 3349.0,
+    "regular_price": 3700.0,
+    "price": 3852,
     "regular_our_price": 4255,
     "description": "ש\"ס תלמוד בבלי המבואר – מהדורת \"פומבדיתא\" (20 כרכים) . ביאור קצר, תמציתי ומשולב על צורת הדף. מנוקד ומעוצב מאיר עיניים. מומלץ ע\"י גדולי הדור. מתאים במיוחד כ\"ש\"ס חתנים\".",
     "full_description": "תיאור המהפכה בלימוד הגמרא – ש\"ס פומבדיתא המבואר (20 כרכים) הכירו את הדרך הקלה, הברורה והמהירה ביותר ללמוד ולהבין גמרא! ש\"ס \"פומבדיתא\" מציג מהדורה מפוארת וחדשנית (ב-20 כרכים), המנגישה את התלמוד הבבלי לכל לומד – ממתחילים ועד לתלמידי חכמים מובהקים. הסט מושלם כמתנה יוקרתית (ש\"ס חתנים) וכעת מוצע במחיר השווה לכל כיס. למה לבחור בש\"ס פומבדיתא? ביאור תמציתי על הדף: הפירוש משולב בצמוד לצורת הדף המקורית (וילנא), והוא קצר, קולע וללא אריכות דברים, מה שמאפשר הספק מהיר של דפים. שפה ברורה: הביאור נכתב בלשון קלה ומתאימה לכל אחד, המתרגמת את המושגים הארמיים לעברית מדוברת. ניקוד ועיצוב: הגמרא, רש\"י והתוספות מנוקדים במלואם, בעיצוב חדש ומאיר עיניים. הסכמות גדולי הדור: המהדורה זכתה להמלצות חמות ממאורי הדור שליט\"א. התחילו ללמוד גמרא בהנאה ובהבנה. הזמינו את הש\"ס המבואר!",
@@ -547,7 +547,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-24T09:27:27.325154",
+    "last_updated": "2026-12-25T05:00:27.374587",
     "source_category_ids": [
       1913
     ],
@@ -730,7 +730,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:29.582420",
+    "last_updated": "2026-12-25T04:59:37.221546",
     "source_category_ids": [
       2090
     ],
@@ -798,7 +798,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:38.599951",
+    "last_updated": "2026-12-25T05:00:17.660117",
     "source_category_ids": [
       1913
     ],
@@ -879,12 +879,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%a1-%d7%9e%d7%a9%d7%a0%d7%99%d7%95%d7%aa-%d7%95%d7%99%d7%9c%d7%a0%d7%90-%d7%92%d7%93%d7%95%d7%9c-13-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d-2-%d7%a7%d7%a8%d7%98%d7%95%d7%9f-%d7%9e%d7%a1%d7%95/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A1-%D7%9E%D7%A9%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%99%D7%9C%D7%A0%D7%90-%D7%92%D7%93%D7%95%D7%9C-13-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-2-%D7%A7%D7%A8%D7%98%D7%95%D7%9F-%D7%9E%D7%A1%D7%95/",
     "product_id": "43916",
     "sku": "MH1120",
     "name": "ש\"ס משניות וילנא גדול 13 כרכים / מסורת הש\"ס",
-    "original_price": 920,
-    "regular_price": 990,
+    "original_price": 920.0,
+    "regular_price": 990.0,
     "price": 1058,
     "regular_our_price": 1139,
     "description": "סט 13 כרכים של \"משניות וילנא החדש\" בגודל גדול (31 ס\"מ). יצירת מופת מבית \"מסורת הש\"ס\" הכוללת עימוד חדש ומאיר עיניים, ליקוט ייחודי של פירושי רש\"י מהגמרא על המשניות, ציורים להמחשה, ותיקון אלפי טעויות. מתאים במיוחד לחתנים, בתי כנסת וישיבות. משלוח מהיר!",
@@ -905,7 +905,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-05-24T14:52:17.973350",
+    "last_updated": "2026-12-25T05:00:09.658527",
     "source_category_ids": [
       1954
     ],
@@ -1097,16 +1097,16 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%a1-%d7%aa%d7%9c%d7%9e%d7%95%d7%93-%d7%91%d7%91%d7%9c%d7%99-%d7%97%d7%aa%d7%a0%d7%99%d7%9d-%d7%91%d7%99%d7%a0%d7%95%d7%a0%d7%99-%d7%a8%d7%92%d7%99%d7%9c-20-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A1-%D7%AA%D7%9C%D7%9E%D7%95%D7%93-%D7%91%D7%91%D7%9C%D7%99-%D7%97%D7%AA%D7%A0%D7%99%D7%9D-%D7%91%D7%99%D7%A0%D7%95%D7%A0%D7%99-%D7%A8%D7%92%D7%99%D7%9C-20-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D/",
     "product_id": "40895",
     "sku": "113500",
-    "name": "ש\"ס חתנים בינוני רגיל (20 כרכים) כולל משלוח / עוז והדר",
-    "original_price": 2500,
-    "regular_price": 2730,
-    "price": 2875,
+    "name": "ש\"ס חתנים בינוני רגיל (20 כרכים) / עוז והדר",
+    "original_price": 2449.0,
+    "regular_price": 2730.0,
+    "price": 2817,
     "regular_our_price": 3140,
-    "description": "ש\"ס פנינים עוז והדר (מהדורת פריעדמאן) – הסט המבוקש ביותר בעולם התורה. הגודל האידיאלי: גובה 26 ס\"מ – שילוב מדויק בין נוחות לספרייה לבין נוחות הלימוד. דיוק מושלם: מהדורה מוגהת ומתוקנת על פי כתבי יד, עם רבבות מראי מקומות חדשים. פאר והדר: הדפסה איכותית וכריכה חזקה – הבחירה הקלאסית לחתנים ולבני ישיבות.",
-    "full_description": "תיאור ש\"ס חתנים בינוני רגיל (20 כרכים) / עוז והדר מהדורת פריעדמאן המפורסמת בפורמט \"פנינים\" – השילוב המושלם בין גודל נוח לפירוש המדויק בעולם. ש\"ס 'עוז והדר' הפך בשנים האחרונות לסט המבוקש והנמכר ביותר בקרב בני הישיבות, האברכים והחתנים. מהדורת ה\"פנינים\" מגישה את כל העושר התורני של מהדורת פריעדמאן המפוארת בגודל קומפקטי ונוח (26 ס\"מ), המותאם במיוחד ללימוד יומיומי ושמירה על שטף העיון. מה הופך את ש\"ס עוז והדר ליצירת מופת? הסט הוא פרי עמל של למעלה מ-20 שנה על ידי צוות תלמידי חכמים, ומציע איכות ללא פשרות: דיוק חסר תקדים: עריכה מדעית המבוססת על כתבי יד ודפוסים ראשונים, תוך תיקון אלפי טעויות שנפלו בדפוסים הישנים. עושר של מפרשים: כל המפרשים הקלאסיים (רי\"ף, רא\"ש, מרדכי וכו') עברו הגהה מדויקת וסודרו מחדש בעימוד מרהיב. חוויית לימוד משופרת: רבבות מראי מקומות חדשים, חידושי מהרש\"א מאירים עיניים וחלוקת המפרשים לטורים להקלת הקריאה. איכות ייצור: הדפסה על נייר משובח תוצרת חו\"ל, כריכה יוקרתית ועמידות לשנים ארוכות. לתשומת לב: זוהי המהדורה הרגילה והנפוצה (20 כרכים). המהדורה המורחבת כוללת תוספות נוספות כגון משניות, תוספות הרא\"ש המלא ועוד.",
+    "description": "ש\"ס עוז והדר (מהדורת פריעדמאן) – הסט המבוקש ביותר בעולם התורה. הגודל האידיאלי: גובה 31 ס\"מ – שילוב מדויק בין נוחות לספרייה לבין נוחות הלימוד. דיוק מושלם: מהדורה מוגהת ומתוקנת על פי כתבי יד, עם רבבות מראי מקומות חדשים. פאר והדר: הדפסה איכותית וכריכה חזקה – הבחירה הקלאסית לחתנים ולבני ישיבות.",
+    "full_description": "תיאור ש\"ס חתנים בינוני רגיל (20 כרכים) / עוז והדר מהדורת פריעדמאן המפורסמת בפורמט נוח – השילוב המושלם בין גודל נוח לפירוש המדויק בעולם. ש\"ס 'עוז והדר' הפך בשנים האחרונות לסט המבוקש והנמכר ביותר בקרב בני הישיבות, האברכים והחתנים. המהדורה מגישה את כל העושר התורני של מהדורת פריעדמאן המפוארת בגודל נוח (31 ס\"מ), המותאם במיוחד ללימוד יומיומי ושמירה על שטף העיון. מה הופך את ש\"ס עוז והדר ליצירת מופת? הסט הוא פרי עמל של למעלה מ-20 שנה על ידי צוות תלמידי חכמים, ומציע איכות ללא פשרות: דיוק חסר תקדים: עריכה מדעית המבוססת על כתבי יד ודפוסים ראשונים, תוך תיקון אלפי טעויות שנפלו בדפוסים הישנים. עושר של מפרשים: כל המפרשים הקלאסיים (רי\"ף, רא\"ש, מרדכי וכו') עברו הגהה מדויקת וסודרו מחדש בעימוד מרהיב. חוויית לימוד משופרת: רבבות מראי מקומות חדשים, חידושי מהרש\"א מאירים עיניים וחלוקת המפרשים לטורים להקלת הקריאה. איכות ייצור: הדפסה על נייר משובח תוצרת חו\"ל, כריכה יוקרתית ועמידות לשנים ארוכות. לתשומת לב: זוהי המהדורה הרגילה והנפוצה (20 כרכים). המהדורה המורחבת כוללת תוספות נוספות כגון משניות, תוספות הרא\"ש המלא ועוד.",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_6dc2dc08e42e4a03924acbbb5111fa09mv2-600x600.png",
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_6dc2dc08e42e4a03924acbbb5111fa09mv2.png",
@@ -1124,7 +1124,8 @@
     "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-17T08:41:18.424703",
+    "attribute_options": {},
+    "last_updated": "2026-12-25T05:00:22.041258",
     "source_category_ids": [
       1913
     ],
@@ -1494,9 +1495,9 @@
     "product_id": "40759",
     "sku": "151400",
     "name": "ש״ס שפה ברורה גדול – 30 כרכים / עוז והדר",
-    "original_price": 2699.0,
+    "original_price": 2599.0,
     "regular_price": 3150.0,
-    "price": 3104,
+    "price": 2989,
     "regular_our_price": 3623,
     "description": "רוצה להפוך את לימוד הגמרא לחוויה מרוממת ונגישה? גלה את ש\"ס \"שפה ברורה\" המפואר מבית עוז והדר! 30 כרכים בפורמט גדול עם ביאור צח ובהיר מול כל עמוד שיכניסו אותך לעומק הסוגיות בקלות ובהנאה.",
     "full_description": "תיאור ש\"ס תלמוד בבלי 'שפה ברורה' – מהדורת פאר גדולה (30 כרכים) / עוז והדר תיאור המוצר מהדורת \"שפה ברורה\" של התלמוד הבבלי, פרי יצירתה של הוצאת \"עוז והדר\" המפוארת, מציבה רף חדש של בהירות, נגישות ועומק בלימוד הגמרא. סט שלם זה, המונה שלושים כרכים בפורמט גדול ומרשים, נועד לפלס נתיב לכל אדם אל ים התלמוד, ולהפוך את הלימוד לחוויה מרוממת, מובנת ומעשירה. זוהי \"תורה מפוארה בכלי מפואר\", המשלבת דיוק עיוני עם עיצוב אסתטי והסבר השווה לכל נפש. שיטת \"שפה ברורה\": ביאור ייחודי מול עמוד הגמרא בלב המהדורה עומד הביאור הייחודי, המוצג בעמוד נפרד מול כל עמוד גמרא. שיטה זו מאפשרת לימוד רציף ונוח, כאשר לשון הגמרא המקורית משולבת בתוך הסבר צח ובהיר. הביאור מתפרש בשפה ברורה ונעימה, בקיצור ובתימצות, ומנגיש את הסוגיות המורכבות באופן המאפשר לכל לומד, מהמתחיל ועד לוותיק, לרדת לעומקם של דברים בקלות ובהנאה. מצוינות ועריכה עיונית-מדעית של \"עוז והדר\" מהדורה זו אינה רק ביאור, אלא מפעל עריכה כביר המבטיח את הנוסח המדויק והמקיף ביותר: דיוק הנוסח: גוף הגמרא, פירוש רש\"י ודברי התוספות הוגהו בדקדקנות על פי מהדורת וילנא המקובלת, דפוסים ישנים וכתבי יד נדירים. הטקסט עבר בחינה מחודשת לאור הגהותיהם של גדולי הדורות. עיצוב ועימוד מחדש: כל הש\"ס סודר ועומד מחדש באותיות מאירות עיניים ובעיצוב שאין שני לו ביופיו, המקל על הקריאה ומשפר את חוויית הלימוד. מנגנון הפניות מורחב: מסורת הש\"ס ועין משפט נערכו מחדש והורחבו באלפי מראי מקומות נוספים. מדור \"הגהות וציונים\" מעמיד את הגרסה על תילה ומציג חילופי נוסחאות. תוספות על הדף: פירוש רש\"י מנוקד במלואו, ולצדו נוסף מדור \"ביאורי הראשונים\" על הדף – ליקוט נבחר של דברי הראשונים על דרך הפשט. כלים להעמקה ולשינון בנוסף לביאור השוטף, הסט מצויד בכלים ייעודיים להעמקת ההבנה ולחיזוק הזיכרון: מדור 'עיוני הפשט': בסוף כל מסכת נדפס מדור זה, המכיל הערות קולעות והרחבות חשובות בנושאים מהותיים ולקושיות המתעוררות במהלך הלימוד, על פי דברי הראשונים והאחרונים. הקדמות למסכתות: לכל מסכת נערכה הקדמה מקיפה, המעניקה רקע היסטורי ומושגי חיוני להבנת המסכת. מדור 'שינון התלמוד': בסופי הכרכים נוסף סיכום ברור, קצר ומתומצת של המסכת, שנועד לסייע בחזרה ובשינון, כדי שדברי התורה יהיו שגורים ומזומנים בפי כל לומד. למי מיועד הש\"ס",
@@ -1513,11 +1514,11 @@
     ],
     "tags": [],
     "in_stock": true,
-    "stock_text": "6 במלאי",
+    "stock_text": "10 במלאי",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:40.692568",
+    "last_updated": "2026-12-25T05:00:30.023164",
     "source_category_ids": [
       2147,
       1913
@@ -1604,12 +1605,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%a1-%d7%aa%d7%9c%d7%9e%d7%95%d7%93-%d7%91%d7%91%d7%9c%d7%99-%d7%95%d7%99%d7%9c%d7%a0%d7%90-20-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d-%d7%a4%d7%a0%d7%99%d7%a0%d7%99%d7%9d-%d7%9e%d7%aa%d7%9e%d7%99/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A1-%D7%AA%D7%9C%D7%9E%D7%95%D7%93-%D7%91%D7%91%D7%9C%D7%99-%D7%95%D7%99%D7%9C%D7%A0%D7%90-20-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%A4%D7%A0%D7%99%D7%A0%D7%99%D7%9D-%D7%9E%D7%AA%D7%9E%D7%99/",
     "product_id": "43909",
     "sku": "MH121",
     "name": "ש\"ס תלמוד בבלי וילנא 20 כרכים – פנינים (מתמידים) / מסורת הש\"ס",
-    "original_price": 649,
-    "regular_price": 699,
+    "original_price": 649.0,
+    "regular_price": 699.0,
     "price": 747,
     "regular_our_price": 804,
     "description": "סט תלמוד בבלי \"וילנא החדש\" במהדורת פנינים מתמידים (20 כרכים, גובה 21 ס\"מ). מהדורה קומפקטית ואיכותית מבית \"מסורת הש\"ס\", הכוללת את הגמרא והמפרשים שעל הדף בעריכה מתוקנת וברורה. ללא מפרשים בסוף המסכת לשמירה על קלות ונוחות. אידיאלי ללימוד בדרכים, כסט שולחני ולנשיאה יומיומית.",
@@ -1629,7 +1630,8 @@
     "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T13:49:20.796831",
+    "attribute_options": {},
+    "last_updated": "2026-12-25T05:00:20.042512",
     "source_category_ids": [
       1913
     ],
@@ -1767,7 +1769,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:35.438613",
+    "last_updated": "2026-12-25T05:00:10.383316",
     "source_category_ids": [
       1954
     ],
@@ -1775,12 +1777,12 @@
     "source_catalog_missing": false
   },
   {
-    "url": "https://www.seferkodesh.co.il/product-page/%d7%a9%d7%a1-%d7%aa%d7%9c%d7%9e%d7%95%d7%93-%d7%91%d7%91%d7%9c%d7%99-%d7%95%d7%99%d7%9c%d7%a0%d7%90-%d7%a4%d7%a0%d7%99%d7%a0%d7%99%d7%9d-%d7%a7%d7%a9%d7%94-9-%d7%9b%d7%a8%d7%9b%d7%99%d7%9d-%d7%9e/",
+    "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A1-%D7%AA%D7%9C%D7%9E%D7%95%D7%93-%D7%91%D7%91%D7%9C%D7%99-%D7%95%D7%99%D7%9C%D7%A0%D7%90-%D7%A4%D7%A0%D7%99%D7%A0%D7%99%D7%9D-%D7%A7%D7%A9%D7%94-9-%D7%9B%D7%A8%D7%9B%D7%99%D7%9D-%D7%9E/",
     "product_id": "43915",
     "sku": "MH122",
     "name": "ש\"ס תלמוד בבלי וילנא פנינים 9 כרכים – כריכה קשה / מסורת הש\"ס",
-    "original_price": 689,
-    "regular_price": 740,
+    "original_price": 689.0,
+    "regular_price": 740.0,
     "price": 793,
     "regular_our_price": 851,
     "description": "סט תלמוד בבלי \"וילנא פנינים\" ב-9 כרכים (גודל 25 ס\"מ). הוצאת מסורת הש\"ס מגישה מהדורה חדשה ומעוצבת עם אותיות ברורות, מדורי \"תורה אור\" ו\"פניני רש\"י\" בצדי הדף, וחלוקה נוחה להתמצאות. ללא מפרשים בסוף הכרך – אידיאלי ללימוד יומיומי נוח וקל.",
@@ -1800,7 +1802,8 @@
     "stock_text": "",
     "variations": [],
     "attribute_labels": {},
-    "last_updated": "2026-04-30T14:16:37.428565",
+    "attribute_options": {},
+    "last_updated": "2026-12-25T05:00:19.343717",
     "source_category_ids": [
       1913
     ],
@@ -2378,7 +2381,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:39.763865",
+    "last_updated": "2026-12-25T05:00:26.388378",
     "source_category_ids": [
       1913
     ],
@@ -2643,7 +2646,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:38.751970",
+    "last_updated": "2026-12-25T05:00:20.105287",
     "source_category_ids": [
       1913
     ],
@@ -2920,7 +2923,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:37.072973",
+    "last_updated": "2026-12-25T04:58:28.840322",
     "source_category_ids": [
       1945
     ],
@@ -3779,7 +3782,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:16.889907",
+    "last_updated": "2026-12-25T05:01:14.268925",
     "source_category_ids": [
       1924
     ],
@@ -4091,7 +4094,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:10:08.188850",
+    "last_updated": "2026-12-25T04:56:50.298161",
     "source_category_ids": [
       1945
     ],
@@ -4364,7 +4367,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:10:07.854303",
+    "last_updated": "2026-12-25T04:56:50.643663",
     "source_category_ids": [
       1923
     ],
@@ -4507,7 +4510,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:35:14.796975",
+    "last_updated": "2026-12-25T05:00:43.423357",
     "source_category_ids": [
       1934
     ],
@@ -5441,7 +5444,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:10.492270",
+    "last_updated": "2026-12-25T04:59:02.053799",
     "source_category_ids": [
       2074
     ],
@@ -5510,7 +5513,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:28.138479",
+    "last_updated": "2026-12-25T04:58:18.943868",
     "source_category_ids": [
       2053
     ],
@@ -5788,7 +5791,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:37.150918",
+    "last_updated": "2026-12-25T05:02:41.466804",
     "source_category_ids": [
       1924
     ],
@@ -7263,7 +7266,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:35.728231",
+    "last_updated": "2026-12-25T05:01:32.375288",
     "source_category_ids": [
       1924
     ],
@@ -7331,7 +7334,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:28.137741",
+    "last_updated": "2026-12-25T04:59:21.302317",
     "source_category_ids": [
       2208
     ],
@@ -9606,7 +9609,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:18.313476",
+    "last_updated": "2026-12-25T04:59:10.129218",
     "source_category_ids": [
       1907
     ],
@@ -11376,7 +11379,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:38.432910",
+    "last_updated": "2026-12-25T05:02:41.718054",
     "source_category_ids": [
       1924
     ],
@@ -11861,7 +11864,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:47.243332",
+    "last_updated": "2026-12-25T05:01:43.012913",
     "source_category_ids": [
       2260
     ],
@@ -16210,7 +16213,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:10.340235",
+    "last_updated": "2026-12-25T04:57:59.752618",
     "source_category_ids": [
       2051
     ],
@@ -16906,7 +16909,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:06.955060",
+    "last_updated": "2026-12-25T05:01:02.859916",
     "source_category_ids": [
       1934
     ],
@@ -18002,8 +18005,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/06/0580392.jpg"
     ],
-    "category": "ספרי הרב יגאל כהן",
-    "parent_category": "ספרי הרב יגאל כהן",
+    "category": "ספרי מחשבה",
+    "parent_category": "ספרי מחשבה",
     "child_category": "",
     "categories": [
       "ספרי אמונה",
@@ -18016,7 +18019,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:52:33.036774",
+    "last_updated": "2026-12-25T05:00:51.961713",
     "source_category_ids": [
       2000,
       2002,
@@ -18501,7 +18504,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:18.901498",
+    "last_updated": "2026-12-25T05:01:15.854196",
     "source_category_ids": [
       1924
     ],
@@ -18749,7 +18752,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T20:53:25.659495",
+    "last_updated": "2026-12-25T05:00:52.110973",
     "source_category_ids": [
       1940
     ],
@@ -19298,7 +19301,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:34.922845",
+    "last_updated": "2026-12-25T05:00:04.715900",
     "source_category_ids": [
       1987
     ],
@@ -19642,7 +19645,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:32.259610",
+    "last_updated": "2026-12-25T04:59:25.910783",
     "source_category_ids": [
       1907
     ],
@@ -20150,7 +20153,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:40.179251",
+    "last_updated": "2026-12-25T05:01:35.613091",
     "source_category_ids": [
       1916
     ],
@@ -20184,7 +20187,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:10.492270",
+    "last_updated": "2026-12-25T04:59:02.053799",
     "source_category_ids": [
       2074
     ],
@@ -21811,7 +21814,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:36.510988",
+    "last_updated": "2026-12-25T05:02:38.239941",
     "source_category_ids": [
       2260
     ],
@@ -24786,7 +24789,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:29.982509",
+    "last_updated": "2026-12-25T05:01:26.992165",
     "source_category_ids": [
       1924
     ],
@@ -25520,7 +25523,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:01.823324",
+    "last_updated": "2026-12-25T05:00:56.940210",
     "source_category_ids": [
       1957,
       1934
@@ -26454,7 +26457,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:11.417481",
+    "last_updated": "2026-12-25T04:58:00.949402",
     "source_category_ids": [
       1992
     ],
@@ -27493,7 +27496,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:12.699468",
+    "last_updated": "2026-12-25T05:01:10.730122",
     "source_category_ids": [
       2161
     ],
@@ -27837,7 +27840,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:12.970395",
+    "last_updated": "2026-12-25T05:02:08.588600",
     "source_category_ids": [
       2260
     ],
@@ -28456,12 +28459,12 @@
       "תהילים מעוצבים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:00.938085",
+    "last_updated": "2026-12-25T05:01:57.094852",
     "source_category_ids": [
       2260
     ],
@@ -30548,7 +30551,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:15:32.508874",
+    "last_updated": "2026-12-25T04:59:40.402730",
     "source_category_ids": [
       2090
     ],
@@ -31719,7 +31722,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:49.672413",
+    "last_updated": "2026-12-25T04:58:43.675147",
     "source_category_ids": [
       1907
     ],
@@ -32098,7 +32101,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:10:45.501018",
+    "last_updated": "2026-12-25T04:57:32.695376",
     "source_category_ids": [
       2021
     ],
@@ -34576,7 +34579,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:17.102169",
+    "last_updated": "2026-12-25T05:01:15.793964",
     "source_category_ids": [
       2197
     ],
@@ -36594,8 +36597,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_ad61f2235d6b4444ae7558409c24a982mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_0ce569aaa6dd40cc96c114cfeaafa0f0mv2.png"
     ],
-    "category": "כללי",
-    "parent_category": "כללי",
+    "category": "בית המקדש",
+    "parent_category": "בית המקדש",
     "child_category": "",
     "categories": [
       "בית המקדש"
@@ -36606,7 +36609,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:10.988246",
+    "last_updated": "2026-12-25T05:01:09.989145",
     "source_category_ids": [
       2161
     ],
@@ -37777,7 +37780,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:14.976926",
+    "last_updated": "2026-12-25T04:59:06.077187",
     "source_category_ids": [
       1924
     ],
@@ -38947,7 +38950,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:21.836853",
+    "last_updated": "2026-12-25T05:01:20.321067",
     "source_category_ids": [
       1924
     ],
@@ -39015,7 +39018,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:27.546090",
+    "last_updated": "2026-12-25T04:58:18.070758",
     "source_category_ids": [
       1907
     ],
@@ -39119,7 +39122,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:25.401048",
+    "last_updated": "2026-12-25T05:02:27.403891",
     "source_category_ids": [
       2260
     ],
@@ -39327,7 +39330,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:43.738305",
+    "last_updated": "2026-12-25T05:00:39.328340",
     "source_category_ids": [
       1940
     ],
@@ -39465,7 +39468,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:18:40.705844",
+    "last_updated": "2026-12-25T05:00:11.777030",
     "source_category_ids": [
       1954
     ],
@@ -39533,7 +39536,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:49.465121",
+    "last_updated": "2026-12-25T05:02:52.184102",
     "source_category_ids": [
       1924
     ],
@@ -41336,7 +41339,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:08.199092",
+    "last_updated": "2026-12-25T05:02:02.225367",
     "source_category_ids": [
       2260
     ],
@@ -42345,7 +42348,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:40.895516",
+    "last_updated": "2026-12-25T05:00:34.600171",
     "source_category_ids": [
       2265,
       1919
@@ -42586,7 +42589,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:45.444447",
+    "last_updated": "2026-12-25T05:00:51.546030",
     "source_category_ids": [
       1940
     ],
@@ -42931,7 +42934,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:30.324476",
+    "last_updated": "2026-12-25T05:01:27.197684",
     "source_category_ids": [
       1924
     ],
@@ -43357,7 +43360,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:59.015509",
+    "last_updated": "2026-12-25T04:58:47.478719",
     "source_category_ids": [
       2023
     ],
@@ -43775,7 +43778,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:23:50.309819",
+    "last_updated": "2026-12-25T05:00:26.324920",
     "source_category_ids": [
       1913
     ],
@@ -44423,7 +44426,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A2%D7%A8%D7%99-%D7%AA%D7%A9%D7%95%D7%91%D7%94-%D7%A2%D7%95%D7%96-%D7%95%D7%94%D7%93%D7%A8/",
-    "product_id": "",
+    "product_id": "42202",
     "sku": "531115",
     "name": "שערי תשובה / עוז והדר",
     "original_price": 59.0,
@@ -44448,7 +44451,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:24:36.776037",
+    "last_updated": "2026-12-25T05:00:49.535549",
     "source_category_ids": [
       1940
     ],
@@ -46372,7 +46375,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:41.367753",
+    "last_updated": "2026-12-25T04:59:35.151140",
     "source_category_ids": [
       1995
     ],
@@ -47179,7 +47182,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A1-%D7%AA%D7%9C%D7%9E%D7%95%D7%93-%D7%91%D7%91%D7%9C%D7%99-%D7%97%D7%95%D7%91%D7%A8%D7%95%D7%AA-%D7%9E%D7%AA%D7%99%D7%91%D7%AA%D7%90-%D7%9B%D7%99%D7%A1-119-%D7%97%D7%95%D7%91%D7%A8%D7%95/",
-    "product_id": "",
+    "product_id": "43275",
     "sku": "145100",
     "name": "ש\"ס תלמוד בבלי חוברות מתיבתא כיס (119 חוברות) / עוז והדר",
     "original_price": 1399.0,
@@ -47206,7 +47209,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:28:20.371906",
+    "last_updated": "2026-12-25T05:00:20.956762",
     "source_category_ids": [
       1913
     ],
@@ -47240,7 +47243,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:28:22.573084",
+    "last_updated": "2026-12-25T05:00:46.982952",
     "source_category_ids": [
       1940
     ],
@@ -47348,7 +47351,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:28:29.490279",
+    "last_updated": "2026-12-25T05:00:06.102777",
     "source_category_ids": [
       1987
     ],
@@ -49238,10 +49241,10 @@
     "product_id": "40948",
     "sku": "112300",
     "name": "ש\"ס שינון ובלכתך בדרך כריכה רכה (20 חוברות) / עוז והדר",
-    "original_price": 279.0,
-    "regular_price": 640.0,
-    "price": 321,
-    "regular_our_price": 736,
+    "original_price": 599.0,
+    "regular_price": 662.0,
+    "price": 689,
+    "regular_our_price": 762,
     "description": "ש\"ס תלמוד בבלי מהדורת \"ובלכתך בדרך\" מבית עוז והדר. סט מושלם של 20 חוברות בכריכה רכה, המאפשר לכם לקחת את הלימוד לכל מקום. אותיות מאירות עיניים בפורמט נוח, קל ואידיאלי לנסיעות!",
     "full_description": "תיאור הש\"ס שתמיד איתך – מהדורת \"ובלכתך בדרך\" ממלכת התורה \"עוז והדר\" מגישה את הפתרון המושלם ללומדי הדף היומי ולכל מי שרוצה לנצל כל רגע פנוי ללימוד תורה: ש\"ס תלמוד בבלי מהדורת \"ובלכתך בדרך\" . הסט המלא כולל את כל מסכתות הש\"ס, מחולקות ל-20 חוברות נוחות וקלות משקל בכריכה רכה. למה לבחור במהדורת ובלכתך בדרך? ניידות מושלמת: החוברות קלות ונוחות לנשיאה בתיק, ברכב, בנסיעות ובתחבורה ציבורית. לקיים \"ובלכתך בדרך\" פשוטו כמשמעו! איכות עוז והדר: צורת הדף המוכרת והאהובה של מהדורת עוז והדר, עם טקסט מוגה, מדויק ומאיר עיניים. חלוקה חכמה: 20 חוברות המאגדות את כל הש\"ס בצורה נוחה, המונעת שחיקה ובלאי של כרכים כבדים ומאפשרת לימוד ממוקד. כריכה רכה וגמישה: מאפשרת פתיחה נוחה, אחיזה קלה ולימוד רציף בכל מצב ובכל מקום. אל תתנו לזמן יקר לחמוק. קחו את הלימוד איתכם לכל מקום ובכל זמן. הזמינו עכשיו את סט הש\"ס \"ובלכתך בדרך\" (20 חוברות)!",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_ceea845bd21248be85d08bbd4817f2f4mv2-600x600.png",
@@ -49262,7 +49265,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:38.331510",
+    "last_updated": "2026-12-25T05:00:15.474711",
     "source_category_ids": [
       1913
     ],
@@ -49296,7 +49299,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:08.436254",
+    "last_updated": "2026-12-25T05:01:04.339142",
     "source_category_ids": [
       1991
     ],
@@ -51689,7 +51692,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:23.179091",
+    "last_updated": "2026-12-25T04:59:14.852397",
     "source_category_ids": [
       1995
     ],
@@ -52827,7 +52830,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:23.791512",
+    "last_updated": "2026-12-25T05:02:25.889963",
     "source_category_ids": [
       2260
     ],
@@ -55071,7 +55074,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:32.750911",
+    "last_updated": "2026-12-25T04:59:26.189165",
     "source_category_ids": [
       2177
     ],
@@ -55427,7 +55430,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:20.021274",
+    "last_updated": "2026-12-25T04:58:10.194993",
     "source_category_ids": [
       1944
     ],
@@ -56126,7 +56129,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:36.726713",
+    "last_updated": "2026-12-25T04:59:30.867683",
     "source_category_ids": [
       1965
     ],
@@ -57578,7 +57581,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:33.419852",
+    "last_updated": "2026-12-25T04:59:56.873908",
     "source_category_ids": [
       2013
     ],
@@ -58067,7 +58070,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:06.185654",
+    "last_updated": "2026-12-25T05:02:01.500431",
     "source_category_ids": [
       2260
     ],
@@ -58456,7 +58459,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:43.775967",
+    "last_updated": "2026-12-25T05:01:39.226982",
     "source_category_ids": [
       1924
     ],
@@ -60573,7 +60576,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:18.313476",
+    "last_updated": "2026-12-25T04:59:10.129218",
     "source_category_ids": [
       1907
     ],
@@ -63327,7 +63330,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:01.191566",
+    "last_updated": "2026-12-25T05:00:56.221376",
     "source_category_ids": [
       1934
     ],
@@ -64227,7 +64230,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:25.379154",
+    "last_updated": "2026-12-25T05:01:22.509672",
     "source_category_ids": [
       1924
     ],
@@ -64643,7 +64646,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:24.476657",
+    "last_updated": "2026-12-25T05:01:22.294826",
     "source_category_ids": [
       1924
     ],
@@ -64813,7 +64816,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:11.092909",
+    "last_updated": "2026-12-25T05:02:06.760715",
     "source_category_ids": [
       2260
     ],
@@ -66075,7 +66078,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:16.972188",
+    "last_updated": "2026-12-25T05:01:14.013921",
     "source_category_ids": [
       1924
     ],
@@ -66828,7 +66831,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:59.015509",
+    "last_updated": "2026-12-25T04:58:47.478719",
     "source_category_ids": [
       2023
     ],
@@ -67001,7 +67004,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:53:12.734314",
+    "last_updated": "2026-12-25T05:00:55.883098",
     "source_category_ids": [
       1934,
       1938
@@ -69993,7 +69996,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:28.264657",
+    "last_updated": "2026-12-25T05:01:24.572037",
     "source_category_ids": [
       1924
     ],
@@ -70766,7 +70769,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:44.643804",
+    "last_updated": "2026-12-25T04:58:36.961921",
     "source_category_ids": [
       1924
     ],
@@ -71245,7 +71248,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:32.944867",
+    "last_updated": "2026-12-25T04:59:54.815601",
     "source_category_ids": [
       2224
     ],
@@ -71561,7 +71564,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:59:12.520950",
+    "last_updated": "2026-12-25T05:00:46.274379",
     "source_category_ids": [
       1940
     ],
@@ -73456,7 +73459,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:02.912599",
+    "last_updated": "2026-12-25T05:01:58.965833",
     "source_category_ids": [
       2260
     ],
@@ -73629,7 +73632,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:28.137741",
+    "last_updated": "2026-12-25T04:59:21.302317",
     "source_category_ids": [
       2208
     ],
@@ -73698,7 +73701,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:32.750911",
+    "last_updated": "2026-12-25T04:59:26.189165",
     "source_category_ids": [
       2177
     ],
@@ -74100,7 +74103,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:02.201653",
+    "last_updated": "2026-12-25T05:01:58.630308",
     "source_category_ids": [
       2260
     ],
@@ -75323,7 +75326,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:10:49.022482",
+    "last_updated": "2026-12-25T04:57:36.656588",
     "source_category_ids": [
       1945
     ],
@@ -75562,7 +75565,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:03.529018",
+    "last_updated": "2026-12-25T05:00:59.650888",
     "source_category_ids": [
       1934
     ],
@@ -76083,7 +76086,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:51.508433",
+    "last_updated": "2026-12-25T05:01:46.628271",
     "source_category_ids": [
       2260
     ],
@@ -76506,7 +76509,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:02.169316",
+    "last_updated": "2026-12-25T04:58:52.178539",
     "source_category_ids": [
       2023
     ],
@@ -77073,7 +77076,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:20:24.762887",
+    "last_updated": "2026-12-25T05:00:11.845986",
     "source_category_ids": [
       1954
     ],
@@ -79093,7 +79096,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:10.626839",
+    "last_updated": "2026-12-25T05:01:06.130747",
     "source_category_ids": [
       2161
     ],
@@ -80413,7 +80416,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:10:15.759543",
+    "last_updated": "2026-12-25T04:56:59.117838",
     "source_category_ids": [
       2060
     ],
@@ -81446,7 +81449,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:41.548328",
+    "last_updated": "2026-12-25T05:00:37.329910",
     "source_category_ids": [
       1934
     ],
@@ -81864,7 +81867,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:35.489156",
+    "last_updated": "2026-12-25T05:01:31.009101",
     "source_category_ids": [
       1924
     ],
@@ -82804,7 +82807,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:19.359428",
+    "last_updated": "2026-12-25T04:59:11.157679",
     "source_category_ids": [
       2052
     ],
@@ -83596,7 +83599,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:45.676516",
+    "last_updated": "2026-12-25T04:59:34.790637",
     "source_category_ids": [
       1907
     ],
@@ -83982,7 +83985,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:24.386459",
+    "last_updated": "2026-12-25T05:02:26.094379",
     "source_category_ids": [
       2260
     ],
@@ -84641,7 +84644,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:15:58.378077",
+    "last_updated": "2026-12-25T05:00:42.992084",
     "source_category_ids": [
       1934
     ],
@@ -89196,7 +89199,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:10.412033",
+    "last_updated": "2026-12-25T05:01:04.559051",
     "source_category_ids": [
       1991
     ],
@@ -89661,7 +89664,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:38.107161",
+    "last_updated": "2026-12-25T05:01:33.412442",
     "source_category_ids": [
       1924
     ],
@@ -89695,7 +89698,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:01.148426",
+    "last_updated": "2026-12-25T04:57:50.389894",
     "source_category_ids": [
       2277
     ],
@@ -90542,7 +90545,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:49.401481",
+    "last_updated": "2026-12-25T05:01:44.963741",
     "source_category_ids": [
       2260
     ],
@@ -90787,7 +90790,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:42.610697",
+    "last_updated": "2026-12-25T05:01:39.289196",
     "source_category_ids": [
       1924
     ],
@@ -91482,7 +91485,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:04.972684",
+    "last_updated": "2026-12-25T05:02:00.772728",
     "source_category_ids": [
       2260
     ],
@@ -91516,7 +91519,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:33:21.953520",
+    "last_updated": "2026-12-25T05:02:11.411576",
     "source_category_ids": [
       2260
     ],
@@ -91761,7 +91764,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:11:19.238778",
+    "last_updated": "2026-12-25T05:01:53.045092",
     "source_category_ids": [
       2260
     ],
@@ -95232,7 +95235,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:21:07.345391",
+    "last_updated": "2026-12-25T04:59:50.649744",
     "source_category_ids": [
       1934
     ],
@@ -95610,7 +95613,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:50.353462",
+    "last_updated": "2026-12-25T05:02:53.706880",
     "source_category_ids": [
       1924
     ],
@@ -95957,7 +95960,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:36.119740",
+    "last_updated": "2026-12-25T04:59:30.561428",
     "source_category_ids": [
       1945
     ],
@@ -97057,7 +97060,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:40.011159",
+    "last_updated": "2026-12-25T05:00:25.774827",
     "source_category_ids": [
       1913
     ],
@@ -97848,12 +97851,12 @@
       "תהילים מעוצבים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:56.230633",
+    "last_updated": "2026-12-25T05:01:50.182994",
     "source_category_ids": [
       2260
     ],
@@ -100163,7 +100166,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:33.369599",
+    "last_updated": "2026-12-25T05:01:28.979532",
     "source_category_ids": [
       1924
     ],
@@ -101572,12 +101575,12 @@
       "ש\"ס תלמוד בבלי"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:38:54.039220",
+    "last_updated": "2026-12-25T05:00:08.924774",
     "source_category_ids": [
       1913
     ],
@@ -104346,7 +104349,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:42:14.188216",
+    "last_updated": "2026-12-25T05:00:09.500236",
     "source_category_ids": [
       1913
     ],
@@ -104443,7 +104446,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:14.779642",
+    "last_updated": "2026-12-25T05:01:12.510056",
     "source_category_ids": [
       1924
     ],
@@ -104658,9 +104661,9 @@
     "product_id": "43266",
     "sku": "AR-DHSHAS",
     "name": "שס תלמוד בבלי שוטנשטיין בינוני 73 כרכים",
-    "original_price": 5889.0,
+    "original_price": 5850.0,
     "regular_price": 6000.0,
-    "price": 6773,
+    "price": 6728,
     "regular_our_price": 6900,
     "description": "",
     "full_description": "תיאור ש\"ס תלמוד בבלי מהדורת שוטנשטיין (בינוני) – 73 כרכים הסט המלא של תלמוד בבלי עם ביאור שוטנשטיין מאת ארטסקרול התלמוד הבבלי, יצירה מונומנטלית אשר נכתבה לפני למעלה מ-1,500 שנים, מהווה את אחד מעמודי התווך המרכזיים של התרבות וההלכה היהודית. חיבור אדיר זה, המכיל דיונים הלכתיים, אגדות וסיפורים, שימש לאורך הדורות כמקור בלתי נדלה של ידע, חכמה ועומק. עם זאת, הבנתו המעמיקה של התלמוד דורשת מאמץ אינטלקטואלי ומהווה אתגר מרתק. מהדורת שוטנשטיין, מפעל אדיר מבית ההוצאה ארטסקרול, נוצרה במטרה להנגיש את האוצר התלמודי לכלל הלומדים, הן למתחילים והן למתקדמים. מהדורה זו מציעה ביאור בהיר ומקיף, המאפשר לכל אדם להיכנס אל עולמם של אביי ורבא ולהבין את סוגיות הגמרא באופן מדויק, אותנטי ומעמיק. מבנה הדף הייחודי של מהדורת שוטנשטיין כל דף במהדורה זו בנוי במתכונת ייחודית המיועדת להעניק חווית לימוד מיטבית: צילום דף הגמרא: בצד אחד של העמוד מופיע צילום מדויק של דף הגמרא ממהדורת וילנא הקלאסית והמוכרת. ביאור ופרשנות: בצד اהמקביל לעמוד הגמרא מופיע עמוד שלם של ביאור ופרשנות, המחולק לשני חלקים עיקריים: החלק העליון: כולל תרגום מילולי ורהוט של הטקסט הארמי, בתוספת פיסוק ומילות קישור. חלק זה משלב ביאור רציף המסביר את מהלך הסוגיה, ההיגיון והזרימה שלה. החלק התחתון: מכיל הערות שוליים המרחיבות ומעמיקות נקודות ספציפיות, ומפנות לדיונים המרכזיים של מפרשי התלמוד הקלאסיים. מאפיינים המעשירים את חווית הלימוד מהדורת שוטנשטיין זוכה לפופולריות עצומה בזכות הכלים הרבים שהיא מעניקה ללומד, אשר הופכים את הלימוד לחוויה בהירה ומסודרת: טקסט מלא ומנוקד: כל מילה בטקסט הגמרא מופיעה, מנוקדת ומבוארת בהקשרה. הסבר לוגי: כל שאלה, תשובה, הוכחה והפרכה מובאים באופן ברור, כך שהלומד מבין בכל רגע לאן הסוגיה מתקדמת. מבואות מקיפים: בראש כל מסכת ופרק, וכן לפני נושאים מורכבים, מופיעים מבואות המספקים רקע והקשר. דיאגרמות ותרשימים: תרשימים ודיאגרמות מפורטות מסייעים להמחיש מבנים מורכבים ורעיונות סבוכים. מילון מונחים: בסוף כל מסכת מצורף מילון המבאר ביטויים ומונחים מרכזיים. עיצוב מפואר: כותרות רש\"י מודגשות, נייר איכותי נטול חומצה וכריכת ספריה מפוארת ועמידה מבטיחים שימוש ארוך טווח וחוויה אסתטית. הסט המלא, המונה 73 כרכים בגודל גדול, מהווה ספריית יסוד בכל ב",
@@ -104687,7 +104690,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:42:39.672559",
+    "last_updated": "2026-12-25T05:00:28.318407",
     "source_category_ids": [
       1913,
       1973,
@@ -104723,7 +104726,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:37.681446",
+    "last_updated": "2026-12-25T05:01:32.582149",
     "source_category_ids": [
       1924
     ],
@@ -106439,7 +106442,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A2%D7%A8%D7%99-%D7%94%D7%A9%D7%91%D7%AA-%D7%9E%D7%9B%D7%A9%D7%99%D7%A8%D7%99%D7%9D-%D7%97%D7%A9%D7%9E%D7%9C%D7%99%D7%99%D7%9D-%D7%95%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99%D7%99%D7%9D/",
-    "product_id": "",
+    "product_id": "50447",
     "sku": "N767489",
     "name": "שערי השבת – מכשירים חשמליים ודיגיטליים בשבת",
     "original_price": 55.0,
@@ -106464,7 +106467,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:45:07.373077",
+    "last_updated": "2026-12-25T05:00:39.531475",
     "source_category_ids": [
       2200
     ],
@@ -108517,7 +108520,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:34.462737",
+    "last_updated": "2026-12-25T05:00:04.129012",
     "source_category_ids": [
       1912
     ],
@@ -109285,7 +109288,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:35.044088",
+    "last_updated": "2026-12-25T05:01:30.725769",
     "source_category_ids": [
       1924
     ],
@@ -109353,7 +109356,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:33.193192",
+    "last_updated": "2026-12-25T04:59:55.213946",
     "source_category_ids": [
       1966
     ],
@@ -110005,7 +110008,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:50.689612",
+    "last_updated": "2026-12-25T05:02:54.555473",
     "source_category_ids": [
       1924
     ],
@@ -111520,7 +111523,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:12.457050",
+    "last_updated": "2026-12-25T05:01:10.137567",
     "source_category_ids": [
       2161
     ],
@@ -111695,7 +111698,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:43.922912",
+    "last_updated": "2026-12-25T05:00:41.167311",
     "source_category_ids": [
       2200
     ],
@@ -111898,7 +111901,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:19.696002",
+    "last_updated": "2026-12-25T04:58:09.828352",
     "source_category_ids": [
       1995
     ],
@@ -112682,8 +112685,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/09/D7A9D7A2D7A8D799-D7A7D793D795D7A9D794-D794D79ED791D795D790D7A8.png"
     ],
-    "category": "ספרי קבלה",
-    "parent_category": "ספרי קבלה",
+    "category": "ספרי מהרח\"ו",
+    "parent_category": "ספרי מהרח\"ו",
     "child_category": "",
     "categories": [
       "ספרי מהרח\"ו",
@@ -112696,7 +112699,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:53:15.208522",
+    "last_updated": "2026-12-25T05:00:43.218015",
     "source_category_ids": [
       1986,
       1940,
@@ -113121,7 +113124,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:10.974176",
+    "last_updated": "2026-12-25T05:02:05.590732",
     "source_category_ids": [
       2260
     ],
@@ -113193,7 +113196,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:12.535267",
+    "last_updated": "2026-12-25T05:02:07.706661",
     "source_category_ids": [
       2260
     ],
@@ -113367,7 +113370,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:20.021274",
+    "last_updated": "2026-12-25T04:58:10.194993",
     "source_category_ids": [
       1944
     ],
@@ -113951,7 +113954,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:54:48.944365",
+    "last_updated": "2026-12-25T05:00:53.180020",
     "source_category_ids": [
       2000
     ],
@@ -115040,7 +115043,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T22:56:28.174771",
+    "last_updated": "2026-12-25T05:00:36.209203",
     "source_category_ids": [
       1913
     ],
@@ -116110,7 +116113,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:38.852866",
+    "last_updated": "2026-12-25T05:00:22.394760",
     "source_category_ids": [
       1913
     ],
@@ -117589,7 +117592,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:46.731172",
+    "last_updated": "2026-12-25T05:01:41.175364",
     "source_category_ids": [
       2260
     ],
@@ -118082,7 +118085,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A2%D7%A8%D7%99-%D7%AA%D7%A9%D7%95%D7%91%D7%94-%D7%9C%D7%A8%D7%91%D7%A0%D7%95-%D7%99%D7%95%D7%A0%D7%94-%D7%90%D7%95%D7%A8%D7%97%D7%95%D7%AA-%D7%99%D7%95%D7%A9%D7%A8/",
-    "product_id": "",
+    "product_id": "50063",
     "sku": "N3501786",
     "name": "שערי תשובה לרבנו יונה / אורחות יושר",
     "original_price": 74.0,
@@ -118108,7 +118111,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:00:17.898393",
+    "last_updated": "2026-12-25T05:00:47.719741",
     "source_category_ids": [
       1933,
       1940
@@ -118281,7 +118284,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:23.774768",
+    "last_updated": "2026-12-25T05:01:22.352224",
     "source_category_ids": [
       1924
     ],
@@ -119777,7 +119780,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:04.218006",
+    "last_updated": "2026-12-25T05:02:00.063128",
     "source_category_ids": [
       2260
     ],
@@ -119845,7 +119848,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:20.859623",
+    "last_updated": "2026-12-25T05:01:18.340155",
     "source_category_ids": [
       1924
     ],
@@ -120048,12 +120051,12 @@
       "תהילים מעוצבים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:00.215048",
+    "last_updated": "2026-12-25T05:01:57.034287",
     "source_category_ids": [
       2260
     ],
@@ -120896,7 +120899,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:10:08.188850",
+    "last_updated": "2026-12-25T04:56:50.298161",
     "source_category_ids": [
       1945
     ],
@@ -124384,7 +124387,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:51.367604",
+    "last_updated": "2026-12-25T05:02:55.694784",
     "source_category_ids": [
       1924
     ],
@@ -124557,7 +124560,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:52.245537",
+    "last_updated": "2026-12-25T05:02:55.754315",
     "source_category_ids": [
       1924
     ],
@@ -124733,7 +124736,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:24.671288",
+    "last_updated": "2026-12-25T04:59:16.700821",
     "source_category_ids": [
       1924
     ],
@@ -124874,7 +124877,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:33.301055",
+    "last_updated": "2026-12-25T05:02:35.913273",
     "source_category_ids": [
       1924
     ],
@@ -125571,7 +125574,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:22.486850",
+    "last_updated": "2026-12-25T05:01:20.588722",
     "source_category_ids": [
       1924
     ],
@@ -125676,7 +125679,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:32.802643",
+    "last_updated": "2026-12-25T04:58:24.148567",
     "source_category_ids": [
       2260
     ],
@@ -126319,7 +126322,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:32.447594",
+    "last_updated": "2026-12-25T04:59:26.256549",
     "source_category_ids": [
       1949
     ],
@@ -126765,7 +126768,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:33.106921",
+    "last_updated": "2026-12-25T04:58:24.330009",
     "source_category_ids": [
       1995
     ],
@@ -128990,7 +128993,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:36.352056",
+    "last_updated": "2026-12-25T04:58:28.162295",
     "source_category_ids": [
       1995
     ],
@@ -129788,7 +129791,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:35.776398",
+    "last_updated": "2026-12-25T04:59:30.216322",
     "source_category_ids": [
       1923
     ],
@@ -131214,7 +131217,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:25.784311",
+    "last_updated": "2026-12-25T05:01:23.905197",
     "source_category_ids": [
       1924
     ],
@@ -131378,12 +131381,12 @@
       "תהילים מעוצבים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:44.544833",
+    "last_updated": "2026-12-25T05:01:41.115762",
     "source_category_ids": [
       2260
     ],
@@ -131588,7 +131591,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:22:21.302405",
+    "last_updated": "2026-12-25T05:00:37.618206",
     "source_category_ids": [
       1934
     ],
@@ -132202,7 +132205,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:33.764930",
+    "last_updated": "2026-12-25T05:02:36.341480",
     "source_category_ids": [
       1924
     ],
@@ -133158,7 +133161,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:35.363190",
+    "last_updated": "2026-12-25T05:00:07.066221",
     "source_category_ids": [
       1987
     ],
@@ -133997,7 +134000,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:45.676516",
+    "last_updated": "2026-12-25T04:59:34.790637",
     "source_category_ids": [
       1907
     ],
@@ -134782,7 +134785,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:36.726713",
+    "last_updated": "2026-12-25T04:59:30.867683",
     "source_category_ids": [
       1965
     ],
@@ -137080,7 +137083,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:25:36.711387",
+    "last_updated": "2026-12-25T05:00:54.970671",
     "source_category_ids": [
       1957,
       1986,
@@ -137393,7 +137396,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:38.436106",
+    "last_updated": "2026-12-25T05:00:17.594279",
     "source_category_ids": [
       1913
     ],
@@ -137496,7 +137499,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:21.422358",
+    "last_updated": "2026-12-25T05:01:18.400178",
     "source_category_ids": [
       1924
     ],
@@ -141180,7 +141183,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:33.269731",
+    "last_updated": "2026-12-25T04:59:54.877290",
     "source_category_ids": [
       1988,
       1990
@@ -142122,7 +142125,7 @@
   },
   {
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A1-%D7%AA%D7%9C%D7%9E%D7%95%D7%93-%D7%91%D7%91%D7%9C%D7%99-%D7%94%D7%9E%D7%90%D7%95%D7%A8-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%AA-%D7%95%D7%94%D7%92%D7%99%D7%AA-%D7%9B%D7%99%D7%A1-20-%D7%9B/",
-    "product_id": "",
+    "product_id": "43274",
     "sku": "70003",
     "name": "ש\"ס תלמוד בבלי המאור מהדורת והגית (כיס) 20 כרכים",
     "original_price": 163.0,
@@ -142148,7 +142151,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:33:03.135577",
+    "last_updated": "2026-12-25T05:00:14.121709",
     "source_category_ids": [
       1913
     ],
@@ -146547,7 +146550,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:08.838394",
+    "last_updated": "2026-12-25T05:02:05.371363",
     "source_category_ids": [
       2260
     ],
@@ -147066,7 +147069,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:39:11.450908",
+    "last_updated": "2026-12-25T05:00:45.319899",
     "source_category_ids": [],
     "source_product_id": 44161,
     "source_catalog_missing": false
@@ -147371,7 +147374,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:49.308156",
+    "last_updated": "2026-12-25T04:58:43.773994",
     "source_category_ids": [
       2225
     ],
@@ -147682,7 +147685,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:23.410808",
+    "last_updated": "2026-12-25T05:02:25.502701",
     "source_category_ids": [
       2260
     ],
@@ -148204,7 +148207,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:58.875236",
+    "last_updated": "2026-12-25T05:01:56.552403",
     "source_category_ids": [
       2260
     ],
@@ -148344,7 +148347,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:29.919295",
+    "last_updated": "2026-12-25T05:02:32.001938",
     "source_category_ids": [
       2260
     ],
@@ -150576,7 +150579,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:28.138479",
+    "last_updated": "2026-12-25T04:58:18.943868",
     "source_category_ids": [
       2053
     ],
@@ -152119,7 +152122,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:37.072973",
+    "last_updated": "2026-12-25T04:58:28.840322",
     "source_category_ids": [
       1945
     ],
@@ -152741,7 +152744,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:49.308156",
+    "last_updated": "2026-12-25T04:58:43.773994",
     "source_category_ids": [
       2225
     ],
@@ -152775,7 +152778,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:36.355135",
+    "last_updated": "2026-12-25T05:00:13.647162",
     "source_category_ids": [
       1913
     ],
@@ -153511,7 +153514,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:34.513417",
+    "last_updated": "2026-12-25T05:02:37.498537",
     "source_category_ids": [
       1924
     ],
@@ -154149,7 +154152,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:27.873000",
+    "last_updated": "2026-12-25T05:02:27.655920",
     "source_category_ids": [
       2260
     ],
@@ -155027,7 +155030,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:37.444208",
+    "last_updated": "2026-12-25T04:58:29.202466",
     "source_category_ids": [
       2023
     ],
@@ -156145,7 +156148,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:53.300655",
+    "last_updated": "2026-12-25T04:58:47.813481",
     "source_category_ids": [
       1945
     ],
@@ -156353,7 +156356,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:27.546090",
+    "last_updated": "2026-12-25T04:58:18.070758",
     "source_category_ids": [
       1907
     ],
@@ -156834,7 +156837,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:30.616568",
+    "last_updated": "2026-12-25T05:01:28.747969",
     "source_category_ids": [
       1924
     ],
@@ -157664,7 +157667,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:10.340235",
+    "last_updated": "2026-12-25T04:57:59.752618",
     "source_category_ids": [
       2051
     ],
@@ -158148,7 +158151,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:53:16.518538",
+    "last_updated": "2026-12-25T05:00:36.416571",
     "source_category_ids": [
       1934
     ],
@@ -158287,7 +158290,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:53:29.266386",
+    "last_updated": "2026-12-25T05:00:04.859034",
     "source_category_ids": [
       1934
     ],
@@ -158936,11 +158939,11 @@
     ],
     "tags": [],
     "in_stock": true,
-    "stock_text": "19 במלאי",
+    "stock_text": "17 במלאי",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T23:54:16.631287",
+    "last_updated": "2026-12-25T05:00:12.723365",
     "source_category_ids": [
       2147,
       1913
@@ -159183,7 +159186,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:01.405725",
+    "last_updated": "2026-12-25T04:58:52.209727",
     "source_category_ids": [
       1995
     ],
@@ -160136,7 +160139,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:05.196862",
+    "last_updated": "2026-12-25T05:01:01.087072",
     "source_category_ids": [
       1919
     ],
@@ -160205,7 +160208,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:01.725374",
+    "last_updated": "2026-12-25T05:01:58.480729",
     "source_category_ids": [
       2260
     ],
@@ -161149,7 +161152,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:04.153205",
+    "last_updated": "2026-12-25T05:00:59.518625",
     "source_category_ids": [
       1987
     ],
@@ -161183,7 +161186,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:53.300655",
+    "last_updated": "2026-12-25T04:58:47.813481",
     "source_category_ids": [
       1945
     ],
@@ -161935,7 +161938,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:21.690955",
+    "last_updated": "2026-12-25T05:02:23.857478",
     "source_category_ids": [
       2260
     ],
@@ -163013,7 +163016,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:02.169316",
+    "last_updated": "2026-12-25T04:58:52.178539",
     "source_category_ids": [
       2023
     ],
@@ -163354,7 +163357,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:52.687365",
+    "last_updated": "2026-12-25T05:02:56.021118",
     "source_category_ids": [
       1924
     ],
@@ -163457,7 +163460,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:28.922828",
+    "last_updated": "2026-12-25T04:59:21.518903",
     "source_category_ids": [
       1995,
       1945
@@ -164803,7 +164806,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:14.395227",
+    "last_updated": "2026-12-25T04:59:06.427527",
     "source_category_ids": [
       2092
     ],
@@ -165222,7 +165225,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:10:53.546566",
+    "last_updated": "2026-12-25T05:02:39.085408",
     "source_category_ids": [
       2260
     ],
@@ -168185,7 +168188,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:19.466429",
+    "last_updated": "2026-12-25T05:01:16.017707",
     "source_category_ids": [
       1924
     ],
@@ -169478,11 +169481,11 @@
     ],
     "tags": [],
     "in_stock": true,
-    "stock_text": "14 במלאי",
+    "stock_text": "2 במלאי",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:07:29.386483",
+    "last_updated": "2026-12-25T05:00:28.381570",
     "source_category_ids": [
       1913
     ],
@@ -170670,12 +170673,12 @@
       "תהילים מעוצבים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:44.142226",
+    "last_updated": "2026-12-25T05:01:39.435774",
     "source_category_ids": [
       2260
     ],
@@ -171374,7 +171377,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:32.259610",
+    "last_updated": "2026-12-25T04:59:25.910783",
     "source_category_ids": [
       1907
     ],
@@ -172386,7 +172389,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:02.024504",
+    "last_updated": "2026-12-25T05:00:57.270678",
     "source_category_ids": [
       1986,
       1934
@@ -173144,7 +173147,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:11:48.656382",
+    "last_updated": "2026-12-25T05:00:13.798126",
     "source_category_ids": [
       1913
     ],
@@ -173526,12 +173529,12 @@
       "תהילים מעוצבים"
     ],
     "tags": [],
-    "in_stock": false,
-    "stock_text": "המלאי אזל",
+    "in_stock": true,
+    "stock_text": "",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:28.333395",
+    "last_updated": "2026-12-25T05:02:31.792518",
     "source_category_ids": [
       2260
     ],
@@ -179151,7 +179154,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:19:24.993719",
+    "last_updated": "2026-12-25T05:00:22.106054",
     "source_category_ids": [
       1913
     ],
@@ -179468,7 +179471,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:14.395227",
+    "last_updated": "2026-12-25T04:59:06.427527",
     "source_category_ids": [
       2092
     ],
@@ -180808,7 +180811,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:13.432696",
+    "last_updated": "2026-12-25T05:01:11.916070",
     "source_category_ids": [
       1924
     ],
@@ -181409,7 +181412,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:05.688442",
+    "last_updated": "2026-12-25T05:01:01.352405",
     "source_category_ids": [
       1955
     ],
@@ -184189,8 +184192,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_ba62bc96ec33490f91b1fa6f346913c5mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_878275cd39094907ba6d73f0d2380f16mv2.png"
     ],
-    "category": "מבצעים לוהטים",
-    "parent_category": "מבצעים לוהטים",
+    "category": "ש\"ס תלמוד בבלי",
+    "parent_category": "ש\"ס תלמוד בבלי",
     "child_category": "",
     "categories": [
       "מבצעים לוהטים",
@@ -184202,7 +184205,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:26:18.154542",
+    "last_updated": "2026-12-25T05:00:23.968347",
     "source_category_ids": [
       2147,
       1913
@@ -184340,7 +184343,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:33.546699",
+    "last_updated": "2026-12-25T05:01:30.787703",
     "source_category_ids": [
       1924
     ],
@@ -184797,7 +184800,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:48.402119",
+    "last_updated": "2026-12-25T05:02:51.842154",
     "source_category_ids": [
       2260
     ],
@@ -185005,7 +185008,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:23.397010",
+    "last_updated": "2026-12-25T05:01:20.649565",
     "source_category_ids": [
       1924
     ],
@@ -185187,7 +185190,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:29.427655",
+    "last_updated": "2026-12-25T05:02:32.139108",
     "source_category_ids": [
       2260
     ],
@@ -186627,7 +186630,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:43.486987",
+    "last_updated": "2026-12-25T05:00:38.010264",
     "source_category_ids": [],
     "source_product_id": 50459,
     "source_catalog_missing": false
@@ -187390,7 +187393,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:30:16.312614",
+    "last_updated": "2026-12-25T05:00:05.585484",
     "source_category_ids": [
       1983
     ],
@@ -187805,7 +187808,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:27.984335",
+    "last_updated": "2026-12-25T05:01:24.657416",
     "source_category_ids": [
       1924
     ],
@@ -190587,7 +190590,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:34:34.296680",
+    "last_updated": "2026-12-25T04:59:53.790256",
     "source_category_ids": [
       2005
     ],
@@ -193073,7 +193076,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:38:11.738298",
+    "last_updated": "2026-12-25T04:59:53.081407",
     "source_category_ids": [],
     "source_product_id": 42791,
     "source_catalog_missing": false
@@ -193954,10 +193957,10 @@
     "product_id": "40949",
     "sku": "112900",
     "name": "ש\"ס תלמוד בבלי תלמודו בידו כריכה רכה (20 כרכים) / עוז והדר",
-    "original_price": 379.0,
-    "regular_price": 409.0,
-    "price": 436,
-    "regular_our_price": 471,
+    "original_price": 380.0,
+    "regular_price": 420.0,
+    "price": 437,
+    "regular_our_price": 483,
     "description": "סט ש\"ס תלמוד בבלי שלם מבית עוז והדר, במהדורת \"תלמודו בידו\". הסט מחולק ל-20 חוברות דקות בכריכה רכה, אידיאלי ללימוד בדרכים.",
     "full_description": "תיאור כל הש\"ס איתך בכל מקום: סט 'תלמודו בידו' בכריכה רכה רוצים לסיים את הש\"ס ולא מוותרים על אף רגע פנוי? הסט השלם של ש\"ס תלמוד בבלי – תלמודו בידו מבית עוז והדר הוא הפתרון המושלם עבורכם. כל התלמוד הבבלי מחולק ל-20 חוברות דקות ונוחות בכריכה רכה. למה הסט הזה הוא חובה לכל לומד? ניידות מושלמת: החוברות הדקות נכנסות בקלות לכל תיק, ומאפשרות לכם לקחת את הגמרא איתכם לעבודה, לנסיעות, או לכל מקום אחר. לימוד רציף: עם סט שלם זמין, תוכלו לנצל כל המתנה בתור או נסיעה באוטובוס כדי להתקדם בלימוד הדף היומי או המסכת האישית שלכם. איכות ללא פשרות: למרות הפורמט הקומפקטי, החוברות כוללות את כל המעלות של ש\"ס עוז והדר – טקסט מוגה, אותיות ברורות ועימוד מאיר עיניים. חלוקה חכמה: 20 החוברות מחלקות את הש\"ס בצורה הגיונית ונוחה, המקלה על המעקב וההתקדמות. הפכו את הלימוד לחלק בלתי נפרד משגרת יומכם. רכשו עכשיו את הסט השלם של 'תלמודו בידו'!",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_76ffc012cf73412b83566f7f6f2d3107mv2-600x600.png",
@@ -193978,7 +193981,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:39:25.365647",
+    "last_updated": "2026-12-25T05:00:30.419860",
     "source_category_ids": [
       1913
     ],
@@ -195043,8 +195046,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-06-at-15.32.53.jpeg"
     ],
-    "category": "ספרי האר\"י",
-    "parent_category": "ספרי האר\"י",
+    "category": "ספרי קבלה",
+    "parent_category": "ספרי קבלה",
     "child_category": "",
     "categories": [
       "ספרי האר\"י",
@@ -195057,7 +195060,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:40:50.867248",
+    "last_updated": "2026-12-25T05:00:54.765486",
     "source_category_ids": [
       1957,
       1986,
@@ -195161,7 +195164,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:40:58.493388",
+    "last_updated": "2026-12-25T04:59:51.020367",
     "source_category_ids": [],
     "source_product_id": 45784,
     "source_catalog_missing": false
@@ -195193,7 +195196,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:11:33.106921",
+    "last_updated": "2026-12-25T04:58:24.330009",
     "source_category_ids": [
       1995
     ],
@@ -195396,7 +195399,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:33.152844",
+    "last_updated": "2026-12-25T05:01:28.809971",
     "source_category_ids": [
       1924
     ],
@@ -197056,11 +197059,11 @@
     ],
     "tags": [],
     "in_stock": true,
-    "stock_text": "1 במלאי",
+    "stock_text": "7 במלאי",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T23:17:57.390814",
+    "last_updated": "2026-12-25T05:00:31.761868",
     "source_category_ids": [
       2147,
       1913
@@ -197265,7 +197268,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:19.854912",
+    "last_updated": "2026-12-25T05:01:18.128081",
     "source_category_ids": [
       1924
     ],
@@ -197507,7 +197510,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:32.447594",
+    "last_updated": "2026-12-25T04:59:26.256549",
     "source_category_ids": [
       1949
     ],
@@ -197850,7 +197853,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:10:07.854303",
+    "last_updated": "2026-12-25T04:56:50.643663",
     "source_category_ids": [
       1923
     ],
@@ -198026,7 +198029,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:28.571244",
+    "last_updated": "2026-12-25T05:01:26.731250",
     "source_category_ids": [
       1924
     ],
@@ -198204,7 +198207,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:22.431307",
+    "last_updated": "2026-12-25T05:02:23.645416",
     "source_category_ids": [
       2260
     ],
@@ -198340,7 +198343,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:44.597886",
+    "last_updated": "2026-12-25T05:00:47.881208",
     "source_category_ids": [
       1940
     ],
@@ -198545,7 +198548,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:14.953989",
+    "last_updated": "2026-12-25T05:01:13.788395",
     "source_category_ids": [
       1924
     ],
@@ -198579,7 +198582,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:46.919516",
+    "last_updated": "2026-12-25T05:01:41.406217",
     "source_category_ids": [
       2260
     ],
@@ -198898,7 +198901,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:46:09.951604",
+    "last_updated": "2026-12-25T05:00:48.563177",
     "source_category_ids": [
       1940
     ],
@@ -199521,7 +199524,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:35.776398",
+    "last_updated": "2026-12-25T04:59:30.216322",
     "source_category_ids": [
       1923
     ],
@@ -199841,7 +199844,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:58.546657",
+    "last_updated": "2026-12-25T05:01:54.668534",
     "source_category_ids": [
       2013,
       1924
@@ -200494,8 +200497,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ba609e_dbdaa204784c492a92b4b7c76bf8d65fmv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_aa192a2d82124de9bfc5efdd1939a6ecmv2.png"
     ],
-    "category": "מבצעים לוהטים",
-    "parent_category": "מבצעים לוהטים",
+    "category": "ש\"ס תלמוד בבלי",
+    "parent_category": "ש\"ס תלמוד בבלי",
     "child_category": "",
     "categories": [
       "ש\"ס תלמוד בבלי"
@@ -200506,7 +200509,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:48:04.406322",
+    "last_updated": "2026-12-25T05:00:30.092198",
     "source_category_ids": [
       1913
     ],
@@ -200959,7 +200962,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:14.431784",
+    "last_updated": "2026-12-25T05:01:12.300734",
     "source_category_ids": [
       1924
     ],
@@ -202867,7 +202870,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:51:06.433003",
+    "last_updated": "2026-12-25T05:00:44.606149",
     "source_category_ids": [
       1968
     ],
@@ -203252,7 +203255,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:51:34.435128",
+    "last_updated": "2026-12-25T05:00:34.806237",
     "source_category_ids": [
       1913
     ],
@@ -203979,7 +203982,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:06.115292",
+    "last_updated": "2026-12-25T05:01:02.723730",
     "source_category_ids": [
       1934
     ],
@@ -204432,7 +204435,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-18T00:53:13.080012",
+    "last_updated": "2026-12-25T05:00:34.934133",
     "source_category_ids": [
       1913
     ],
@@ -205119,7 +205122,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T05:03:32.784112",
+    "last_updated": "2026-12-25T05:02:23.966885",
     "source_category_ids": [
       2260
     ],
@@ -206809,7 +206812,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:08.681296",
+    "last_updated": "2026-12-25T05:02:03.493552",
     "source_category_ids": [
       2260
     ],
@@ -207788,7 +207791,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:12:14.976926",
+    "last_updated": "2026-12-25T04:59:06.077187",
     "source_category_ids": [
       1924
     ],
@@ -208025,7 +208028,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:47.600759",
+    "last_updated": "2026-12-25T05:02:49.528514",
     "source_category_ids": [
       2260
     ],
@@ -209204,7 +209207,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T21:10:49.022482",
+    "last_updated": "2026-12-25T04:57:36.656588",
     "source_category_ids": [
       1945
     ],
@@ -235220,7 +235223,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:05.873559",
+    "last_updated": "2026-12-25T04:59:57.088964",
     "source_category_ids": [
       1934
     ],
@@ -235252,7 +235255,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:06.000993",
+    "last_updated": "2026-12-25T04:59:58.977538",
     "source_category_ids": [],
     "source_product_id": 102336,
     "source_catalog_missing": false
@@ -235282,7 +235285,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:46.844319",
+    "last_updated": "2026-12-25T04:59:59.240793",
     "source_category_ids": [],
     "source_product_id": 102340,
     "source_catalog_missing": false
@@ -235312,7 +235315,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:06.146382",
+    "last_updated": "2026-12-25T05:00:01.767148",
     "source_category_ids": [],
     "source_product_id": 102338,
     "source_catalog_missing": false
@@ -235321,11 +235324,11 @@
     "url": "https://www.seferkodesh.co.il/product-page/%D7%A9%D7%A1-%D7%AA%D7%9C%D7%9E%D7%95%D7%93-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99-%D7%A9%D7%95%D7%98%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F-%D7%91%D7%99%D7%A0%D7%95%D7%A0%D7%99-51-%D7%9B%D7%A8/",
     "product_id": "72636",
     "sku": "AR-DHYSHAS",
-    "name": "ש\"ס תלמוד ירושלמי שוטנשטיין בינוני 51 כרכים – כולל משלוח",
-    "original_price": 4040.0,
-    "regular_price": 4500.0,
-    "price": 4646,
-    "regular_our_price": 5175,
+    "name": "ש\"ס תלמוד ירושלמי שוטנשטיין בינוני 51 כרכים",
+    "original_price": 4470.0,
+    "regular_price": 4600.0,
+    "price": 5141,
+    "regular_our_price": 5290,
     "description": "",
     "full_description": "תיאור הסט כעת הושלם! במשך חמישה דורות של תקופת התלמוד, פרחו בגליל אשר בארץ ישראל חכמים וגאונים אשר כמו חבריהם בבבל, פלפלו דנו והתנצחו בביאור דברי התנאים במשניות, לימודם זה הועלה על הכתב ונאסף בכרכי התלמוד הירושלמי. בתקופה זו חוו חכמי ישראל רדיפות ופוגרומים רבים מצד הרומיים דבר שהקשה רבות על הפצת התורה דאז, אך למרות הכל ובמסירות נפש, להבת התורה המשיכה ובערה בעוז. כל זאת, עד שבשנת שלש מאות חמישים שנה לספירה, למרבה הצער, עלה בידיהם של הרומיים האנטישמים להחריב באכזריות את ישיבות ארץ הקודש וקול התורה נדם. בשונה ממצבם של חכמי התלמוד הבבלי שיכלו להרחיב ולבאר דבריהם במשך כמאה וחמישים שנה נוספים, המצב והתנאים שהיו לחכמי ישראל בתקופה זו לא איפשרו להם לבאר את תלמודם ולכן התלמוד ירושלמי נשאר חתום במשך דורות, כשרק תלמידי חכמים מיוחדים הצליחו להגיע לנבכי הבנת התלמוד. כיום, הודות למאמציהם הרבים של צוות תלמידי חכמים מופלגים שהפיקו כבר את הפירוש הנפלא על הש”ס בבלי במהדורת שוטנשטין, הוסר הלוט מעל התלמוד הירושלמי וכעת כל אחד יכול לצלול בים התלמוד הירושלמי כאשר הפירוש הנדיר פותח צוהר נפלא להבנת דברי חכמי תלמוד ארץ ישראל בהבנה טובה ובהירה. פרויקט זה התקבל ואף אושר בהתלהבות ע”י מנהיגי התורה שבארץ ישראל ובאמריקה, טעמו וראו כי טוב ה’.",
     "image": "https://www.seferkodesh.co.il/wp-content/uploads/2026/05/Yerushalmi-Hebrew_Daf-Yomi_sweep-scaled.jpg-600x393.webp",
@@ -235347,7 +235350,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:22:06.731060",
+    "last_updated": "2026-12-25T05:00:32.493980",
     "source_category_ids": [
       2265,
       1919
@@ -235382,7 +235385,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:38.436871",
+    "last_updated": "2026-12-25T05:01:35.402286",
     "source_category_ids": [
       1924
     ],
@@ -235416,7 +235419,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:41.835864",
+    "last_updated": "2026-12-25T05:01:37.436401",
     "source_category_ids": [
       1924
     ],
@@ -235450,7 +235453,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:31.879038",
+    "last_updated": "2026-12-25T05:02:33.892229",
     "source_category_ids": [
       1924
     ],
@@ -235484,7 +235487,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:41.511673",
+    "last_updated": "2026-12-25T05:02:44.688382",
     "source_category_ids": [
       1924
     ],
@@ -235518,7 +235521,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:45.548758",
+    "last_updated": "2026-12-25T05:02:46.883841",
     "source_category_ids": [
       1924
     ],
@@ -282317,7 +282320,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T15:04:28.327576",
+    "last_updated": "2026-12-25T05:01:01.449905",
     "source_category_ids": [
       1934
     ],
@@ -286567,7 +286570,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:47.096717",
+    "last_updated": "2026-12-25T05:00:00.924186",
     "source_category_ids": [],
     "source_product_id": 102344,
     "source_catalog_missing": false
@@ -286599,7 +286602,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T13:33:47.647258",
+    "last_updated": "2026-12-25T05:00:03.444397",
     "source_category_ids": [
       1912
     ],
@@ -286633,7 +286636,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:03.420534",
+    "last_updated": "2026-12-25T05:00:59.309443",
     "source_category_ids": [
       1934
     ],
@@ -286667,7 +286670,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:40.549441",
+    "last_updated": "2026-12-25T05:01:37.286949",
     "source_category_ids": [
       1924
     ],
@@ -286701,7 +286704,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:30.294695",
+    "last_updated": "2026-12-25T05:02:33.612430",
     "source_category_ids": [
       1924
     ],
@@ -286735,7 +286738,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:31.395153",
+    "last_updated": "2026-12-25T05:02:34.026707",
     "source_category_ids": [
       1924
     ],
@@ -286769,7 +286772,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:39.144624",
+    "last_updated": "2026-12-25T05:02:41.930291",
     "source_category_ids": [
       1924
     ],
@@ -286803,7 +286806,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:41.083878",
+    "last_updated": "2026-12-25T05:02:43.591078",
     "source_category_ids": [
       1924
     ],
@@ -286837,7 +286840,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:43.596792",
+    "last_updated": "2026-12-25T05:02:46.677674",
     "source_category_ids": [
       1924
     ],
@@ -290110,7 +290113,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:30.878968",
+    "last_updated": "2026-12-25T04:59:53.165322",
     "source_category_ids": [
       1988,
       1990
@@ -290145,7 +290148,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-17T05:00:28.020571",
+    "last_updated": "2026-12-25T05:00:03.107515",
     "source_category_ids": [
       1912
     ],
@@ -290180,7 +290183,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:39.462850",
+    "last_updated": "2026-12-25T05:02:43.102524",
     "source_category_ids": [
       2230,
       1924
@@ -320566,7 +320569,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:42.236844",
+    "last_updated": "2026-12-25T05:01:37.514553",
     "source_category_ids": [
       1924
     ],
@@ -320600,7 +320603,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:46.428907",
+    "last_updated": "2026-12-25T05:02:47.194088",
     "source_category_ids": [
       1924
     ],
@@ -321989,7 +321992,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:07:53.753353",
+    "last_updated": "2026-12-25T05:00:53.726623",
     "source_category_ids": [
       1957
     ],
@@ -342115,7 +342118,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:20.616375",
+    "last_updated": "2026-12-25T04:59:59.296305",
     "source_category_ids": [],
     "source_product_id": 102342,
     "source_catalog_missing": false
@@ -342147,7 +342150,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-09T14:12:20.757207",
+    "last_updated": "2026-12-25T05:00:02.493937",
     "source_category_ids": [
       1912
     ],
@@ -342181,7 +342184,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:42.337983",
+    "last_updated": "2026-12-25T05:02:44.894252",
     "source_category_ids": [
       1924
     ],
@@ -343076,7 +343079,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:31:39.978116",
+    "last_updated": "2026-12-25T05:01:35.789956",
     "source_category_ids": [
       1924
     ],
@@ -343110,7 +343113,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:40.395872",
+    "last_updated": "2026-12-25T05:02:43.309287",
     "source_category_ids": [
       1924
     ],
@@ -343144,7 +343147,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:32:42.911463",
+    "last_updated": "2026-12-25T05:02:45.244756",
     "source_category_ids": [
       1924
     ],
@@ -356917,7 +356920,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:33.343223",
+    "last_updated": "2026-12-25T05:00:01.708315",
     "source_category_ids": [],
     "source_product_id": 102346,
     "source_catalog_missing": false
@@ -357441,7 +357444,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-10T22:14:45.684140",
+    "last_updated": "2026-12-25T05:00:53.389994",
     "source_category_ids": [
       1934
     ],
