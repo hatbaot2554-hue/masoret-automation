@@ -2923,7 +2923,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:47.263118",
+    "last_updated": "2027-01-02T01:13:44.430677",
     "source_category_ids": [
       1945
     ],
@@ -3747,7 +3747,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:09.761376",
+    "last_updated": "2027-01-02T01:15:12.110271",
     "source_category_ids": [
       2197
     ],
@@ -4094,7 +4094,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:31:07.292017",
+    "last_updated": "2027-01-02T01:12:13.088221",
     "source_category_ids": [
       1945
     ],
@@ -4367,7 +4367,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:31:07.577158",
+    "last_updated": "2027-01-02T01:12:12.978108",
     "source_category_ids": [
       1923
     ],
@@ -4857,7 +4857,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:56:02.471152",
+    "last_updated": "2027-01-02T01:16:03.098748",
     "source_category_ids": [
       1958,
       1944
@@ -4892,7 +4892,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:25.132489",
+    "last_updated": "2027-01-02T01:16:42.718444",
     "source_category_ids": [
       1992
     ],
@@ -5168,7 +5168,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:18.642770",
+    "last_updated": "2027-01-02T01:15:20.781232",
     "source_category_ids": [
       1923
     ],
@@ -5338,7 +5338,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:50.881853",
+    "last_updated": "2027-01-02T01:15:51.279621",
     "source_category_ids": [
       1923,
       1934
@@ -5444,7 +5444,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:20.641471",
+    "last_updated": "2027-01-02T01:14:18.327435",
     "source_category_ids": [
       2074
     ],
@@ -5513,7 +5513,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:37.802369",
+    "last_updated": "2027-01-02T01:13:36.129623",
     "source_category_ids": [
       2053
     ],
@@ -6366,7 +6366,7 @@
         "לבן"
       ]
     },
-    "last_updated": "2026-12-24T00:08:49.438960",
+    "last_updated": "2027-01-02T01:17:06.045424",
     "source_category_ids": [
       2021
     ],
@@ -7334,7 +7334,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:40.814234",
+    "last_updated": "2027-01-02T01:14:35.734290",
     "source_category_ids": [
       2208
     ],
@@ -7404,7 +7404,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:19.982774",
+    "last_updated": "2027-01-02T01:17:28.047413",
     "source_category_ids": [
       1934
     ],
@@ -7610,7 +7610,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:33.409607",
+    "last_updated": "2027-01-02T01:17:38.368242",
     "source_category_ids": [
       1933,
       1987
@@ -7955,7 +7955,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:01.271261",
+    "last_updated": "2027-01-02T01:15:03.360728",
     "source_category_ids": [
       1923
     ],
@@ -8127,7 +8127,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:14.039606",
+    "last_updated": "2027-01-02T01:15:16.687491",
     "source_category_ids": [
       1923
     ],
@@ -9609,7 +9609,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:29.157188",
+    "last_updated": "2027-01-02T01:14:25.807411",
     "source_category_ids": [
       1907
     ],
@@ -12209,7 +12209,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:24.980290",
+    "last_updated": "2027-01-02T01:15:26.772951",
     "source_category_ids": [
       1923
     ],
@@ -13136,8 +13136,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_31565be2e59e4f49b46e60b2e517a4femv2.png"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "סידורים",
+    "parent_category": "סידורים",
     "child_category": "",
     "categories": [
       "סידורים",
@@ -13150,7 +13150,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:46.327287",
+    "last_updated": "2027-01-02T01:15:47.964571",
     "source_category_ids": [
       1923,
       1964,
@@ -14127,7 +14127,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:39.049627",
+    "last_updated": "2027-01-02T01:16:55.561585",
     "source_category_ids": [
       2197
     ],
@@ -15451,7 +15451,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:48.312675",
+    "last_updated": "2027-01-02T01:16:08.562076",
     "source_category_ids": [
       1944
     ],
@@ -15486,7 +15486,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:14.996158",
+    "last_updated": "2027-01-02T01:16:33.549389",
     "source_category_ids": [
       1936
     ],
@@ -16213,7 +16213,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:19.181835",
+    "last_updated": "2027-01-02T01:13:18.173912",
     "source_category_ids": [
       2051
     ],
@@ -18786,7 +18786,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:24.693761",
+    "last_updated": "2027-01-02T01:17:30.523516",
     "source_category_ids": [
       1934
     ],
@@ -19645,7 +19645,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:44.932100",
+    "last_updated": "2027-01-02T01:14:39.406613",
     "source_category_ids": [
       1907
     ],
@@ -20187,7 +20187,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:20.641471",
+    "last_updated": "2027-01-02T01:14:18.327435",
     "source_category_ids": [
       2074
     ],
@@ -20709,7 +20709,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:47.569789",
+    "last_updated": "2027-01-02T01:17:02.378122",
     "source_category_ids": [
       2089
     ],
@@ -20919,7 +20919,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:37.595485",
+    "last_updated": "2027-01-02T01:15:39.993056",
     "source_category_ids": [
       1923
     ],
@@ -22820,7 +22820,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:01.989424",
+    "last_updated": "2027-01-02T01:16:21.792164",
     "source_category_ids": [
       1944
     ],
@@ -22994,7 +22994,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:41.356793",
+    "last_updated": "2027-01-02T01:17:44.485996",
     "source_category_ids": [
       1933
     ],
@@ -23029,7 +23029,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:42.951158",
+    "last_updated": "2027-01-02T01:16:58.643267",
     "source_category_ids": [
       2053
     ],
@@ -23446,7 +23446,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:29.851323",
+    "last_updated": "2027-01-02T01:15:32.124262",
     "source_category_ids": [
       1923
     ],
@@ -26250,7 +26250,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:40.469728",
+    "last_updated": "2027-01-02T01:16:55.979375",
     "source_category_ids": [
       2197
     ],
@@ -26457,7 +26457,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:18.826312",
+    "last_updated": "2027-01-02T01:13:19.766967",
     "source_category_ids": [
       1992
     ],
@@ -27461,7 +27461,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:39.325806",
+    "last_updated": "2027-01-02T01:17:43.121339",
     "source_category_ids": [
       1966
     ],
@@ -27875,7 +27875,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:20.353341",
+    "last_updated": "2027-01-02T01:15:22.862404",
     "source_category_ids": [
       1923,
       1945
@@ -28713,7 +28713,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:41.531037",
+    "last_updated": "2027-01-02T01:15:43.305565",
     "source_category_ids": [
       1923
     ],
@@ -29542,7 +29542,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:04.541476",
+    "last_updated": "2027-01-02T01:15:07.515452",
     "source_category_ids": [
       1923
     ],
@@ -29783,7 +29783,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:29.384682",
+    "last_updated": "2027-01-02T01:16:46.704185",
     "source_category_ids": [
       1992
     ],
@@ -31722,7 +31722,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:01.640337",
+    "last_updated": "2027-01-02T01:13:57.010406",
     "source_category_ids": [
       1907
     ],
@@ -32101,7 +32101,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:31:49.760772",
+    "last_updated": "2027-01-02T01:12:52.472860",
     "source_category_ids": [
       2021
     ],
@@ -32589,7 +32589,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:04.969750",
+    "last_updated": "2027-01-02T01:17:14.051307",
     "source_category_ids": [
       2021
     ],
@@ -34786,7 +34786,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:00.717273",
+    "last_updated": "2027-01-02T01:17:08.124092",
     "source_category_ids": [
       2021
     ],
@@ -34923,7 +34923,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:17.152078",
+    "last_updated": "2027-01-02T01:16:34.753081",
     "source_category_ids": [],
     "source_product_id": 43418,
     "source_catalog_missing": false
@@ -34955,7 +34955,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:09.383139",
+    "last_updated": "2027-01-02T01:15:11.622149",
     "source_category_ids": [
       2197
     ],
@@ -35191,7 +35191,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:35.391777",
+    "last_updated": "2027-01-02T01:17:40.036011",
     "source_category_ids": [
       1987
     ],
@@ -36009,7 +36009,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:29.859480",
+    "last_updated": "2027-01-02T01:16:48.401243",
     "source_category_ids": [
       1992
     ],
@@ -36643,7 +36643,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:11.644348",
+    "last_updated": "2027-01-02T01:15:14.601210",
     "source_category_ids": [
       1923
     ],
@@ -36677,7 +36677,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:38.500716",
+    "last_updated": "2027-01-02T01:15:41.556797",
     "source_category_ids": [
       1923
     ],
@@ -36747,7 +36747,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:28.065557",
+    "last_updated": "2027-01-02T01:15:30.345002",
     "source_category_ids": [
       1945
     ],
@@ -37025,7 +37025,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:07.996986",
+    "last_updated": "2027-01-02T01:15:10.253832",
     "source_category_ids": [
       1923
     ],
@@ -37262,7 +37262,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:22.212812",
+    "last_updated": "2027-01-02T01:15:24.661392",
     "source_category_ids": [
       1945
     ],
@@ -37780,7 +37780,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:24.867151",
+    "last_updated": "2027-01-02T01:14:22.565729",
     "source_category_ids": [
       1924
     ],
@@ -39018,7 +39018,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:37.141691",
+    "last_updated": "2027-01-02T01:13:35.792387",
     "source_category_ids": [
       1907
     ],
@@ -40574,7 +40574,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:54.111271",
+    "last_updated": "2027-01-02T01:16:15.077172",
     "source_category_ids": [
       1944
     ],
@@ -41159,7 +41159,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:23.946573",
+    "last_updated": "2027-01-02T01:17:29.988219",
     "source_category_ids": [
       1987,
       1934
@@ -43360,7 +43360,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:05.583551",
+    "last_updated": "2027-01-02T01:14:00.142539",
     "source_category_ids": [
       2023
     ],
@@ -45597,7 +45597,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:18.520931",
+    "last_updated": "2027-01-02T01:15:20.451023",
     "source_category_ids": [
       1945
     ],
@@ -45631,7 +45631,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:08.861963",
+    "last_updated": "2027-01-02T01:16:29.642777",
     "source_category_ids": [
       1944
     ],
@@ -46375,7 +46375,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:53.995876",
+    "last_updated": "2027-01-02T01:14:47.806834",
     "source_category_ids": [
       1995
     ],
@@ -46443,7 +46443,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:13.572167",
+    "last_updated": "2027-01-02T01:15:16.161821",
     "source_category_ids": [
       1923
     ],
@@ -46831,7 +46831,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:41.897262",
+    "last_updated": "2027-01-02T01:15:43.704603",
     "source_category_ids": [
       1923
     ],
@@ -47665,7 +47665,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:53.920152",
+    "last_updated": "2027-01-02T01:16:13.447904",
     "source_category_ids": [
       1944
     ],
@@ -48533,7 +48533,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:49.163095",
+    "last_updated": "2027-01-02T01:17:03.560049",
     "source_category_ids": [
       1965
     ],
@@ -48606,7 +48606,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:06.573130",
+    "last_updated": "2027-01-02T01:16:25.646312",
     "source_category_ids": [
       1944
     ],
@@ -49991,7 +49991,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:22.365808",
+    "last_updated": "2027-01-02T01:17:28.644252",
     "source_category_ids": [
       2190,
       2013
@@ -50132,7 +50132,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:59.738867",
+    "last_updated": "2027-01-02T01:16:00.384606",
     "source_category_ids": [
       1970
     ],
@@ -50653,7 +50653,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:21.523697",
+    "last_updated": "2027-01-02T01:16:40.450835",
     "source_category_ids": [
       2234
     ],
@@ -50779,8 +50779,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_c964f060f79c49f1910d2d277754304dmv2.png"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "סליחות",
+    "parent_category": "סליחות",
     "child_category": "",
     "categories": [
       "סליחות",
@@ -50792,7 +50792,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:04.650789",
+    "last_updated": "2027-01-02T01:16:23.898586",
     "source_category_ids": [
       1944,
       1924
@@ -51692,7 +51692,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:33.713463",
+    "last_updated": "2027-01-02T01:14:30.690124",
     "source_category_ids": [
       1995
     ],
@@ -55074,7 +55074,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:45.600086",
+    "last_updated": "2027-01-02T01:14:40.224500",
     "source_category_ids": [
       2177
     ],
@@ -55430,7 +55430,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:28.781560",
+    "last_updated": "2027-01-02T01:13:28.167287",
     "source_category_ids": [
       1944
     ],
@@ -55639,7 +55639,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:00.843310",
+    "last_updated": "2027-01-02T01:15:02.401665",
     "source_category_ids": [
       1923
     ],
@@ -56129,7 +56129,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:49.714502",
+    "last_updated": "2027-01-02T01:14:44.347705",
     "source_category_ids": [
       1965
     ],
@@ -56711,12 +56711,12 @@
       "מחזורים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-11-17T21:39:45.913770",
+    "last_updated": "2027-01-02T01:15:47.489878",
     "source_category_ids": [
       1907
     ],
@@ -58033,7 +58033,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:24.487188",
+    "last_updated": "2027-01-02T01:15:26.014785",
     "source_category_ids": [
       1945
     ],
@@ -58391,7 +58391,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:40.869080",
+    "last_updated": "2027-01-02T01:16:56.235015",
     "source_category_ids": [
       2197
     ],
@@ -59431,7 +59431,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:54.476878",
+    "last_updated": "2027-01-02T01:14:57.364350",
     "source_category_ids": [
       1945
     ],
@@ -59608,7 +59608,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:16.220594",
+    "last_updated": "2027-01-02T01:17:23.399207",
     "source_category_ids": [
       2021
     ],
@@ -60304,7 +60304,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:11.864681",
+    "last_updated": "2027-01-02T01:15:14.852701",
     "source_category_ids": [
       1923
     ],
@@ -60580,7 +60580,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:29.157188",
+    "last_updated": "2027-01-02T01:14:25.807411",
     "source_category_ids": [
       1907
     ],
@@ -62954,7 +62954,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:21.327923",
+    "last_updated": "2027-01-02T01:15:24.284652",
     "source_category_ids": [
       1945
     ],
@@ -64785,7 +64785,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:16.284638",
+    "last_updated": "2027-01-02T01:17:23.813645",
     "source_category_ids": [
       2021
     ],
@@ -64991,7 +64991,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:27.076250",
+    "last_updated": "2027-01-02T01:16:44.867359",
     "source_category_ids": [
       1992
     ],
@@ -65300,7 +65300,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:06.216108",
+    "last_updated": "2027-01-02T01:16:25.391352",
     "source_category_ids": [
       1944
     ],
@@ -65583,7 +65583,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:23.820302",
+    "last_updated": "2027-01-02T01:16:41.104203",
     "source_category_ids": [
       1991
     ],
@@ -66835,7 +66835,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:05.583551",
+    "last_updated": "2027-01-02T01:14:00.142539",
     "source_category_ids": [
       2023
     ],
@@ -67146,7 +67146,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:17.678826",
+    "last_updated": "2027-01-02T01:15:19.520026",
     "source_category_ids": [
       1945
     ],
@@ -67733,7 +67733,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:47.997801",
+    "last_updated": "2027-01-02T01:16:07.772715",
     "source_category_ids": [
       1944
     ],
@@ -68456,7 +68456,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:56:05.530831",
+    "last_updated": "2027-01-02T01:16:06.723478",
     "source_category_ids": [
       1944
     ],
@@ -68490,7 +68490,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:06.759869",
+    "last_updated": "2027-01-02T01:16:26.673190",
     "source_category_ids": [
       1944
     ],
@@ -68972,7 +68972,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:16.513843",
+    "last_updated": "2027-01-02T01:15:18.413908",
     "source_category_ids": [
       1945
     ],
@@ -69697,7 +69697,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:41.129357",
+    "last_updated": "2027-01-02T01:17:44.844282",
     "source_category_ids": [
       1934
     ],
@@ -70773,7 +70773,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:55.706231",
+    "last_updated": "2027-01-02T01:13:51.560885",
     "source_category_ids": [
       1924
     ],
@@ -71116,7 +71116,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:49.770649",
+    "last_updated": "2027-01-02T01:17:04.191221",
     "source_category_ids": [],
     "source_product_id": 44009,
     "source_catalog_missing": false
@@ -71182,7 +71182,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:43.952935",
+    "last_updated": "2027-01-02T01:17:47.588828",
     "source_category_ids": [
       1934
     ],
@@ -71321,7 +71321,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:20.487604",
+    "last_updated": "2027-01-02T01:15:23.184011",
     "source_category_ids": [
       1945
     ],
@@ -73567,7 +73567,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:24.340527",
+    "last_updated": "2027-01-02T01:17:30.083886",
     "source_category_ids": [
       1961,
       1962
@@ -73636,7 +73636,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:40.814234",
+    "last_updated": "2027-01-02T01:14:35.734290",
     "source_category_ids": [
       2208
     ],
@@ -73705,7 +73705,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:45.600086",
+    "last_updated": "2027-01-02T01:14:40.224500",
     "source_category_ids": [
       2177
     ],
@@ -75330,7 +75330,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:31:54.057466",
+    "last_updated": "2027-01-02T01:12:56.159245",
     "source_category_ids": [
       1945
     ],
@@ -75710,7 +75710,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:05.276108",
+    "last_updated": "2027-01-02T01:17:14.795328",
     "source_category_ids": [
       2021
     ],
@@ -76513,7 +76513,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:10.422483",
+    "last_updated": "2027-01-02T01:14:04.510924",
     "source_category_ids": [
       2023
     ],
@@ -76790,8 +76790,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_d405ae51acd84d33b9ad862f94676f95mv2.png"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "סידורים",
+    "parent_category": "סידורים",
     "child_category": "",
     "categories": [
       "סידורים",
@@ -76803,7 +76803,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:46.240678",
+    "last_updated": "2027-01-02T01:15:47.833891",
     "source_category_ids": [
       1923,
       1924
@@ -80420,7 +80420,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:31:16.698175",
+    "last_updated": "2027-01-02T01:12:21.166940",
     "source_category_ids": [
       2060
     ],
@@ -80558,7 +80558,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:56.362855",
+    "last_updated": "2027-01-02T01:16:15.785548",
     "source_category_ids": [
       1944
     ],
@@ -82811,7 +82811,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:30.821327",
+    "last_updated": "2027-01-02T01:14:26.984792",
     "source_category_ids": [
       2052
     ],
@@ -83603,7 +83603,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:53.627281",
+    "last_updated": "2027-01-02T01:14:47.365503",
     "source_category_ids": [
       1907
     ],
@@ -84817,7 +84817,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:29.077980",
+    "last_updated": "2027-01-02T01:15:30.971062",
     "source_category_ids": [
       1923
     ],
@@ -85810,7 +85810,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:56.110302",
+    "last_updated": "2027-01-02T01:16:15.681891",
     "source_category_ids": [
       1944
     ],
@@ -85881,7 +85881,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:45.633531",
+    "last_updated": "2027-01-02T01:17:00.680875",
     "source_category_ids": [
       2053
     ],
@@ -86024,7 +86024,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:53.193775",
+    "last_updated": "2027-01-02T01:16:13.510609",
     "source_category_ids": [
       1944
     ],
@@ -86789,7 +86789,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:02.184354",
+    "last_updated": "2027-01-02T01:16:23.230399",
     "source_category_ids": [
       1944
     ],
@@ -89385,7 +89385,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:33.725199",
+    "last_updated": "2027-01-02T01:15:35.674867",
     "source_category_ids": [
       1923
     ],
@@ -89421,7 +89421,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:27.285184",
+    "last_updated": "2027-01-02T01:15:28.569050",
     "source_category_ids": [
       1923
     ],
@@ -89702,7 +89702,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:07.742268",
+    "last_updated": "2027-01-02T01:13:08.867674",
     "source_category_ids": [
       2277
     ],
@@ -90122,7 +90122,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:36.921238",
+    "last_updated": "2027-01-02T01:17:42.454924",
     "source_category_ids": [
       1987
     ],
@@ -91351,7 +91351,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:57.875452",
+    "last_updated": "2027-01-02T01:15:59.221144",
     "source_category_ids": [
       1966
     ],
@@ -92190,7 +92190,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:56:04.438422",
+    "last_updated": "2027-01-02T01:16:05.528750",
     "source_category_ids": [
       1944
     ],
@@ -93168,7 +93168,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:08.524384",
+    "last_updated": "2027-01-02T01:16:27.478225",
     "source_category_ids": [
       1944
     ],
@@ -93202,7 +93202,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:33.419576",
+    "last_updated": "2027-01-02T01:15:35.291672",
     "source_category_ids": [
       1923
     ],
@@ -94484,7 +94484,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:32.297374",
+    "last_updated": "2027-01-02T01:17:36.171989",
     "source_category_ids": [
       1940
     ],
@@ -94827,7 +94827,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:32.561363",
+    "last_updated": "2027-01-02T01:17:37.653626",
     "source_category_ids": [
       1918
     ],
@@ -94934,7 +94934,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:32.998563",
+    "last_updated": "2027-01-02T01:15:33.934442",
     "source_category_ids": [
       1923
     ],
@@ -95413,7 +95413,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:07.757231",
+    "last_updated": "2027-01-02T01:16:27.125645",
     "source_category_ids": [
       1944
     ],
@@ -95550,7 +95550,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:15.300390",
+    "last_updated": "2027-01-02T01:17:22.155613",
     "source_category_ids": [
       2021
     ],
@@ -95964,7 +95964,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:49.767197",
+    "last_updated": "2027-01-02T01:14:43.639265",
     "source_category_ids": [
       1945
     ],
@@ -97930,7 +97930,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:30.656074",
+    "last_updated": "2027-01-02T01:15:33.224668",
     "source_category_ids": [
       1923
     ],
@@ -98391,7 +98391,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:52.748304",
+    "last_updated": "2027-01-02T01:14:55.192471",
     "source_category_ids": [
       1945
     ],
@@ -100023,7 +100023,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-30T22:01:03.550565",
+    "last_updated": "2027-01-02T01:16:32.637635",
     "source_category_ids": [
       1958,
       1944
@@ -101534,8 +101534,8 @@
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_41a4be9374f34b1381218ed74ad74ef8mv2.png",
       "https://www.seferkodesh.co.il/wp-content/uploads/2025/02/ae269d_deac524eefe34da29acd714fef1e52d7mv2.jpg"
     ],
-    "category": "חב\"ד",
-    "parent_category": "חב\"ד",
+    "category": "סידורים",
+    "parent_category": "סידורים",
     "child_category": "",
     "categories": [
       "חב\"ד",
@@ -101547,7 +101547,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:34.898689",
+    "last_updated": "2027-01-02T01:15:37.075999",
     "source_category_ids": [
       1967,
       1923
@@ -102031,7 +102031,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:35.777554",
+    "last_updated": "2027-01-02T01:15:37.487340",
     "source_category_ids": [
       1923
     ],
@@ -102204,7 +102204,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:51.907582",
+    "last_updated": "2027-01-02T01:16:11.356553",
     "source_category_ids": [
       1944,
       2013
@@ -102583,7 +102583,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:05.534409",
+    "last_updated": "2027-01-02T01:15:07.801300",
     "source_category_ids": [
       1923
     ],
@@ -105710,7 +105710,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:45.959489",
+    "last_updated": "2027-01-02T01:17:01.548660",
     "source_category_ids": [
       1934
     ],
@@ -106062,7 +106062,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:45.216571",
+    "last_updated": "2027-01-02T01:16:59.833562",
     "source_category_ids": [
       2053
     ],
@@ -107906,7 +107906,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:31.247368",
+    "last_updated": "2027-01-02T01:15:33.378440",
     "source_category_ids": [
       1923
     ],
@@ -111905,7 +111905,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:28.440379",
+    "last_updated": "2027-01-02T01:13:27.983240",
     "source_category_ids": [
       1995
     ],
@@ -112284,7 +112284,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:52.297621",
+    "last_updated": "2027-01-02T01:14:55.082433",
     "source_category_ids": [
       1945
     ],
@@ -112427,7 +112427,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:18.762178",
+    "last_updated": "2027-01-02T01:16:36.351657",
     "source_category_ids": [
       1958
     ],
@@ -112882,7 +112882,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:43.268136",
+    "last_updated": "2027-01-02T01:16:59.705042",
     "source_category_ids": [
       2053
     ],
@@ -113374,7 +113374,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:28.781560",
+    "last_updated": "2027-01-02T01:13:28.167287",
     "source_category_ids": [
       1944
     ],
@@ -115975,7 +115975,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:46.310322",
+    "last_updated": "2027-01-02T01:14:49.921123",
     "source_category_ids": [
       1945
     ],
@@ -116600,7 +116600,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:41.580497",
+    "last_updated": "2027-01-02T01:15:43.630913",
     "source_category_ids": [
       1945
     ],
@@ -116634,7 +116634,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:13.490055",
+    "last_updated": "2027-01-02T01:15:16.572313",
     "source_category_ids": [
       1923
     ],
@@ -116702,7 +116702,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:21.977268",
+    "last_updated": "2027-01-02T01:17:28.345559",
     "source_category_ids": [
       1934
     ],
@@ -117527,7 +117527,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:14.155590",
+    "last_updated": "2027-01-02T01:17:21.728334",
     "source_category_ids": [
       2021,
       1924
@@ -119054,7 +119054,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:36.682969",
+    "last_updated": "2027-01-02T01:16:52.184293",
     "source_category_ids": [
       2282,
       1995
@@ -120594,7 +120594,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:22.448709",
+    "last_updated": "2027-01-02T01:15:24.980154",
     "source_category_ids": [
       1945
     ],
@@ -120800,7 +120800,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:28.841831",
+    "last_updated": "2027-01-02T01:15:31.037932",
     "source_category_ids": [
       1945
     ],
@@ -120903,7 +120903,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:31:07.292017",
+    "last_updated": "2027-01-02T01:12:13.088221",
     "source_category_ids": [
       1945
     ],
@@ -122661,7 +122661,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:38.682449",
+    "last_updated": "2027-01-02T01:16:54.463930",
     "source_category_ids": [
       2197
     ],
@@ -122731,7 +122731,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:10.564565",
+    "last_updated": "2027-01-02T01:16:29.975235",
     "source_category_ids": [
       1955
     ],
@@ -123629,7 +123629,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:55.626840",
+    "last_updated": "2027-01-02T01:15:57.294927",
     "source_category_ids": [],
     "source_product_id": 44364,
     "source_catalog_missing": false
@@ -123764,7 +123764,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:38.982105",
+    "last_updated": "2027-01-02T01:17:42.740534",
     "source_category_ids": [
       2089
     ],
@@ -124740,7 +124740,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:36.181113",
+    "last_updated": "2027-01-02T01:14:31.641527",
     "source_category_ids": [
       1924
     ],
@@ -124774,7 +124774,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:17.422520",
+    "last_updated": "2027-01-02T01:16:35.370028",
     "source_category_ids": [
       1939
     ],
@@ -125130,7 +125130,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:10.821467",
+    "last_updated": "2027-01-02T01:16:31.314605",
     "source_category_ids": [
       1937
     ],
@@ -125222,8 +125222,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_3ab5e8a8b68b4c7ba817ebe8a93c45fcmv2.png"
     ],
-    "category": "סידורים",
-    "parent_category": "סידורים",
+    "category": "תהילים",
+    "parent_category": "תהילים",
     "child_category": "",
     "categories": [
       "סידורים",
@@ -125236,7 +125236,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:47.709571",
+    "last_updated": "2027-01-02T01:15:49.220104",
     "source_category_ids": [
       1923,
       1964,
@@ -125683,7 +125683,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:42.834022",
+    "last_updated": "2027-01-02T01:13:40.254592",
     "source_category_ids": [
       2260
     ],
@@ -126151,7 +126151,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:41.129770",
+    "last_updated": "2027-01-02T01:16:57.952838",
     "source_category_ids": [
       2197
     ],
@@ -126326,7 +126326,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:45.372788",
+    "last_updated": "2027-01-02T01:14:39.848796",
     "source_category_ids": [
       1949
     ],
@@ -126772,7 +126772,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:43.245546",
+    "last_updated": "2027-01-02T01:13:40.301109",
     "source_category_ids": [
       1995
     ],
@@ -126874,7 +126874,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:24.573746",
+    "last_updated": "2027-01-02T01:15:26.381412",
     "source_category_ids": [
       1923
     ],
@@ -128367,7 +128367,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:34.761045",
+    "last_updated": "2027-01-02T01:15:35.734798",
     "source_category_ids": [
       1923
     ],
@@ -128685,7 +128685,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:39.388165",
+    "last_updated": "2027-01-02T01:15:42.113935",
     "source_category_ids": [
       1923
     ],
@@ -128997,7 +128997,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:46.923305",
+    "last_updated": "2027-01-02T01:13:44.149230",
     "source_category_ids": [
       1995
     ],
@@ -129795,7 +129795,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:49.494473",
+    "last_updated": "2027-01-02T01:14:43.369075",
     "source_category_ids": [
       1923
     ],
@@ -130035,7 +130035,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:43.652440",
+    "last_updated": "2027-01-02T01:15:44.822152",
     "source_category_ids": [
       1923
     ],
@@ -132281,7 +132281,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:34.335172",
+    "last_updated": "2027-01-02T01:16:52.327533",
     "source_category_ids": [
       2282,
       2091
@@ -133201,7 +133201,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:07.372389",
+    "last_updated": "2027-01-02T01:17:16.789099",
     "source_category_ids": [
       2021
     ],
@@ -134004,7 +134004,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:53.627281",
+    "last_updated": "2027-01-02T01:14:47.365503",
     "source_category_ids": [
       1907
     ],
@@ -134789,7 +134789,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:49.714502",
+    "last_updated": "2027-01-02T01:14:44.347705",
     "source_category_ids": [
       1965
     ],
@@ -136880,7 +136880,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:59.663195",
+    "last_updated": "2027-01-02T01:15:01.945170",
     "source_category_ids": [
       1923
     ],
@@ -137366,7 +137366,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:34:50.443181",
+    "last_updated": "2027-01-02T01:15:55.120020",
     "source_category_ids": [
       1995
     ],
@@ -138339,7 +138339,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:01.046075",
+    "last_updated": "2027-01-02T01:17:08.593883",
     "source_category_ids": [
       2021
     ],
@@ -139335,7 +139335,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:36.924125",
+    "last_updated": "2027-01-02T01:15:39.620824",
     "source_category_ids": [
       1923
     ],
@@ -139410,7 +139410,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:05.879669",
+    "last_updated": "2027-01-02T01:17:14.978772",
     "source_category_ids": [
       2021
     ],
@@ -141225,7 +141225,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:56.426427",
+    "last_updated": "2027-01-02T01:15:58.675337",
     "source_category_ids": [
       2263,
       1991
@@ -141396,7 +141396,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:00.423495",
+    "last_updated": "2027-01-02T01:16:19.736237",
     "source_category_ids": [
       1944
     ],
@@ -142367,7 +142367,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:27.138366",
+    "last_updated": "2027-01-02T01:16:44.570365",
     "source_category_ids": [
       1992
     ],
@@ -144069,7 +144069,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:01.596049",
+    "last_updated": "2027-01-02T01:15:04.022969",
     "source_category_ids": [
       1923
     ],
@@ -145901,7 +145901,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:00.617354",
+    "last_updated": "2027-01-02T01:16:21.466066",
     "source_category_ids": [
       1944
     ],
@@ -147037,7 +147037,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:26.870865",
+    "last_updated": "2027-01-02T01:15:27.931594",
     "source_category_ids": [
       1923
     ],
@@ -147204,7 +147204,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:03.468402",
+    "last_updated": "2027-01-02T01:15:06.177402",
     "source_category_ids": [
       1923
     ],
@@ -147378,7 +147378,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:01.872281",
+    "last_updated": "2027-01-02T01:13:56.626078",
     "source_category_ids": [
       2225
     ],
@@ -149054,7 +149054,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:43.547964",
+    "last_updated": "2027-01-02T01:17:46.333709",
     "source_category_ids": [
       1962
     ],
@@ -150171,7 +150171,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:47.547023",
+    "last_updated": "2027-01-02T01:16:06.860013",
     "source_category_ids": [
       1944
     ],
@@ -150583,7 +150583,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:37.802369",
+    "last_updated": "2027-01-02T01:13:36.129623",
     "source_category_ids": [
       2053
     ],
@@ -152126,7 +152126,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:47.263118",
+    "last_updated": "2027-01-02T01:13:44.430677",
     "source_category_ids": [
       1945
     ],
@@ -152748,7 +152748,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:01.872281",
+    "last_updated": "2027-01-02T01:13:56.626078",
     "source_category_ids": [
       2225
     ],
@@ -154681,7 +154681,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:56:00.268623",
+    "last_updated": "2027-01-02T01:16:00.762533",
     "source_category_ids": [
       1944
     ],
@@ -155034,7 +155034,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:47.742716",
+    "last_updated": "2027-01-02T01:13:44.897147",
     "source_category_ids": [
       2023
     ],
@@ -155278,7 +155278,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:16.915758",
+    "last_updated": "2027-01-02T01:17:24.146479",
     "source_category_ids": [
       2021
     ],
@@ -155531,7 +155531,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:03.060648",
+    "last_updated": "2027-01-02T01:17:12.161823",
     "source_category_ids": [
       2021
     ],
@@ -155602,7 +155602,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:51.206385",
+    "last_updated": "2027-01-02T01:17:06.462553",
     "source_category_ids": [
       2021
     ],
@@ -156152,7 +156152,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:05.934189",
+    "last_updated": "2027-01-02T01:14:00.360183",
     "source_category_ids": [
       1945
     ],
@@ -156360,7 +156360,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:37.141691",
+    "last_updated": "2027-01-02T01:13:35.792387",
     "source_category_ids": [
       1907
     ],
@@ -157535,7 +157535,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:54.494385",
+    "last_updated": "2027-01-02T01:15:56.939183",
     "source_category_ids": [
       1991
     ],
@@ -157671,7 +157671,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:19.181835",
+    "last_updated": "2027-01-02T01:13:18.173912",
     "source_category_ids": [
       2051
     ],
@@ -158776,7 +158776,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:56.768949",
+    "last_updated": "2027-01-02T01:16:16.890640",
     "source_category_ids": [
       1944
     ],
@@ -158810,7 +158810,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:30.624954",
+    "last_updated": "2027-01-02T01:16:48.767921",
     "source_category_ids": [
       1992
     ],
@@ -159190,7 +159190,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:10.383221",
+    "last_updated": "2027-01-02T01:14:04.179677",
     "source_category_ids": [
       1995
     ],
@@ -160034,7 +160034,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:07.658704",
+    "last_updated": "2027-01-02T01:15:10.038272",
     "source_category_ids": [
       1923
     ],
@@ -160909,7 +160909,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:47.709763",
+    "last_updated": "2027-01-02T01:14:51.330258",
     "source_category_ids": [
       1945
     ],
@@ -161049,7 +161049,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:48.072538",
+    "last_updated": "2027-01-02T01:15:49.303127",
     "source_category_ids": [
       1923,
       1964
@@ -161190,7 +161190,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:05.934189",
+    "last_updated": "2027-01-02T01:14:00.360183",
     "source_category_ids": [
       1945
     ],
@@ -162638,7 +162638,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:53.125355",
+    "last_updated": "2027-01-02T01:14:55.656519",
     "source_category_ids": [
       1945
     ],
@@ -163054,7 +163054,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:10.422483",
+    "last_updated": "2027-01-02T01:14:04.510924",
     "source_category_ids": [
       2023
     ],
@@ -163498,7 +163498,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:41.080019",
+    "last_updated": "2027-01-02T01:14:36.359563",
     "source_category_ids": [
       1995,
       1945
@@ -164075,7 +164075,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:11.261764",
+    "last_updated": "2027-01-02T01:17:18.946389",
     "source_category_ids": [
       2021
     ],
@@ -164844,7 +164844,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:25.202352",
+    "last_updated": "2027-01-02T01:14:21.946808",
     "source_category_ids": [
       2092
     ],
@@ -165713,7 +165713,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:16.795445",
+    "last_updated": "2027-01-02T01:15:18.780246",
     "source_category_ids": [
       1945
     ],
@@ -166097,7 +166097,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:00.043662",
+    "last_updated": "2027-01-02T01:16:19.336051",
     "source_category_ids": [
       1944
     ],
@@ -166648,7 +166648,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:19.507166",
+    "last_updated": "2027-01-02T01:16:38.615685",
     "source_category_ids": [
       1958
     ],
@@ -166939,7 +166939,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:03.942541",
+    "last_updated": "2027-01-02T01:17:13.017975",
     "source_category_ids": [
       2021
     ],
@@ -167041,7 +167041,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:58.853964",
+    "last_updated": "2027-01-02T01:16:18.781593",
     "source_category_ids": [
       1944
     ],
@@ -168789,7 +168789,7 @@
         "ורוד"
       ]
     },
-    "last_updated": "2026-12-23T18:55:50.317428",
+    "last_updated": "2027-01-02T01:15:50.949674",
     "source_category_ids": [
       1995
     ],
@@ -168895,7 +168895,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:46.890485",
+    "last_updated": "2027-01-02T01:14:49.983276",
     "source_category_ids": [
       1945
     ],
@@ -171415,7 +171415,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:44.932100",
+    "last_updated": "2027-01-02T01:14:39.406613",
     "source_category_ids": [
       1907
     ],
@@ -173501,7 +173501,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:15.871451",
+    "last_updated": "2027-01-02T01:15:17.962306",
     "source_category_ids": [
       1923
     ],
@@ -175737,7 +175737,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:18.960775",
+    "last_updated": "2027-01-02T01:16:36.634318",
     "source_category_ids": [
       1937
     ],
@@ -177072,7 +177072,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:36.377761",
+    "last_updated": "2027-01-02T01:16:50.454795",
     "source_category_ids": [
       2282,
       1995,
@@ -177388,7 +177388,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:58.093429",
+    "last_updated": "2027-01-02T01:16:17.456130",
     "source_category_ids": [
       1944
     ],
@@ -178915,7 +178915,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:07.558297",
+    "last_updated": "2027-01-02T01:15:09.555836",
     "source_category_ids": [
       1923
     ],
@@ -179040,8 +179040,8 @@
     "images": [
       "https://www.seferkodesh.co.il/wp-content/uploads/2024/12/ae269d_c964f060f79c49f1910d2d277754304dmv2.png"
     ],
-    "category": "תהילים",
-    "parent_category": "תהילים",
+    "category": "סליחות",
+    "parent_category": "סליחות",
     "child_category": "",
     "categories": [
       "סליחות",
@@ -179053,7 +179053,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:04.233768",
+    "last_updated": "2027-01-02T01:16:23.598533",
     "source_category_ids": [
       1944,
       1924
@@ -179509,7 +179509,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:25.202352",
+    "last_updated": "2027-01-02T01:14:21.946808",
     "source_category_ids": [
       2092
     ],
@@ -180236,7 +180236,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:51.144044",
+    "last_updated": "2027-01-02T01:16:11.018165",
     "source_category_ids": [
       1944,
       2013
@@ -180367,7 +180367,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:21.091982",
+    "last_updated": "2027-01-02T01:16:39.086014",
     "source_category_ids": [],
     "source_product_id": 48735,
     "source_catalog_missing": false
@@ -180537,7 +180537,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:42.890642",
+    "last_updated": "2027-01-02T01:16:58.293762",
     "source_category_ids": [
       2197
     ],
@@ -182773,7 +182773,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:56:00.354929",
+    "last_updated": "2027-01-02T01:16:01.118690",
     "source_category_ids": [
       1944
     ],
@@ -184417,7 +184417,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:16.775610",
+    "last_updated": "2027-01-02T01:16:34.382975",
     "source_category_ids": [
       1914,
       1951
@@ -184801,7 +184801,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:04.494169",
+    "last_updated": "2027-01-02T01:16:24.940480",
     "source_category_ids": [
       1944
     ],
@@ -185120,7 +185120,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:51.298760",
+    "last_updated": "2027-01-02T01:17:06.686838",
     "source_category_ids": [
       2021
     ],
@@ -186155,7 +186155,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:19.465398",
+    "last_updated": "2027-01-02T01:15:22.570712",
     "source_category_ids": [
       1923
     ],
@@ -186908,7 +186908,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:38.707954",
+    "last_updated": "2027-01-02T01:15:41.628445",
     "source_category_ids": [
       1923
     ],
@@ -191039,7 +191039,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:03.386499",
+    "last_updated": "2027-01-02T01:15:06.119065",
     "source_category_ids": [
       1923
     ],
@@ -191310,7 +191310,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:23.619235",
+    "last_updated": "2027-01-02T01:16:40.748032",
     "source_category_ids": [
       1991
     ],
@@ -191941,7 +191941,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:47.385174",
+    "last_updated": "2027-01-02T01:17:03.361091",
     "source_category_ids": [
       1934
     ],
@@ -192728,7 +192728,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:26.312456",
+    "last_updated": "2027-01-02T01:15:27.801679",
     "source_category_ids": [
       1923
     ],
@@ -195134,7 +195134,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:34.512334",
+    "last_updated": "2027-01-02T01:17:39.370887",
     "source_category_ids": [
       1987
     ],
@@ -195234,7 +195234,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:32:43.245546",
+    "last_updated": "2027-01-02T01:13:40.301109",
     "source_category_ids": [
       1995
     ],
@@ -196574,12 +196574,12 @@
       "סידורים מבוארים"
     ],
     "tags": [],
-    "in_stock": true,
-    "stock_text": "",
+    "in_stock": false,
+    "stock_text": "המלאי אזל",
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:45.913017",
+    "last_updated": "2027-01-02T01:14:49.578168",
     "source_category_ids": [
       1945
     ],
@@ -197548,7 +197548,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:45.372788",
+    "last_updated": "2027-01-02T01:14:39.848796",
     "source_category_ids": [
       1949
     ],
@@ -197891,7 +197891,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:31:07.577158",
+    "last_updated": "2027-01-02T01:12:12.978108",
     "source_category_ids": [
       1923
     ],
@@ -198450,7 +198450,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:02.333415",
+    "last_updated": "2027-01-02T01:16:21.850363",
     "source_category_ids": [
       1944
     ],
@@ -199562,7 +199562,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:49.494473",
+    "last_updated": "2027-01-02T01:14:43.369075",
     "source_category_ids": [
       1923
     ],
@@ -201140,7 +201140,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:38.466354",
+    "last_updated": "2027-01-02T01:16:54.135960",
     "source_category_ids": [
       2197
     ],
@@ -202978,7 +202978,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:49.565656",
+    "last_updated": "2027-01-02T01:16:09.163108",
     "source_category_ids": [
       1944
     ],
@@ -205675,7 +205675,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-28T05:08:30.121288",
+    "last_updated": "2027-01-02T01:16:52.070993",
     "source_category_ids": [
       1943
     ],
@@ -205710,7 +205710,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:59.268596",
+    "last_updated": "2027-01-02T01:15:01.675716",
     "source_category_ids": [
       1923
     ],
@@ -205883,7 +205883,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:36.615241",
+    "last_updated": "2027-01-02T01:15:39.536850",
     "source_category_ids": [
       1923
     ],
@@ -207097,7 +207097,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:11.176279",
+    "last_updated": "2027-01-02T01:15:14.154327",
     "source_category_ids": [
       1923
     ],
@@ -207659,7 +207659,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:36.717885",
+    "last_updated": "2027-01-02T01:17:40.744368",
     "source_category_ids": [
       1987
     ],
@@ -207829,7 +207829,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:33:24.867151",
+    "last_updated": "2027-01-02T01:14:22.565729",
     "source_category_ids": [
       1924
     ],
@@ -208551,7 +208551,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:47.155236",
+    "last_updated": "2027-01-02T01:17:01.783427",
     "source_category_ids": [
       1934
     ],
@@ -209245,7 +209245,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2027-01-01T16:31:54.057466",
+    "last_updated": "2027-01-02T01:12:56.159245",
     "source_category_ids": [
       1945
     ],
@@ -233973,7 +233973,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:48.224493",
+    "last_updated": "2027-01-02T01:14:51.749815",
     "source_category_ids": [
       1945
     ],
@@ -234007,7 +234007,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:51.189740",
+    "last_updated": "2027-01-02T01:14:53.865715",
     "source_category_ids": [
       1945
     ],
@@ -234041,7 +234041,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:58.926694",
+    "last_updated": "2027-01-02T01:15:00.583020",
     "source_category_ids": [
       1945
     ],
@@ -234217,7 +234217,7 @@
         "חום"
       ]
     },
-    "last_updated": "2026-12-23T18:55:52.694192",
+    "last_updated": "2027-01-02T01:15:53.007733",
     "source_category_ids": [
       1923
     ],
@@ -234249,7 +234249,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:56.010604",
+    "last_updated": "2027-01-02T01:15:57.628228",
     "source_category_ids": [],
     "source_product_id": 102260,
     "source_catalog_missing": false
@@ -234281,7 +234281,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:57.420841",
+    "last_updated": "2027-01-02T01:15:59.071414",
     "source_category_ids": [
       1991
     ],
@@ -234315,7 +234315,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:56:02.340762",
+    "last_updated": "2027-01-02T01:16:02.481547",
     "source_category_ids": [
       1944
     ],
@@ -234349,7 +234349,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:15.246851",
+    "last_updated": "2027-01-02T01:16:33.050866",
     "source_category_ids": [
       1960
     ],
@@ -234383,7 +234383,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:07.644389",
+    "last_updated": "2027-01-02T01:17:17.444020",
     "source_category_ids": [
       2021
     ],
@@ -234417,7 +234417,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:18.703730",
+    "last_updated": "2027-01-02T01:17:26.623326",
     "source_category_ids": [
       2021
     ],
@@ -234459,7 +234459,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:28.357390",
+    "last_updated": "2027-01-02T01:17:34.144424",
     "source_category_ids": [
       1993
     ],
@@ -234501,7 +234501,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:31.187575",
+    "last_updated": "2027-01-02T01:17:35.999726",
     "source_category_ids": [
       1993
     ],
@@ -285810,7 +285810,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:56.580154",
+    "last_updated": "2027-01-02T01:14:59.635537",
     "source_category_ids": [
       1945
     ],
@@ -285844,7 +285844,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:56:01.630259",
+    "last_updated": "2027-01-02T01:16:01.847080",
     "source_category_ids": [
       1944
     ],
@@ -285882,7 +285882,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:56:03.722393",
+    "last_updated": "2027-01-02T01:16:04.874924",
     "source_category_ids": [
       1958,
       1944
@@ -285917,7 +285917,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:07:49.940969",
+    "last_updated": "2027-01-02T01:16:09.585422",
     "source_category_ids": [
       1944
     ],
@@ -285951,7 +285951,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:18.249656",
+    "last_updated": "2027-01-02T01:17:26.203402",
     "source_category_ids": [
       2021
     ],
@@ -289575,7 +289575,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:54.738829",
+    "last_updated": "2027-01-02T01:14:57.856433",
     "source_category_ids": [
       1945
     ],
@@ -289613,7 +289613,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:56:04.158139",
+    "last_updated": "2027-01-02T01:16:05.195417",
     "source_category_ids": [
       1958,
       1944
@@ -289656,7 +289656,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:28.640493",
+    "last_updated": "2027-01-02T01:17:34.450890",
     "source_category_ids": [
       1993
     ],
@@ -320080,7 +320080,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:50.511799",
+    "last_updated": "2027-01-02T01:14:53.061904",
     "source_category_ids": [
       1945
     ],
@@ -320114,7 +320114,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:50.938115",
+    "last_updated": "2027-01-02T01:14:53.185114",
     "source_category_ids": [
       1945
     ],
@@ -320148,7 +320148,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:56.295394",
+    "last_updated": "2027-01-02T01:14:58.864024",
     "source_category_ids": [
       1945
     ],
@@ -320182,7 +320182,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:20.513116",
+    "last_updated": "2027-01-02T01:16:38.728456",
     "source_category_ids": [
       1951
     ],
@@ -320216,7 +320216,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:07.307696",
+    "last_updated": "2027-01-02T01:17:17.067139",
     "source_category_ids": [
       2021
     ],
@@ -320258,7 +320258,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:26.642418",
+    "last_updated": "2027-01-02T01:17:32.033828",
     "source_category_ids": [
       1993
     ],
@@ -320300,7 +320300,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:31.004742",
+    "last_updated": "2027-01-02T01:17:35.913116",
     "source_category_ids": [
       1993
     ],
@@ -321742,7 +321742,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:02.687266",
+    "last_updated": "2027-01-02T01:15:05.755333",
     "source_category_ids": [
       1923
     ],
@@ -321776,7 +321776,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:09.316894",
+    "last_updated": "2027-01-02T01:17:18.524971",
     "source_category_ids": [
       2021
     ],
@@ -321810,7 +321810,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:26.308760",
+    "last_updated": "2027-01-02T01:17:31.690313",
     "source_category_ids": [
       1933
     ],
@@ -321852,7 +321852,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:28.037306",
+    "last_updated": "2027-01-02T01:17:32.417413",
     "source_category_ids": [
       1993
     ],
@@ -321894,7 +321894,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:09:30.698208",
+    "last_updated": "2027-01-02T01:17:34.824898",
     "source_category_ids": [
       1993
     ],
@@ -341952,7 +341952,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-24T00:08:14.810738",
+    "last_updated": "2027-01-02T01:16:31.780950",
     "source_category_ids": [
       1960
     ],
@@ -342978,7 +342978,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:48.685157",
+    "last_updated": "2027-01-02T01:14:52.026291",
     "source_category_ids": [
       1945
     ],
@@ -368216,7 +368216,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:55:52.206612",
+    "last_updated": "2027-01-02T01:15:52.741394",
     "source_category_ids": [
       1957,
       1934
@@ -379742,7 +379742,7 @@
     "variations": [],
     "attribute_labels": {},
     "attribute_options": {},
-    "last_updated": "2026-12-23T18:54:55.225849",
+    "last_updated": "2027-01-02T01:14:58.107499",
     "source_category_ids": [
       1945
     ],
